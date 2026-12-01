@@ -1,0 +1,72 @@
+{
+  "total_fetched": 372,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.35362",
+      "title": "Field theoretic approach to photodetection via decaying oscillators",
+      "authors": [
+        "Samin Tajik",
+        "William G. Unruh"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.35362",
+      "abstract": "We develop a field-theoretic model of photodetection in which the detector is represented by $N$ harmonic oscillators that are linearly coupled to the radiation field and decay into a set of output channels, where the energy absorbed from the field is converted into excitations of the oscillators and is then transferred into the output channels, producing a measurable detection of the signal that the input field carries. Starting from the system's Lagrangian, we derive the detector's dynamics and the corresponding measurement statistics from quantum field correlations. We illustrate how coherent and squeezed inputs modify the counting statistics, and we identify the parameter ranges in which the detector approximates an ideal broadband photodetector versus a narrowband mode analyzer. We show that with appropriate tuning, by matching the couplings of the fields to the oscillators, we get the maximum signal in the output channels. For a two-mode squeezed vacuum as an input, we show how the quantum correlation between the modes can be detected in this model.",
+      "score": 91,
+      "reason": "📸🌊🎯✨ 光検出を「場に線形結合して減衰する振動子」で場の理論的に記述！吸収・検出過程の模型と二モードスクイーズド光の相関検出がど真ん中😍",
+      "summary": "🧮 ラグランジアンから検出器の動力学と計数統計を場の相関で導出。広帯域検出器と狭帯域モード分析器になる条件、結合整合での信号最大化を示し、二モードスクイーズド真空の相関検出も扱う。"
+    },
+    {
+      "arxiv_id": "2611.35128",
+      "title": "Vacuum diffraction and locality for relativistic quantum fields",
+      "authors": [
+        "Karl-Peter Marzlin",
+        "L. M. Farrell"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.35128",
+      "abstract": "We expand the field operator of a charged relativistic scalar field in terms of localized wavepackets. Each wavepacket is characterized by its mean position and momentum, which serve as phase space coordinates. Well-known issues with locality in relativistic quantum fields mandate that the mode operators for each wavepacket must include both particle and anti-particle contributions. The localized mode operators enable us to define a detector that measures the number of particles within a finite volume. An approximate local vacuum state can then be defined as a state in which this detector does not trigger. The finite size of the detector also works as an aperture that generates a diffraction pattern in the vacuum fluctuations. The mode operators obey a dynamical equation that can be derived from the Klein-Gordon equation. We solve these equations for a homogeneous electric field and show that the results are in good agreement with the original predictions for the Schwinger effect. Furthermore, we show that, if the electromagnetic fields are approximately homogeneous across the width of a wavepacket, the dynamical equation corresponds to the classical Vlasov equation with quantum corrections. The leading correction results from the change in proper time when the particle is accelerated by electromagnetic fields.",
+      "score": 87,
+      "reason": "🌊📦✨ 相対論的な場を局在波束で展開し、有限サイズの検出器が開口として真空揺らぎに回折パターンを作る！波束形式とスリット回折の好みに刺さる🎯",
+      "summary": "🧮 波束モード演算子は局所性のため粒子・反粒子の両成分を含む。検出器が鳴らない状態として近似局所真空を定義し、Klein-Gordon 由来の運動方程式を一様電場で解き Schwinger 効果と一致。"
+    },
+    {
+      "arxiv_id": "2611.37701",
+      "title": "Rigorously certifying entanglement in two-photon electron--positron annihilation",
+      "authors": [
+        "Przemyslaw Czapla",
+        "Tomasz Sowi'nski",
+        "Jan Kolody'nski"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.37701",
+      "abstract": "By constructing the quantum measurement realised by Compton scattering of an arbitrary back-to-back two-photon state from electron--positron annihilation, we rigorously certify its entanglement. Going beyond para-positronium decay, whose QED symmetries render the problem trivial, we identify a hierarchy of line-of-flight rotational symmetries and conditions under which the commonly used $\\mathfrak{R}$-factor is the optimal entanglement witness. This allows us to reinterpret recent J-PET measurements of $\\mathfrak{R}$ and lower-bound the negativity of the two-photon states experimentally produced.",
+      "score": 86,
+      "reason": "💥👯✨ 電子・陽電子対消滅の背中合わせ二光子のもつれを、コンプトン散乱を測定として構成して厳密に認証！素粒子過程での二光子もつれが好みに刺さる🎯",
+      "summary": "🧮 パラポジトロニウム崩壊を超えて一般の二光子状態を扱い、飛行軸まわりの回転対称性の階層と、よく使う R 因子が最適なもつれ証拠になる条件を特定。J-PET の測定を再解釈し負値性に下限。"
+    },
+    {
+      "arxiv_id": "2611.37937",
+      "title": "Entanglement oscillations from flavour coherence",
+      "authors": [
+        "J. A. Aguilar-Saavedra",
+        "I. Bachiller Perea"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.37937",
+      "abstract": "We investigate the oscillating behaviour of the spin entanglement generated by flavour coherence in $B$-meson decays, as a function of the proper decay time. In $B_s^0\\to J/\\psi\\,\\phi$, its time dependence can be certified even without full spin tomography, with a projected sensitivity exceeding $4\\sigma$ with current LHCb data. For $B_s^0\\to\\phi\\gamma$, photon conversion polarimetry offers prospects for evidence of entanglement oscillations at future $Z$ factories.",
+      "score": 86,
+      "reason": "🔄👯✨ B 中間子崩壊でフレーバーのコヒーレンスがスピンもつれを固有時間とともに振動させる！フレーバー混合の干渉と粒子崩壊のもつれが一度に味わえる話🎯",
+      "summary": "📊 B_s→J/ψφ では完全なスピントモグラフィ無しで時間依存を認証でき、現行 LHCb データで4σ超の感度見込み。B_s→φγ は光子変換偏光測定で将来の Z ファクトリーに期待。"
+    }
+  ]
+}

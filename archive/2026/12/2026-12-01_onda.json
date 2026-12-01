@@ -1,0 +1,37 @@
+{
+  "total_fetched": 372,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.35100",
+      "title": "Blue-tilted primordial gravitational waves: model landscape and CMB forecasts",
+      "authors": [
+        "Francesca Di Nella",
+        "Alessandro Melchiorri"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2611.35100",
+      "abstract": "A blue primordial tensor spectrum, $n_t>0$, is incompatible with the leading-order consistency relation $n_t=-r/8$ of canonical single-field slow-roll inflation. We review mechanisms that can produce blue tensor spectra and forecast their CMB detectability with an idealized LiteBIRD+Planck configuration, evaluating the tensor amplitude and tilt on a $22\\times22$ grid in $(n_t,r_{0.002})$, and then testing the results against foreground residuals and delensing. Letting $n_t$ vary significantly degrades the constraint on the tensor normalization at $k_*=0.002$ Mpc$^{-1}$, mostly because of the tilt itself rather than the marginalization over the $\\Lambda$CDM parameters. $B$-mode polarization provides most of the sensitivity, and the differences between $TE+BB$ and $EE+BB$ reflect their constraints on the scalar parameters: with Planck priors or fixed scalar parameters the two subsets perform equally. A 20% reduction of the lensing $B$-mode power improves $\\sigma_r$ by up to about 17%. In the baseline analysis, requiring $r/\\sigma_r>3$ and $n_t/\\sigma_{n_t}>2$ selects over one third of the grid, with the smallest tilt $n_t\\simeq0.17$ at $r_{0.002}\\simeq2.6\\times10^{-2}$. Foreground residuals shrink this region mostly at $n_t<1.5$, while delensing largely recovers the loss. Measuring the string-gas tilt $n_t\\simeq0.034$ would require nearly complete delensing and about five times the polarization sensitivity of LiteBIRD. Present bounds, with the power law extrapolated to interferometer frequencies, leave about 4% of the characterization region in the baseline case, and about 1% with a foreground residual $\\epsilon=0.01$ and delensing with external tracers. This singles out mildly blue models with a non-negligible large-scale amplitude as the CMB-relevant targets.",
+      "score": 95,
+      "reason": "🌀📡✨🎯 n_t>0 の青い原始重力波スペクトルの模型を総覧し、LiteBIRD+Planck での検出可能性を予測！前景残差・デレンズまで込みで B モードど真ん中😍",
+      "summary": "📊 (n_t, r_0.002) の22×22グリッドで評価。n_t を動かすと主に傾き自体のせいで r の制限が劣化し、感度は B モードが担う。レンズ B モード20%削減で σ_r が最大約17%改善。"
+    },
+    {
+      "arxiv_id": "2611.37678",
+      "title": "Constraints on the mass of an axion-like field from parity-violating signal in the ACT DR6 polarization spectra",
+      "authors": [
+        "Debabrata Adak"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.37678",
+      "abstract": "The polarization data of the Atacama Cosmology Telescope (ACT) Data Release 6 (DR6) show a hint of isotropic cosmic birefringence with a rotation angle $\\beta\\simeq0.2^\\circ $. If the rotation is caused by an axion-like field coupled to photons, the angle can change during recombination, depending on how the field evolves. The shape of the parity-odd $EB$ and $TB$ power spectra then depends on the field mass $m_\\phi$, which the data can therefore constrain. We compute the lensed $EB$ and $TB$ spectra for a quadratic potential with a modified Boltzmann code that follows the time-dependent rotation along the line of sight, for 216 masses in $-30\\le\\log_{10}(m_{\\phi}/{\\rm eV})\\le-26.5$. Using these spectra as templates in the Minami--Komatsu estimator, we fit the ACT DR6 cross-array-band $EB$ and $TB$ power spectra for the initial rotation angle together with polarization miscalibration angles constrained by priors from the ACT optics model. In the light-mass limit we recover the constant-angle result, $\\beta=0.204^\\circ\\pm0.058^\\circ$. Masses $\\log_{10}(m_{\\phi}/{\\rm eV})\\lesssim-28.5$ cannot be distinguished from a constant rotation. For larger masses the minimum $\\chi^2$ oscillates with the phase of the field at recombination, and masses for which the field crosses zero during recombination are disfavored by $\\Delta\\chi^2\\simeq5$--$6$. In a Bayesian analysis, the marginal posterior excludes $\\log_{10}(m_\\phi/{\\rm eV})\\in[-27.96,-27.74]$, $[-27.59,-27.45]$, $[-27.38,-27.27]$, and $[-27.24,-26.5]$ at 95% confidence. Marginalizing over the $\\Lambda$CDM parameters does not change these intervals. The three narrow windows between them, centered at $\\log_{10}(m_\\phi/{\\rm eV})\\simeq-27.70$, $-27.42$, and $-27.26$, fit the data as well as a constant rotation. This pattern agrees with that found from Planck data.",
+      "score": 92,
+      "reason": "🔄🌌✨ ACT DR6 の EB・TB スペクトルの宇宙複屈折の兆候 β≃0.2° を、アクシオン様場の質量の制限に転化！再結合期に角度が変わる効果まで追う、複屈折好みに直撃🎯",
+      "summary": "📊 二次ポテンシャルで216通りの質量について視線方向の回転を解き EB・TB テンプレートを作成、偏光の較正角と同時フィット。軽質量極限で β=0.204°±0.058° を再現。"
+    }
+  ]
+}

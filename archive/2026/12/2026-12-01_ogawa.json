@@ -1,0 +1,39 @@
+{
+  "total_fetched": 372,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.36434",
+      "title": "Relational open quantum systems: Master equations with interacting quantum clocks from microscopic models",
+      "authors": [
+        "Kristina Giesel",
+        "Ashay Sathe"
+      ],
+      "categories": [
+        "quant-ph",
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2611.36434",
+      "abstract": "We derive a relational master equation for the system's density matrix from a restricted class of microscopic open quantum mechanical models in which the quantum clock interacts with both the system and environment. To achieve this in the perspective-neutral approach, we generalize the construction of the clock POVM by means of a spectral dressing operator that relates the free and interacting theories, allowing us to construct a fully covariant POVM that is adapted to the interactions. This is then used to define a generalized Page-Wootters conditioning and obtain a relational state whose dynamics and clock reading are influenced by the interactions. Furthermore, we show that if the POVM is not adapted to the interactions, in general, this can yield situations in which the relational dynamics and quantities derived from it become gauge-dependent, which is not the case if we use a POVM adapted to the interactions. We find four distinct contributions in the relational master equation due to the quantum clock: a modified effective Hamiltonian that involves the one-point clock correlation function, joint clock-environment correlation functions, yielding decoherence and dissipation, spectral dressing correction encoding backreaction of the quantum clock, and an inhomogeneous term due to possible initial system-environment correlations. We investigate these effects in three examples, including a non-interacting clock as a specific limiting case, an ideal interacting clock and a qubit clock coupled to a qubit system. At the microscopic level, whether the reduced dynamics are Markovian depends crucially on the details of the interactions and the clock states used to construct the POVM.",
+      "score": 90,
+      "reason": "⏱️✨ 量子時計が系とも環境とも相互作用する開放系で、関係的マスター方程式を微視的模型から導出！時計の POVM を相互作用に合わせて作り直す、量子時計好みにど真ん中🎯",
+      "summary": "🧮 スペクトル着衣演算子で相互作用に適応した共変な時計 POVM を作り、一般化した条件付けで関係的状態を定義。適応しない POVM ではゲージ依存が出ることを示し、時計由来の4つの寄与を特定。"
+    },
+    {
+      "arxiv_id": "2611.36437",
+      "title": "Diffusion among degenerate orbits and phase timekeeping in a boundary time crystal",
+      "authors": [
+        "Shu He",
+        "Liwei Duan"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.36437",
+      "abstract": "In the boundary time crystal of cooperative resonance fluorescence, the mean-field motion of $N$ driven, collectively decaying atoms is a continuous family of orbits with one period but different emission rates. Quantum noise selects no orbit; the atoms diffuse slowly across the family. The Fano factor of bare fluorescence thus grows as $N^2$, with a closed-form coefficient, and a clock counting these photons loses long-time precision as $1/N$. The period survives: in simulations up to $N = 1600$, the click order at two detectors tracks the phase, giving ticks whose precision grows roughly as $N$.",
+      "score": 85,
+      "reason": "⏱️💡✨ 境界時間結晶の協同共鳴蛍光で、光子を数える時計は精度が 1/N で落ちるのに、位相を追う時計は N に比例して精度が伸びる！量子時計の精度限界の話🎯",
+      "summary": "🧮 平均場の軌道は周期が同じで放射率の違う連続族を成し、量子雑音で族の上を拡散。蛍光の Fano 因子は N² で増える。2検出器のクリック順序で位相を追うと N=1600 まで精度向上。"
+    }
+  ]
+}

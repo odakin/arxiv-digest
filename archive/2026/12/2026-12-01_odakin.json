@@ -1,0 +1,56 @@
+{
+  "total_fetched": 372,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.36580",
+      "title": "Toward Dirac Quantization of Teleparallel Gravity with a Coframe-Spin-Connection Pair",
+      "authors": [
+        "Alexandre Landry"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th",
+        "math-ph",
+        "math.MP",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.36580",
+      "abstract": "We develop a branchwise canonical framework for teleparallel $F(T)$ gravity with an independent coframe, Lorentz connection, flatness multiplier, and Levi-Civita-coupled Dirac field. Following the algebraic BF and fermionic second-class reductions, the coframe Hessian is classified into ranks $\\{0,1,5,6,7\\}$. On the regular auxiliary-scalar branch, stabilization of the rank-six primary matrix yields an explicit eight-constraint second-class inverse. Subject to functional independence, invertibility, and reduced Euler-Hamilton equivalence, five local gravitational configuration degrees of freedom remain. An inhomogeneous constrained initial-data example exhibits a nonvanishing stabilized bracket between reference-relative spatial torsion observables. We formulate canonical operator prescriptions, a classical BFV charge, and a reducible BV master action, using TEGR-Einstein-Dirac theory as a benchmark. The formal all-order quantum obstruction equations distinguish ghost-number-two BFV from ghost-number-one BV cohomology. Anomaly cancellation, a physical representation, and regulated measure equivalence remain open.",
+      "score": 91,
+      "reason": "🌀🔥✨🎉 テレパラレル F(T) 重力をコフレームとスピン接続を独立にし、Dirac 場まで入れて正準量子化へ！ねじれ・局所ローレンツの扱いがど真ん中に刺さる😍🚀",
+      "summary": "🧮📐 BF 型・フェルミオン第二類拘束の簡約でコフレームのヘッセ行列を階数分類し、正則分岐で重力の局所自由度5を導出。BFV 電荷・BV マスター作用を構成し量子化の障害方程式を整理。"
+    },
+    {
+      "arxiv_id": "2611.35128",
+      "title": "Vacuum diffraction and locality for relativistic quantum fields",
+      "authors": [
+        "Karl-Peter Marzlin",
+        "L. M. Farrell"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.35128",
+      "abstract": "We expand the field operator of a charged relativistic scalar field in terms of localized wavepackets. Each wavepacket is characterized by its mean position and momentum, which serve as phase space coordinates. Well-known issues with locality in relativistic quantum fields mandate that the mode operators for each wavepacket must include both particle and anti-particle contributions. The localized mode operators enable us to define a detector that measures the number of particles within a finite volume. An approximate local vacuum state can then be defined as a state in which this detector does not trigger. The finite size of the detector also works as an aperture that generates a diffraction pattern in the vacuum fluctuations. The mode operators obey a dynamical equation that can be derived from the Klein-Gordon equation. We solve these equations for a homogeneous electric field and show that the results are in good agreement with the original predictions for the Schwinger effect. Furthermore, we show that, if the electromagnetic fields are approximately homogeneous across the width of a wavepacket, the dynamical equation corresponds to the classical Vlasov equation with quantum corrections. The leading correction results from the change in proper time when the particle is accelerated by electromagnetic fields.",
+      "score": 89,
+      "reason": "🌊📦✨🎯 相対論的スカラー場を位置と運動量で指定した局在波束で展開！粒子・反粒子を混ぜた局所モード演算子で有限体積の検出器を作る、波束形式好みに直撃😍🔥",
+      "summary": "🧮⚡ 「検出器が鳴らない」状態として近似局所真空を定義し、検出器の有限サイズが真空揺らぎに回折を生む。一様電場で運動方程式を解き Schwinger 効果の既知の結果と一致。"
+    },
+    {
+      "arxiv_id": "2611.35362",
+      "title": "Field theoretic approach to photodetection via decaying oscillators",
+      "authors": [
+        "Samin Tajik",
+        "William G. Unruh"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.35362",
+      "abstract": "We develop a field-theoretic model of photodetection in which the detector is represented by $N$ harmonic oscillators that are linearly coupled to the radiation field and decay into a set of output channels, where the energy absorbed from the field is converted into excitations of the oscillators and is then transferred into the output channels, producing a measurable detection of the signal that the input field carries. Starting from the system's Lagrangian, we derive the detector's dynamics and the corresponding measurement statistics from quantum field correlations. We illustrate how coherent and squeezed inputs modify the counting statistics, and we identify the parameter ranges in which the detector approximates an ideal broadband photodetector versus a narrowband mode analyzer. We show that with appropriate tuning, by matching the couplings of the fields to the oscillators, we get the maximum signal in the output channels. For a two-mode squeezed vacuum as an input, we show how the quantum correlation between the modes can be detected in this model.",
+      "score": 85,
+      "reason": "📸🌊✨ 光検出器を減衰する調和振動子 N 個でモデル化し、ラグランジアンから計数統計まで場の理論で導出！コヒーレント・スクイーズド入力の扱いが測定論好みに刺さる😍",
+      "summary": "🧮🔍 振動子が場のエネルギーを吸収し出力チャネルへ渡す模型で、広帯域光検出器と狭帯域モード分析器になる条件を特定。結合の整合で信号最大化、二モードスクイーズド真空の相関検出も示す。"
+    }
+  ]
+}
