@@ -1,0 +1,78 @@
+{
+  "total_fetched": 458,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.38145",
+      "title": "Why S exists: the Haag-Ruelle theory",
+      "authors": [
+        "Aditya Hebbar",
+        "Thomas Pochart",
+        "Balt C. van Rees"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2611.38145",
+      "abstract": "Any Wightman quantum field theory with an isolated single-particle representation in its spectrum also contains the associated Fock spaces of multi-particle 'in' and 'out' states. The S-matrix can then be defined as the overlap between these states, and therefore exists in any such theory. We review this fundamental result in mathematical physics, known as the Haag-Ruelle theory. Our presentation is mathematically rigorous and entirely self-contained, requiring only basic knowledge of quantum field theory and functional analysis. Compared to earlier literature we streamline some proofs, consider arbitrary spacetime dimension $d$, and provide a useful spacetime picture: operators creating the particles are approximately localized in spacetime regions that move off to infinity along the directions defined by the particles' velocities. We also show that the S operator is a contraction and use that to deduce that 2-to-2 partial waves are $L^\\infty$ functions bounded by 1.",
+      "score": 89,
+      "reason": "🌊📦✨🔥🎯 S行列がなぜ存在するかを漸近状態の構成から厳密に示すレビュー！粒子を生む演算子が速度方向へ飛び去る時空描像は、波束形式で散乱を考える立場にど真ん中で効くはず🚀",
+      "summary": "📐🧮 Wightman場の理論で孤立した1粒子スペクトルがあれば多粒子in/out Fock空間が作れることを任意次元で自己完結に証明。S演算子が縮小写像で2→2部分波が1以下と導出🌟"
+    },
+    {
+      "arxiv_id": "2611.37994",
+      "title": "Primordial structure from Higgs fluctuations in unimodular gravity",
+      "authors": [
+        "Francisco Plaza",
+        "Gabriel Le'on",
+        "Lucila Kraiselburd"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2611.37994",
+      "abstract": "The precise origin of the inflationary dynamics and the nature of the field responsible for generating primordial perturbations are still open problems in modern cosmology. In this context, we propose an alternative model of cosmic inflation based on nonconservative unimodular gravity (UG) and the Standard Model Higgs field. The inflationary background is driven by a dynamical ``cosmological constant'' $Q$ of the gravitational sector, while the Higgs acts as a spectator field whose fluctuations source the primordial scalar perturbations. We develop the background dynamics and cosmological perturbation theory of the model and derive the resulting scalar power spectrum. We show that the model admits parameter configurations compatible with the amplitude and spectral index of the primordial power spectrum inferred from CMB observations, and also with the most precise top quark and Higgs boson mass measurements. Depending on the chosen masses, which may yield positive or negative values of the Higgs quartic coupling $\\lambda$, the model is viable for positive values and potentially viable for negative values, at least in this preliminary analysis. Together with its viability for small values of the non-minimal coupling $\\xi$, these are two notable differences that make the model more versatile than standard Higgs inflation.",
+      "score": 86,
+      "reason": "🏔️⚛️🌌🔥✨ 標準模型ヒッグスのゆらぎが原始揺らぎの種になるインフレーション模型！トップ・ヒッグス質量と四点結合λの符号まで絡むので、ヒッグスインフレ好きにはたまらない🎉",
+      "summary": "🧮🌀 非保存型ユニモジュラー重力の動的「宇宙項」がインフレを駆動し、ヒッグスは傍観場として曲率揺らぎを生成。振幅とスペクトル指数がCMBと両立するパラメータ域を提示📊"
+    },
+    {
+      "arxiv_id": "2611.38193",
+      "title": "Explicit CP-violating effects on Spin-0 Dark Matter in the I(2+1)HDM with a $Z_2$ symmetry",
+      "authors": [
+        "A. Dey",
+        "J. Hern'andez-S'anchez",
+        "C. G. Honorato",
+        "S. Moretti",
+        "T. Shindou"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.38193",
+      "abstract": "We investigate the phenomenological consequences of explicit CP-Violating (CPV) effects in the scalar sector of the Inert $(2+1)$ Higgs Doublet Model (I(2+1)HDM), a 3-Higgs-Doublet Model (3HDM) in which two inert doublets are odd under a $Z_2$ symmetry while the third is $Z_2$ even and corresponds to the Standard Model (SM) Higgs doublet. In the so-called `dark democracy' scenario the scalar potential retains two physical phases, which turn the four neutral inert states into mixtures of CP eigenstates and, in particular, provide different gauge couplings with respect to those in the CP-Conserving (CPC) limit. Taking the lightest inert state as the Dark Matter (DM) candidate, we select Benchmark Points (BPs) for which the lightest inert scalar provides a subdominant but cosmologically viable DM component, compatible with present direct- and indirect-detection limits. Furthermore, we discuss whether the CPV and the CPC regimes can be told apart at a future $e^+e^-$ collider through the process $e^+ e^- \\to l^+ l^- + E_T^{\\mathrm{miss}}$. We find that the pseudorapidity of the final-state leptons and their angular separation $\\Delta R(l^+,l^-)$ contribute to separate the two regimes and that triple products built out of the initial- and final-state momenta together with the missing transverse energy ($E_T^{\\mathrm{miss}}$) provide a further critical discriminator.",
+      "score": 86,
+      "reason": "🤝👀✨🌑🔥 共同研究者の論文！3ヒッグス二重項模型でinert状態を暗黒物質にし、明示的CP破れの効果を追う。ヒッグスポータル系DMの延長として要チェック🎯",
+      "summary": "⚖️🧪 I(2+1)HDMの「dark democracy」で2つの物理的位相がinert中性状態をCP混合させゲージ結合を変える。直接・間接検出と両立するベンチマークと将来e⁺e⁻での識別を議論🔍"
+    },
+    {
+      "arxiv_id": "2611.41526",
+      "title": "Thermal attractor to General Relativity in vacuum Induced Gravity",
+      "authors": [
+        "Andrea Giusti",
+        "Gaetano Fiore"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2611.41526",
+      "abstract": "We investigate the attractor-to-General-Relativity mechanism in vacuum induced gravity within spatially-flat, expanding, homogeneous, and isotropic cosmology. Taking advantage of the equivalence with Brans-Dicke gravity with positive constant coupling and a quadratic potential, we provide a proof of future global existence and convergence to a family of de Sitter solutions. Then, for a future-directed scalar-field gradient, we show that the evolution remains in the ``cooling region'' of the thermodynamic expansion-temperature diagram and approaches the zero-temperature GR equilibrium. These results corroborate the thermodynamic description of the attractor to GR in this setting and complement earlier investigations based on dynamical systems and exact solutions.",
+      "score": 85,
+      "reason": "🌡️🌌🔁✨🎉 誘導重力がGRへ引き寄せられる「熱的アトラクター」を厳密証明！Brans-Dicke型やスケール不変重力の宇宙論的な落ち着き先を考えるのにそのまま使える🔥",
+      "summary": "📐🧠 正定数結合・二次ポテンシャルのBrans-Dicke等価性を使い、平坦FLRWでde Sitter族への大域存在と収束を証明。スカラー勾配が未来向きなら冷却領域に留まりGR平衡へ🧊"
+    }
+  ]
+}

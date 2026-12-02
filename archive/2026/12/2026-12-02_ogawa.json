@@ -1,0 +1,75 @@
+{
+  "total_fetched": 458,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.38371",
+      "title": "Separating State Dependence from Noncommutativity in Quantum Uncertainty Relations",
+      "authors": [
+        "Haruki Yamashita",
+        "Kenta Koshihara",
+        "Aina Mayumi",
+        "Gen Kimura"
+      ],
+      "categories": [
+        "quant-ph",
+        "math-ph",
+        "math.FA",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2611.38371",
+      "abstract": "The Robertson uncertainty relation establishes a fundamental connection between quantum uncertainty trade-offs and the noncommutativity of observables. In this relation and many of its generalizations, however, noncommutativity enters through state-dependent quantities, and the resulting lower bounds can vanish for certain states even when the observables do not commute. In this paper, we seek to separate state dependence from noncommutativity by constructing lower bounds that factorize into a coefficient depending only on the state and a measure of noncommutativity. Using the squared Schatten-$p$ norm of the commutator as this measure, we derive a family of strengthened Robertson--Schr\\\"odinger uncertainty relations for finite-dimensional quantum systems in which the covariance and commutator terms are supplemented by a nonnegative term of this factorized form. The coefficient of this additional term depends only on the two smallest eigenvalues of the density operator and is optimal for each fixed state, even when the Robertson--Schr\\\"odinger terms are retained. For noncommuting observables in full-rank states, the additional term remains strictly positive even when the Robertson--Schr\\\"odinger lower bound vanishes, thereby quantifying \"hidden\" noncommutative uncertainty. We further show that the trace-norm case ($p=1$) yields the strongest lower bound within the family, while all members reduce to the same exact identity for arbitrary qubit states and observables.",
+      "score": 90,
+      "reason": "⚖️🔍✨ Robertson型不確定性関係から状態依存性と非可換性をきれいに分離！下限が消える状態でも効く強化版で、時間-エネルギー関係の議論にも応用できそう🎯",
+      "summary": "🧮 有限次元系で交換子のSchattenノルムと密度演算子の最小2固有値だけで決まる係数の積を加え、Robertson–Schrödinger関係を強化。係数は各状態で最適📐"
+    },
+    {
+      "arxiv_id": "2611.41719",
+      "title": "Timed photon count can show deviation from classicality in coherent state photon counting",
+      "authors": [
+        "Tahmeed Hossain"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.41719",
+      "abstract": "Photon counting cannot certify any departure of coherent light from classicality: the counting record of coherent states, however time-resolved, is reproduced by a classical stochastic field. We first prove a sharper, state-independent obstruction: any observables jointly measurable with the photon numbers of two modes necessarily commute with one another, so the complete counting-compatible data of any input state admits a noncontextual hidden-variable model. We then attach to each of two photodetectors a quantum clock in the sense of Stoica, a system whose Hamiltonian generates translations and carries a self-adjoint time operator $\\hat\\tau_k$. We show that $\\hat\\tau_k$ is canonically conjugate, in Weyl form, to the station energy $E_k=H_{C,k}+\\omega N_k$ -- the clock dilates the Pauli-forbidden conjugate of the counting energy -- and each detected quantum is time-stamped by depositing its energy in the clock, so detection conserves $E_k$. The two pairs $(\\hat\\tau_k,E_k)$ replace the two canonical pairs of the continuous-variable state-independent contextuality construction of Plastino and Cabello. The resulting Peres-Mermin square consists of nine $\\pm1$ observables that commute with both photon counts and are conserved by the counting dynamics, yet attain $\\chi=6>4$ identically, for every input state and arbitrary, even thermal, clock states, while the counting marginals remain exactly Poissonian and undisturbed. The timed photon-count record of coherent light thus deviates maximally from noncontextual classicality, while the untimed record never can. Ideal clocks are not required: a cyclic $M$-level register, minimally one qubit per detector, realizes the square exactly; hard-wall registers converge exponentially; and one station already suffices algebraically. All operator identities are verified numerically.",
+      "score": 88,
+      "reason": "⏱️🕰️💡 検出器に自己共役な時間演算子を持つ量子時計を付けると、コヒーレント光の計数でも非古典性が見える！時間演算子とエネルギーの正準共役がど真ん中🔥",
+      "summary": "📊 光子計数と同時測定可能な観測量は可換で非文脈的隠れ変数模型を許すと証明。時計の時間演算子が検出局エネルギーとWeyl形式で正準共役になり、文脈性構成が可能に🧩"
+    },
+    {
+      "arxiv_id": "2611.41848",
+      "title": "A Microscopic Approach to Gravitationally Induced Entanglement of Quantum Clocks",
+      "authors": [
+        "Moslem Zarei"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.41848",
+      "abstract": "We investigate the dynamics of entanglement generation between two quantum clocks mediated by gravitational interactions within a quantum Boltzmann equation (QBE) framework. We model each clock as a two level system (characterized by spinor quantum field) prepared in a coherent superposition of internal energy eigenstates. We then analyze how gravitational coupling generates quantum correlations between spatially separated clocks. Our formalism incorporates relativistic time dilation effects together with graviton mediated interactions. This allows us to study the interplay between internal clock dynamics and weak spacetime curvature at a microscopic level. Within this approach we derive the orthogonalization time - the minimal time required for a clock state to evolve into an orthogonal state - and show how gravitational interactions modify this fundamental timescale. We find that entanglement arises from energy dependent phase shifts generated by gravitational potentials and by graviton mediated forward scattering processes appearing in the QBE. Our results provide a microscopic description of gravitationally induced entanglement between quantum clocks and connect quantum field theoretic techniques with recent proposals for probing the quantum nature of gravity using quantum clocks.",
+      "score": 87,
+      "reason": "🕰️🌍🔗 重力で量子時計どうしがもつれる過程を微視的に扱い、直交化時間(量子速度限界)が重力でどう変わるかを導出！時計と速度限界の両方に刺さる✨",
+      "summary": "🧮 2準位の時計を量子ボルツマン方程式で記述し、時間の遅れと重力子媒介の前方散乱を取り込む。エネルギー依存の位相シフトがもつれを生み、直交化時間を修正⏳"
+    },
+    {
+      "arxiv_id": "2611.41638",
+      "title": "Continuous family of time-optimal control protocols for various constraints",
+      "authors": [
+        "Maxim S. Shamsutdinov",
+        "Ekaterina S. Lebedeva",
+        "Andrei A. Stepanenko",
+        "Maxim A. Gorlach"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "url": "https://arxiv.org/abs/2611.41638",
+      "abstract": "Many applications require to bring the quantum system to the prescribed state within the minimal possible time. The optimal control needed for such a purpose naturally depends on the constraints imposed on the system Hamiltonian by the physical setup. Here we construct a family of time-optimal controls for a broad class of constraints on the Hamiltonian revealing the dependence of the quantum speed limit on the specific structure of the constraints. We illustrate our results on the problem of quantum state transfer in few-qubit lattices and trace the evolution of the optimal control depending on the structure of the constraints.",
+      "score": 86,
+      "reason": "🏎️⚡🎛️ 制約の構造ごとに時間最適制御の族を構成し、量子速度限界がハミルトニアン制約にどう依存するかを明らかに！QSLを実際の制御で考えるのに良い題材✨",
+      "summary": "📐 ハミルトニアンへの広いクラスの制約に対し時間最適な制御を連続族として構成。少数量子ビット格子での状態転送を例に、制約構造に応じた最適制御の変化を追跡🔄"
+    }
+  ]
+}

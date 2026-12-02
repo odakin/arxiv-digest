@@ -1,0 +1,117 @@
+{
+  "total_fetched": 458,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.40269",
+      "title": "Narrow-band constraints on primordial gravitational waves from CMB temperature and polarization",
+      "authors": [
+        "Yuki Inoue",
+        "Masashi Hazumi",
+        "Hsiang-Yu Huang"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2611.40269",
+      "abstract": "We calculate the cosmic microwave background (CMB) response to finite wavenumber bands and derive observational constraints over a broad range of scales without assuming a global shape for the primordial gravitational-wave spectrum. We generalize the semi-analytic EE and BB formalism to TT, TE, and the deflection curl, and combine it with direct CLASS calculations to evaluate 25 bands. The maximum band center, $k_c\\simeq139\\,\\mathrm{Mpc}^{-1}$, extends the numerical analysis of Namikawa et al., whose maximum center is approximately $7.8\\,\\mathrm{Mpc}^{-1}$, by a factor of about 18. We retain the TT-TE-EE correlations in the public Planck, ACT, and SPT covariance matrices and combine five experiments, including BICEP/Keck and POLARBEAR. Assuming independence between experiments, the strongest combined 95\\% credible upper limit on the band-averaged density is $\\langle\\Omega_{\\rm GW}\\rangle_{k,95}h^2=2.9\\times10^{-16}$ at $k_c\\simeq7.8\\times10^{-3}\\,\\mathrm{Mpc}^{-1}$, a factor of about 2.6 tighter than the published BB limit of Namikawa et al. Near $k\\sim1\\,\\mathrm{Mpc}^{-1}$, the limit reaches $1.6\\times10^{-12}$ in the band centered at $k_c\\simeq0.78\\,\\mathrm{Mpc}^{-1}$, a factor of about 52 tighter than their published TT limit. These comparisons include differences in data, likelihoods, and density-conversion conventions. Maximizing the five-experiment upper limit within a specified common-correlation family, $0\\le\\rho\\le0.95$, gives limits 1.0-1.5 times those obtained under independence. These conditional limits quantify the temperature and polarization sensitivity to localized primordial gravitational waves up to high wavenumber.",
+      "score": 95,
+      "reason": "🌌📡🔥 原始重力波スペクトルの形を仮定せず、CMBのTT/TE/EE/BBから25の波数帯ごとに上限を出した！衛星B-mode計画の発見空間を考えるのにど真ん中🎯",
+      "summary": "📊 半解析EE/BB形式をTT・TE・曲率偏向に拡張しCLASSと併用。Planck・ACT・SPT・BICEP/Keck・POLARBEARを組み合わせ、最強上限は従来比約2.6倍改善🚀"
+    },
+    {
+      "arxiv_id": "2611.40222",
+      "title": "Fast finite-width CMB B modes from narrow primordial spectra",
+      "authors": [
+        "Yuki Inoue"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2611.40222",
+      "abstract": "Direct calculation of the cosmic microwave background (CMB) $B$-mode spectrum sourced by high-wavenumber primordial gravitational waves requires resolving rapidly oscillating tensor evolution and projection kernels, making extensions to higher wavenumbers computationally expensive. We derive analytic expressions for the response to a narrow primordial band using a thin-recombination-layer approximation and the Wentzel--Kramers--Brillouin (WKB) approximation, obtaining the low-multipole scaling $D_\\ell\\propto\\ell(\\ell+1)k_c^{-4}$. We extend this treatment to a semi-analytic calculation that retains the finite width of recombination and the relative phase between the tensor wave and the projection kernel, allowing rapid evaluation at high multipoles. For five bands centered at $k_c=0.78$--$7.81\\,{\\rm Mpc}^{-1}$, the spectra agree with refined CLASS calculations to within 3.8\\% over $2\\leq\\ell\\leq5000$. With precomputed backgrounds, single-thread generation takes 2.6--3.2 CPU seconds per band, corresponding to estimated speedups of $1.5\\times10^3$--$5.8\\times10^4$ relative to CLASS costs inferred from representative subbands. This reduction in computational cost enables us to extend the spectra to $k_c\\simeq140\\,{\\rm Mpc}^{-1}$, where direct calculations are expensive. A conditional application to BICEP/Keck data through the 2015 season illustrates how the high-wavenumber extrapolation affects amplitude bounds.",
+      "score": 92,
+      "reason": "⚡🌀📈 狭帯域の原始重力波が作るB-modeスペクトルを数秒で計算できる半解析手法！高波数のテンソル寄与をフォアキャストで回すのにすごく便利そう✨",
+      "summary": "🧮 薄い再結合層近似とWKBで狭帯域応答を解析的に導出し、再結合の有限幅と位相を残した半解析計算へ拡張。ℓ≤5000でCLASSと3.8%以内一致、1.5×10³倍以上高速🏎️"
+    },
+    {
+      "arxiv_id": "2611.41231",
+      "title": "Analytical model of the LSPE-Strip polarimeters",
+      "authors": [
+        "Aniello Mennella",
+        "Marco Bersanelli",
+        "Barbara Caccianiga",
+        "Silvia Caprioli",
+        "Giorgia Caruso",
+        "Loris Colombo",
+        "Francesco Cuttaia",
+        "Cristian Franceschet",
+        "Ricardo G'enova Santos",
+        "Massimo Gervasi",
+        "Riccardo Guido",
+        "Roger Hoyland",
+        "Federico Incardona",
+        "Michael Jones",
+        "Carlos H. L'opez Caraballo",
+        "Davide Maino",
+        "Michele Maris",
+        "Gianluca Morgante",
+        "Fabio Paonessa",
+        "Oscar Peverini",
+        "Roberto Puddu",
+        "Sabrina Realini",
+        "Jos'e-Alberto Rubi~no-Mart'in",
+        "Stefano Sartor",
+        "Angela Taylor",
+        "Luca Terenzi",
+        "Maurizio Tomasi",
+        "Fabrizio Villa",
+        "Giuseppe Virone",
+        "Andrea Zacchei",
+        "Mario Zannoni"
+      ],
+      "categories": [
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2611.41231",
+      "abstract": "In this paper we present and discuss the analytical model of the LSPE-Strip pseudo-correlation polarimeters response. We start from the model describing the ideal case in which the two polarimeter legs are perfectly balanced and then derive equations describing the general case. Using first-order expansions we study the systematic effects induced by deviations from the ideal case in the various polarimeter components and compare the analytical estimates with measured data where available. We show that the main systematic effects are a leakage from intensity to polarization of $\\sim 0.6\\%$ caused by the OMT imperfect polarization discrimination and a $Q\\leftrightarrow U$ correlation caused mainly by the phase mismatch in the amplifiers. The first effect is within the Strip systematic effects requirements, while the second can be corrected in data analysis developing a correlated noise model.",
+      "score": 89,
+      "reason": "🛰️🔧📡 偏光計の解析モデルで系統誤差を一つずつ分解！強度→偏光リークやQ↔U相関の出どころが見えるので、衛星の装置系統の考え方にも直結🎯",
+      "summary": "📐 LSPE-Stripの擬似相関偏光計の応答を理想ケースから一般化。主な系統はOMTの偏光分離不完全による約0.6%のI→Pリークと、増幅器位相ずれによるQ↔U相関🔍"
+    },
+    {
+      "arxiv_id": "2611.41134",
+      "title": "A statistical framework for the modelling of synchrotron emission",
+      "authors": [
+        "Zheng Zhang",
+        "Jens Chluba",
+        "Robert Watson"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "url": "https://arxiv.org/abs/2611.41134",
+      "abstract": "Flexible and fast synchrotron models are needed to interpret and separate emission components across radio and cosmic microwave background (CMB) frequencies. We develop a statistical framework for predicting and fitting optically thin synchrotron emission with Faraday rotation. It approximates spectra as linear combinations of basis spectra derived from single-electron radiation, weighted by generalised moments of the electron population, magnetic field and Faraday depth, including the correlations between them. The moments can be fitted as linear unknowns or linked through a specified population model. Tests on power-law, curved and aged electron populations, including correlated ensembles, demonstrate accurate predictions and representations of intensity and linear polarisation. Retaining correlations through joint moments avoids biases that arise when assuming statistical independence. At low noise, the intensity fits also outperform the tested empirical spectral laws for spectra that depart from a curved power law. Extrapolating lower-frequency fits to CMB frequencies, we find that the in-band spectral shape does not by itself fix the high-frequency departure from a power law, because for the examples used here the high-energy electrons that dominate at CMB frequencies are only weakly constrained by lower-frequency data. With broad frequency coverage and low noise, fits without an assumed electron spectrum extrapolate the tested smooth spectra to within a few per cent. An electron-spectrum model that contains the true spectrum reaches this accuracy from narrower bands and noisier data, while an incorrectly chosen model can fit the band within the noise but still miss the extrapolated intensity by tens of per cent. Because the moments are explicitly defined by the distribution, the fits also constrain the underlying physical parameters.",
+      "score": 88,
+      "reason": "🌠🧲📊 シンクロトロン前景を素早く柔軟にモデル化する統計的枠組み！成分分離でのバイアスを避ける工夫があって、B-modeの前景除去に効きそう✨",
+      "summary": "🧮 単一電子放射の基底スペクトルを電子分布・磁場・Faraday深さのモーメントで重ね、偏光とFaraday回転込みで予言。相関を保持すると独立仮定のバイアスを回避📡"
+    },
+    {
+      "arxiv_id": "2611.38373",
+      "title": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
+      "authors": [
+        "Asantha Cooray",
+        "Alessandro Melchiorri"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2611.38373",
+      "abstract": "We test two ways to raise the Hubble constant inferred from the cosmic microwave background, energy injection before recombination and a scaling symmetry of the cosmological observables, using Planck, ACT DR6, CMB lensing, DESI DR2 baryon acoustic oscillations and Pantheon+ supernovae, with and without the SH0ES calibration. Without SH0ES, minimal thermo-coupled early dark energy gives H_0=69.2\\kms at its best fit; at H_0=71\\kms its effective $\\chi^2$ lies $16.2$ above the \\LCDM{} minimum, while axion-like early dark energy lies $8.7$ below it. Planck polarization at $200\\le\\ell<400$ accounts for most of the penalty in the thermo-coupled model. The scaling symmetry, realized with a mirror dark sector and correlated changes in the fine-structure constant $\\alpha$ and the electron mass, admits fits at H_0\\simeq72--75\\kms after refitting the cosmological parameters. At the scaling benchmark $\\lambda=1.077$, the synchronous and exact-copy dark-atom models give a cosmic age of $12.75$\\,Gyr. Relative to \\LCDM{}, their effective $\\chi^2$ changes by $-1.7$ and $-3.3$ without SH0ES, and by $-31.4$ and $-33.0$ with SH0ES. For a thermal mirror sector present during nucleosynthesis at this benchmark, the best-fit change in $\\alpha$ is $-2.43\\%$ when only $\\alpha$ varies and $-3.65\\%$ at fixed hydrogen binding energy, for our baseline inputs. Both shifts have the opposite sign to the recombination shift. Electron--positron annihilation can drive the latter through a scalar field. Equivalence-principle tests then require a switch of the coupling, here a second field. In this two-field example the origin of the damping remains open, as does the origin of the mirror baryon asymmetry if the sector is produced after nucleosynthesis. The data thus do not exclude the scaling symmetry, but a complete model that realizes it is still missing.",
+      "score": 87,
+      "reason": "🔭⚖️🔥 ACT DR6とDESI DR2を入れてHubble張力の解決策を比較！初期ダークエネルギー型とスケーリング対称性の明暗がはっきり出ていて、張力の現状把握に◎",
+      "summary": "📊 Planck・ACT DR6・CMBレンズ・DESI DR2・Pantheon+で検証。熱結合EDEはPlanck偏光が強く制限、アクシオン型EDEやミラー暗黒セクター型はH₀≃72–75を許容🌌"
+    }
+  ]
+}

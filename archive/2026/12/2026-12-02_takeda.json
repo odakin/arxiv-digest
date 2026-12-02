@@ -1,0 +1,82 @@
+{
+  "total_fetched": 458,
+  "scored_papers": [
+    {
+      "arxiv_id": "2611.39661",
+      "title": "Witnessing internal polarization entanglement of single photons with two-photon interference",
+      "authors": [
+        "Guilherme P. Tempor~ao"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.39661",
+      "abstract": "A partially polarized photon can result from two distinct mechanisms: the coupling of its polarization to another internal degree of freedom, such as time of arrival or frequency, or the entanglement of its polarization with an external environment. In a previous work [G. P. Tempor\\~ao et al., Phys. Rev. A 109, 022402 (2024)], it was shown that Hong-Ou-Mandel (HOM) interference between two copies of a photon, one of which is subjected to each of the Pauli operators, can distinguish these mechanisms, provided only one of them is present. In this work, we show that the same four measurements can be employed to certify ``internal'' entanglement, even when the photons are also entangled with the environment or are in an incoherent mixture of pure states. By averaging the coincidence probabilities, one of the photons is subject to a completely depolarizing channel, which gives us the purity of the remaining degrees of freedom without resolving them; comparing it with the purity of the whole photon implements a known separability criterion as a linear combination of coincidence probabilities. We specify the conditions for reliable internal entanglement certification and analyze the main experimental imperfections. We apply the method to detection of polarization--frequency entanglement induced by the fine-structure splitting in quantum dots, without temporal or spectral resolution and without a source model. We also show that the method generalizes to qudits.",
+      "score": 90,
+      "reason": "💡👯🔍 HOM二光子干渉で単一光子内部の偏光もつれを判定！環境とのもつれや混合が同時にあっても使えるので、二光子干渉で状態を読む話にど真ん中🎯",
+      "summary": "🧮 片方にパウリ演算を施した4通りのHOM同時計数を平均すると完全脱偏光チャネルになり、残りの自由度の純度が得られる。全体の純度と比べて分離可能性を判定✨"
+    },
+    {
+      "arxiv_id": "2611.38145",
+      "title": "Why S exists: the Haag-Ruelle theory",
+      "authors": [
+        "Aditya Hebbar",
+        "Thomas Pochart",
+        "Balt C. van Rees"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2611.38145",
+      "abstract": "Any Wightman quantum field theory with an isolated single-particle representation in its spectrum also contains the associated Fock spaces of multi-particle 'in' and 'out' states. The S-matrix can then be defined as the overlap between these states, and therefore exists in any such theory. We review this fundamental result in mathematical physics, known as the Haag-Ruelle theory. Our presentation is mathematically rigorous and entirely self-contained, requiring only basic knowledge of quantum field theory and functional analysis. Compared to earlier literature we streamline some proofs, consider arbitrary spacetime dimension $d$, and provide a useful spacetime picture: operators creating the particles are approximately localized in spacetime regions that move off to infinity along the directions defined by the particles' velocities. We also show that the S operator is a contraction and use that to deduce that 2-to-2 partial waves are $L^\\infty$ functions bounded by 1.",
+      "score": 88,
+      "reason": "🌊📦⚛️ S行列の存在を漸近状態から厳密に示すレビュー！粒子を作る演算子が速度方向に飛び去る時空描像は、平面波を超えた波束での散乱にそのまま効く✨",
+      "summary": "📐 孤立した1粒子スペクトルを持つWightman場の理論でin/out Fock空間を任意次元で構成。S演算子が縮小写像であることと2→2部分波の上界も導出🧮"
+    },
+    {
+      "arxiv_id": "2611.41483",
+      "title": "Three-qubit entanglement in QED scattering with an entangled spectator",
+      "authors": [
+        "Debanil Chowdhury",
+        "Maaz Khan",
+        "Indranil Chakrabarty",
+        "Subhadip Mitra"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2611.41483",
+      "abstract": "Adding an entangled, non-interacting spectator to a two-body collision opens a window to study three-qubit correlations from a fundamental perspective. We examine seven representative tree-level quantum electrodynamics (QED) processes in this setup to investigate whether elementary scattering can generate genuine tripartite entanglement, distinguish between the inequivalent Greenberger-Horne-Zeilinger (GHZ) and W classes, and produce genuine tripartite nonlocality. Analysing the post-selected helicity states with the tangle, the generalised geometric measure, and the $\\pi$-tangle reveals a kinematic inversion between a spectator entangled with one colliding particle and an initial GHZ state. Mass-induced helicity flips drive entanglement generation at low momentum at the cost of event rate, whereas helicity conservation protects an initial GHZ state at high momentum. Channel structure and selection rules also govern the entanglement class. Compton scattering and the Breit-Wheeler process generate exclusively W-class states with an identically vanishing tangle. For a GHZ input, photon-pair production converts the state into the W class at a scattering angle of $\\pi/2$, while pure $s$-channel annihilation decouples the spectator completely. Finally, mapping a certified numerical lower bound on Svetlichny's inequality, benchmarked against an analytical upper bound, establishes genuine tripartite nonlocality in both setups.",
+      "score": 86,
+      "reason": "⚛️🔗🎯 QED散乱にもつれた傍観粒子を加えて三体もつれを調べる！散乱過程で生まれるもつれのクラス分けで、素粒子でのもつれ研究の参考になりそう✨",
+      "summary": "🧮 7つの樹準位QED過程でGHZ/Wクラスと三者非局所性を解析。質量によるヘリシティ反転が低運動量でもつれを生み、Compton散乱等はWクラスのみを生成📊"
+    },
+    {
+      "arxiv_id": "2611.41647",
+      "title": "Entanglement swapping through a spin-orbit hybrid qubit interface",
+      "authors": [
+        "Javier Fern'andez",
+        "Philipp Oleynik",
+        "Kiki Dekkers",
+        "Maddox Aherin",
+        "Lorenzo Marrucci",
+        "Bruno Piccirillo",
+        "Filippo Cardano",
+        "Gerard J. Machado",
+        "Adam Vall'es",
+        "Andrew Forbes",
+        "Jonathan Leach"
+      ],
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2611.41647",
+      "abstract": "The fragility of orbital angular momentum (OAM) complicates distributing spatial-mode entanglement over long distances. In both optical fibre and turbulent free space, polarization is far more resilient, but only offers access to two dimensions. We realize an entanglement-swapping node designed to combine the high dimensions of OAM with the resilience of polarization: two OAM-entangled photon pairs are generated by spontaneous parametric down-conversion in a single crystal, and the intermediary photons are mapped onto polarization qubits by q-plates and single-mode fibre coupling before interfering at a beam splitter. We certify the swapped entanglement with a witness built from correlations in three mutually unbiased bases, which exceeds the separable bound by more than nine times its statistical uncertainty, and the least favourable separable state reaches the measured value with probability $p\\approx3\\times10^{-15}$. As the joint measurement acts only on polarization, the node is by design compatible with single-mode fibre and free-space links, and the topological charge of the q-plates sets the swapped OAM subspace, offering a route towards multi-dimensional repeater nodes.",
+      "score": 85,
+      "reason": "🌀🔗💡 SPDCのOAMもつれ対2組で、中間光子を偏光に変換してビームスプリッタで干渉させるもつれ交換！二光子干渉の実験系として面白い✨",
+      "summary": "🔬 1つの結晶で作った2組のOAMもつれ対をq-plateで偏光量子ビットへ写し、BSで干渉。3つの相互不偏基底の相関から作った証拠で統計誤差の9倍超の分離限界超え📈"
+    }
+  ]
+}
