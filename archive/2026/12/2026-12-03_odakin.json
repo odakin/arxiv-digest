@@ -1,0 +1,92 @@
+{
+  "total_fetched": 311,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.01286",
+      "title": "Baryon Number Generation from Dilaton-Skyrmion Dynamics: A Proof-of-Principle Study",
+      "authors": [
+        "Xin-Ru Wang",
+        "Shinya Matsuzaki"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.01286",
+      "abstract": "We propose a mechanism for baryon number generation in a scale-invariant Skyrme model with a dilaton, identified with a sigma meson which is formed as the quark-bilinear in terms of the underlying QCD-like theory. An initial displacement of the dilaton from its minimum, assumed to be provided by a supercooled chiral phase transition, triggers its dynamical evolution. The time evolution of the dilaton makes the boundary condition of the pion field time-dependent, and the flux through the boundary violates the conservation of the topological baryon number, without invoking any additional baryon-number-violating operator. The CP violation is supplied by a chiral chemical potential, which can be present as a \\(P\\)-odd background in the chiral phase transition epoch. Because of its topological nature, the generated asymmetry is not subject to washout once the dilaton evolution stops. The formalism is formulated in terms of dimensionless quantities and depends only on dimensionless ratios of masses and couplings, so it applies to any strongly coupled gauge theory with a skyrmion-like soliton, from QCD to TeV-scale or even higher-scale theories. The yield for the QCD benchmark is predicted to be $\\sim 10^{-12} - 10^{-9}$, or less depending on the initial displacement of the dilaton consistently with the reheating back to the normal QCD thermal history. A full numerical treatment is needed to pin down the precise value.",
+      "score": 90,
+      "reason": "🤝🌀⚛️🔥✨ 共同研究者の論文！ディラトンの時間発展だけでスキルミオンのトポロジカルなバリオン数が生まれる、余分なバリオン数破れ演算子のいらないバリオン数生成機構🚀",
+      "summary": "🧮📐 スケール不変スキルミオン模型でディラトン(σ中間子)が過冷却カイラル相転移後に転がると境界条件が時間依存に。境界のフラックスでバリオン数が破れ、CPはカイラル化学ポテンシャルが供給🌟"
+    },
+    {
+      "arxiv_id": "2612.00123",
+      "title": "Heat kernel approach to the ultraviolet structure of Yang-Mills theories with universal extra dimensions",
+      "authors": [
+        "J. A. Ahuatzi-Avenda~no",
+        "A. J. Correa-Le'on",
+        "H. Novales-S'anchez",
+        "A. Sierra-Mart'inez",
+        "J. J. Toscano"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.00123",
+      "abstract": "We investigate the one-loop impact of $n$ flat extra dimensions on the effective action of a pure Yang-Mills theory, within the framework of the heat kernel technique. The non-local covariant Barvinsky-Vilkovisky expansion for the trace of the heat kernel was applied to calculate the functional determinants arising from the integration of the standard and Kaluza-Klein (KK) quantum fluctuations and regularized through dimensional regularization. Focusing on the UV limit, the Schwinger-DeWitt expansion is reproduced and the Seeley-DeWitt coefficients are studied. We explicitly calculate the KK contributions to the Seeley-DeWitt coefficients up to order $a_3(x)$ and analyze higher orders qualitatively. Except for the vanishing coefficient $a_1(x)$, all coefficients receive non-trivial local contributions. The KK contribution to the vacuum energy density is finite due to the compensation to the Gamma function poles by the trivial zeros of the Riemann zeta function. The resemblance of this result to the Casimir effect is commented. For higher-order coefficients, divergences arise from the poles of Epstein zeta functions when $n \\geq 2\\mathbf{n}-4$, where $2\\mathbf{n}$ is the dimension of the Seeley-DeWitt coefficient; these UV divergences are consistently renormalizable within the effective field theory approach. We examine the coupling constant beta function under the KK contributions. Due to the value $\\zeta(0)=-\\frac{1}{2}$, a competition between gauge and scalar KK modes triggers screening and anti-screening effects, respectively. This mechanism preserves asymptotic freedom for $n=1$, suppresses it for $2\\leq n\\leq 10$, and restores it for $n\\geq 11$. The associated Landau poles emerge within $10^7\\text{ GeV} \\leq \\Lambda_{\\text{Landau}} \\leq 10^{30}\\text{ GeV}$ for an electroweak reference scale, indicating that the theory maintains a robust perturbative regime over a wide energy range.",
+      "score": 88,
+      "reason": "🌌📏🔥🎯✨ 普遍的余剰次元(UED)の非可換ゲージ理論をヒートカーネルで解析！KK励起がUV構造や真空エネルギーにどう効くか、余剰次元好きにど真ん中🚀",
+      "summary": "🧮📐 n個の平坦な余剰次元を持つ純ゲージ理論の1ループ有効作用を共変ヒートカーネル展開で計算。KK寄与の熱核展開係数をa₃まで求め、真空エネルギーへのKK寄与は有限と示す🌟"
+    },
+    {
+      "arxiv_id": "2612.00232",
+      "title": "Baryogenesis in SO(10) asymptotic unification models",
+      "authors": [
+        "Aldo Deandrea",
+        "Wanda Isnard",
+        "Mohammed Omer Khojali",
+        "Tom Sampieri"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.00232",
+      "abstract": "We consider a SO(10) asymptotic unification model with one compactified extra-dimension on the orbifold $\\mathcal{S}_1 / \\mathbb{Z}_2 \\times \\mathbb{Z}_2'$. The gauge symmetry breaking in the extra dimension is implemented through appropriate parity assignments on the boundaries, giving a breaking pattern from SO(10) to the Pati-Salam group structure. As in other orbifold grand-unification constructions, the localization of chiral zero modes and the orbifold parities suppress dangerous proton decay operators while still allowing baryon number violating effects in the early Universe. We consider the scenario where baryogenesis occurs at the Pati-Salam breaking scale, showing that consistent baryon asymmetry values are produced when the compactification radius $R$ of the extra dimension is in the $10^{-14} - 10^{-16}$ GeV$^{-1}$ range, consistent both with proton decay limits and typical unification scale values.",
+      "score": 86,
+      "reason": "🏛️🌌⚡🔥✨ 5次元オービフォールド上のSO(10)漸近統一でバリオン数生成！余剰次元の境界パリティでゲージ対称性を破る構成で、余剰次元×BSMの好物ど真ん中🎉",
+      "summary": "🧮📐 S¹/Z₂×Z₂'でSO(10)をSU(4)×SU(2)×SU(2)へ破り、その破れのスケールでバリオン数生成。コンパクト化半径の逆数が10¹⁴〜10¹⁶GeVで陽子崩壊制限と両立する非対称性を得る🌟"
+    },
+    {
+      "arxiv_id": "2612.00097",
+      "title": "Conditional detection times are local observables in quantum field theory",
+      "authors": [
+        "Robin Simmons"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.00097",
+      "abstract": "A recent note by Anastopoulos and Savvidou, focusing on time of arrival or detection time observables, recalls and extends a no-go theorem restricting `local quantum coordinates'. We present an alternative set of properties for a time of arrival observable, closely related to Moretti's conditional spatial localisation observable, which evades the no-go theorems without sacrificing experimental relevance. This observable assumes that the experiment takes place successfully over some finite time interval, and asks when within that interval the particle arrives. We then show that these observables do indeed exist by constructing an infinite family of them. After studying this family in more detail, we speculate on a conditional quantum coordinate.",
+      "score": 85,
+      "reason": "⏱️🌊🔍🔥✨ 場の量子論で「いつ粒子が着いたか」を局所観測量として定義し直す！到着時間の禁止定理をかわす構成で、波束で測定を考える立場に刺さりそう🚀",
+      "summary": "🧮📐 有限時間内に検出が成功したという条件付きで到着時刻を問う観測量を提案し、no-go定理を回避。その具体的な無限族を構成し、条件付き量子座標の可能性も議論🌟"
+    },
+    {
+      "arxiv_id": "2612.00089",
+      "title": "Is the Geometric Trinity of Gravity a Genuine Case of Underdetermination?",
+      "authors": [
+        "Ruward A. Mulder"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2612.00089",
+      "abstract": "It is a striking fact that the theories of the so-called geometric trinity of gravity can model the same gravitational effects with such diverse geometric tools as curvature, torsion, and nonmetricity. Building on Wolf et al., (2024), this contribution clarifies and critiques state-of-the-art responses to this underdetermination: conventionalism, discriminatory approaches such as Ockhamism and (arguably) functionalism, and reinterpretational common core and overarching approaches. Except for Ockhamism, no realist solution has been convincingly articulated. The future of the metric-affine structure that accommodates the geometric trinity seems to lie not in empirically equivalent reformulations but in heuristics of theory building.",
+      "score": 85,
+      "reason": "🔺🌀🤔🔥✨ 曲率・ねじれ・非計量性で同じ重力を書ける「幾何学的三位一体」は本当に決定不全か？テレパラレル重力を考える人には哲学側からの整理として面白い🎯",
+      "summary": "📚🧭 規約主義・オッカム主義・共通核アプローチなど既存の応答を批判的に整理。オッカム主義以外の実在論的解決は未確立で、計量アフィン構造の将来は理論構築の発見法にあると論じる🌟"
+    }
+  ]
+}

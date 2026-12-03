@@ -1,0 +1,55 @@
+{
+  "total_fetched": 311,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.00097",
+      "title": "Conditional detection times are local observables in quantum field theory",
+      "authors": [
+        "Robin Simmons"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.00097",
+      "abstract": "A recent note by Anastopoulos and Savvidou, focusing on time of arrival or detection time observables, recalls and extends a no-go theorem restricting `local quantum coordinates'. We present an alternative set of properties for a time of arrival observable, closely related to Moretti's conditional spatial localisation observable, which evades the no-go theorems without sacrificing experimental relevance. This observable assumes that the experiment takes place successfully over some finite time interval, and asks when within that interval the particle arrives. We then show that these observables do indeed exist by constructing an infinite family of them. After studying this family in more detail, we speculate on a conditional quantum coordinate.",
+      "score": 93,
+      "reason": "⏱️🎯🔥 到着時間の観測量を場の量子論で局所的に構成！「有限時間内に着いた」という条件付きで禁止定理をかわす発想で、到着時間問題にど真ん中✨",
+      "summary": "🧮 実験が有限時間区間で成功したと仮定し、その区間内のいつ到着したかを問う観測量を提案。既存のno-go定理を回避する無限族を具体的に構成し、条件付き量子座標も議論📐"
+    },
+    {
+      "arxiv_id": "2612.00327",
+      "title": "Large Nonclassical Probability Transport on a Ring",
+      "authors": [
+        "Shiloh Kiu",
+        "Tomasz Paterek",
+        "Arseni Goussev"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.00327",
+      "abstract": "We derive classical bounds on probability transfer through a point, for a particle moving on a circle. For unidirectional angular momentum distributions, these limits characterize the absence of backflow and overflow in classical mechanics. With angular momenta of both signs, violations of the bounds reveal nonclassical probability transport, where quantum interference produces probability flows that are incompatible with the angular momentum distribution alone. We optimize the quantum violations and show analytically that the quantum probability transfer can exceed the classical bounds by at least $\\tfrac{1}{2}$, with strong evidence that this value is the supremum. This violation is remarkably large compared with standard quantum backflow, whose maximum is approximately $0.11$ for a particle on a ring and $0.04$ for the corresponding problem on the line. Moreover, substantial violations can occur even at small angular momenta, and there exist quantum states with simultaneous nonclassical transport in clockwise and counter-clockwise directions.",
+      "score": 87,
+      "reason": "🔄🌊⏱️ リング上の粒子で、量子干渉による確率流が古典的上限を少なくとも1/2超える！バックフローよりずっと大きい非古典輸送で、到着時間問題の周辺として面白い✨",
+      "summary": "🧮 円周上の粒子が一点を通過する確率の古典的上限を導出し、正負の角運動量を混ぜた量子状態での違反を最適化。標準のバックフロー(最大約0.11)を大きく上回る📐"
+    },
+    {
+      "arxiv_id": "2612.01263",
+      "title": "Entropic Uncertainty Relations from Representations in Bases and Frames",
+      "authors": [
+        "Jesni Shamsul Shaari",
+        "Rinie N. M. Nasir",
+        "Stefano Mancini"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.01263",
+      "abstract": "Entropic uncertainty relations express the impossibility of localising the image of a vector, or of an operator, on few elements of two different orthogonal bases or, more generally, of two Parseval (generalised) frames. We prove such a relation for pairs of Parseval $g$-frames of a $D$-dimensional Hilbert space, whose fibres may have any finite dimension, by Riesz--Thorin interpolation. The bound is controlled by the largest operator norm of the transfer blocks between the two $g$-frames. It attains its maximal value if and only if the $g$-frames are block mutually unbiased. For two orthonormal bases of the $D$-dimensional space, this maximal value is $\\log D$; for two Parseval frames consisting of $M$ and $N$ vectors respectively, it is $\\log(MN/D)$. The Naimark isometry of a POVM is a Parseval g-frame whose block weights are the Born probabilities, so the relation yields the Krishna--Parthasarathy bound for POVMs of arbitrary rank, together with a tightness criterion. At the operator level, representing the square root of a state in the tensor-square g-frame extends the relation to mixed states, with a state-dependent correction that vanishes for pure states.",
+      "score": 86,
+      "reason": "⚖️🔍✨ エントロピー型不確定性関係を一般化フレームまで拡張！POVMにもそのまま使えるので、測定理論と不確定性関係の接点として好みのテーマ🎯",
+      "summary": "🧮 補間定理でD次元の2つのタイトg-フレーム間の関係を証明。上界は転送ブロックの最大作用素ノルムで決まり、ブロック相互不偏のとき最大。POVMの等長拡大に適用📐"
+    }
+  ]
+}

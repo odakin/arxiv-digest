@@ -1,0 +1,57 @@
+{
+  "total_fetched": 311,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.01282",
+      "title": "Three-Dimensional Multimode Open-System Theory and Experiments on Orbital-Angular-Momentum Biphotons",
+      "authors": [
+        "Chang-Wei Lin",
+        "Yi-Ting Ma",
+        "Yong-Fan Chen"
+      ],
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2612.01282",
+      "abstract": "We develop a three-dimensional (3D) multimode open-system quantum framework for structured biphoton generation via spontaneous four-wave mixing in cold atomic ensembles. By combining the Heisenberg--Langevin and 3D Maxwell--Schr\\\"odinger equations with a Laguerre--Gaussian mode expansion, the theory incorporates both transverse multimode propagation and atomic quantum noise, predicting absolute mode-resolved generation rates, pairing ratios, and temporal cross-correlations. We identify distinct roles of the two pump fields in spatial-mode engineering, showing that the transverse driving-field profile primarily determines the orbital angular momentum (OAM) spectrum, whereas the spatial extent of the coupling field governs photon-pair preservation in higher-order modes through electromagnetically induced transparency. Coherent radial-mode contributions under spiral-phase projection reshape the detected OAM spectrum and temporal correlations, while Gouy-phase effects contribute to pairing differences between forward and backward geometries. The calculations reproduce the dominant coincidence levels, temporal envelopes, and OAM-channel selection measured in a cold $^{87}$Rb ensemble across three distinct configurations without mode-dependent fitting parameters. The framework provides a predictive basis for engineering narrowband multimode quantum light sources and spatially structured atom--photon interfaces.",
+      "score": 88,
+      "reason": "💡👯🌀 冷却原子の自発4光波混合で作るOAM光子対を3次元多モード開放系で理論＋実験！横モード伝播と時間相関まで扱うので、二光子の伝播ダイナミクスに効く🎯",
+      "summary": "🧮 量子ランジュバン方程式と3次元伝播方程式をLGモード展開で結合。モード別の生成率・対保存率・時間相互相関を予言し、二つのポンプ光の空間形状の役割を分離✨"
+    },
+    {
+      "arxiv_id": "2612.01888",
+      "title": "Quantum Complementarity as a Probe of Neutrino-Environment Entanglement and Decay-Induced CP Violation",
+      "authors": [
+        "Rajrupa Banerjee",
+        "Chinmay Dwibedi",
+        "Prasanta K. Panigrahi",
+        "Sudhanwa Patra"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.01888",
+      "abstract": "We establish a generalized wave--particle--entanglement triality relation for two-flavor relativistic neutrino oscillations in the presence of invisible decay, described by a non-Hermitian effective Hamiltonian. By embedding the active neutrino flavor modes and the unobserved decay environment in a three-qubit Hilbert space, we describe the evolving state as a single-excitation $W$ state and reconstruct its decay-modified Bloch vector. Using the Peres--Horodecki positive partial transpose (PPT) criterion, we establish that this departure is accompanied by entanglement between the neutrino and its decay environment. We quantify neutrino--environment entanglement using bipartite concurrence and linear entropy, which coincide for a pure bipartite state. We demonstrate that this equivalence no longer holds for the decaying neutrino state, with their difference governed by the depletion of the active-flavor probability. We further establish that linear entropy provides the appropriate measure of neutrino--environment entanglement for which the generalized triality relation is recovered. For the phenomenological demonstration, we consider the Tokai-to-Kamioka (T2K) baseline and show that the generalized triality relation remains satisfied over the entire neutrino energy range relevant to the experiment. Finally, we demonstrate that, even in the absence of a Majorana phase, the off-diagonal decay phase generates CP violation in the two-flavor neutrino sector. This CP violation leads to corresponding asymmetries in both the neutrino oscillation probabilities and the triality components, while the generalized triality relation remains satisfied. Our results establish a direct connection between invisible neutrino decay, neutrino--environment entanglement, and CP violation within a unified wave--particle--entanglement framework.",
+      "score": 87,
+      "reason": "🌊⚛️🔍 崩壊するニュートリノの振動を非エルミート有効ハミルトニアンで記述し、波動・粒子・もつれの三重相補性で読む！干渉としての振動と吸収模型の両方に刺さる✨",
+      "summary": "🧮 2世代振動と見えない崩壊環境を3量子ビットのW状態に埋め込み、崩壊で変形したブロッホベクトルを再構成。PPT判定で環境とのもつれを示し、共起と線形エントロピーで定量化📐"
+    },
+    {
+      "arxiv_id": "2612.00097",
+      "title": "Conditional detection times are local observables in quantum field theory",
+      "authors": [
+        "Robin Simmons"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.00097",
+      "abstract": "A recent note by Anastopoulos and Savvidou, focusing on time of arrival or detection time observables, recalls and extends a no-go theorem restricting `local quantum coordinates'. We present an alternative set of properties for a time of arrival observable, closely related to Moretti's conditional spatial localisation observable, which evades the no-go theorems without sacrificing experimental relevance. This observable assumes that the experiment takes place successfully over some finite time interval, and asks when within that interval the particle arrives. We then show that these observables do indeed exist by constructing an infinite family of them. After studying this family in more detail, we speculate on a conditional quantum coordinate.",
+      "score": 86,
+      "reason": "⏱️🔍💡 場の量子論で検出時刻を局所観測量として作る！「有限時間内に検出に成功した」という条件付きで到着時刻を問う発想は、検出過程のモデル化に直結しそう🎯",
+      "summary": "🧮 到着時間観測量のno-go定理を、条件付き空間局在化に近い性質の組で回避。そうした観測量の無限族を具体的に構成し、性質を詳しく調べて条件付き量子座標も議論✨"
+    }
+  ]
+}

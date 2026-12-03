@@ -1,0 +1,68 @@
+{
+  "total_fetched": 311,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.00367",
+      "title": "Searching for Dark Matter Lines in the Public XRISM Archive and Prospects",
+      "authors": [
+        "Wen Yin",
+        "Yutaka Fujita",
+        "Yuichiro Ezoe",
+        "Yoshitaka Ishisaki"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.00367",
+      "abstract": "Dark matter particles with keV masses can produce an X-ray line whose energy and width are fixed by kinematics. We search for this line in all public XRISM data as of November 2026: 211 Resolve pointings (28.1 Ms), complemented by 204 Xtend pointings (25.0 Ms), by applying the double narrow-line method proposed by the same authors (arXiv:2503.04726). Using an exact Poisson likelihood with pointing-by-pointing background models, Galactic absorption and a look-elsewhere correction estimated with simulations, we find no evidence for a decay line for dark matter masses $m=3.8$-$23.6$ keV. The resulting 95% confidence-level limits, typically $g_{a\\gamma\\gamma}\\lesssim(1.1$-$3.5)\\times10^{-18}$ GeV$^{-1}$ for axion-like particles and $\\sin^2 2\\theta\\lesssim3\\times10^{-13}$-$3\\times10^{-11}$ for sterile neutrinos at $m=7$-$20$ keV, lie within a factor of two to three of the limits from XMM-Newton, NuSTAR and eROSITA for the same halo model. We show that the low-extinction \"Limiting Window\", which we call a Milky-Way dark window, is an efficient target for XRISM: at $m\\simeq8$-$16$ keV, 1 Ms there carries 2.5 times the information of the entire present archive. We estimate the sensitivity of a dedicated observation of this window.",
+      "score": 86,
+      "reason": "🛰️🔭✨ 公開XRISMデータ全部(Resolve 211観測)でkeV暗黒物質の崩壊線を探索！X線マイクロカロリメータの実データ活用例で、並行テーマのXRISM側にど真ん中🎯",
+      "summary": "📊 二重狭線法と厳密ポアソン尤度で3.8〜23.6 keVを探索し信号なし。ALPの光子結合g≲(1.1〜3.5)×10⁻¹⁸ GeV⁻¹とステライルν混合に制限、XMM-Newtonの2〜3倍以内🧮"
+    },
+    {
+      "arxiv_id": "2612.02256",
+      "title": "Galactic sources of millimeter emission: opportunities for wide-field surveys",
+      "authors": [
+        "Thomas J. Maccarone (Texas Tech University)",
+        "Elias Aydi (Texas Tech University)",
+        "Laura Chomiuk (Michigan State University)",
+        "Barnali Das (TIFR)",
+        "Laura Driessen (Sydney)",
+        "Siegfried Eggl (Illinois)",
+        "Doug Johnstone (Victoria)",
+        "Agnes Kospal (Konkoly Observatory)",
+        "Roland Kothes (DRAO)",
+        "Meredith MacGregor (Johns Hopkins)",
+        "Lynn D. Matthews (MIT-Haystack)",
+        "Bhaskar Mondal (Illinois)",
+        "Rachel Osten (STScI)",
+        "Ingrid Pelisoli (Warwick)",
+        "Kaustubh Rajwade (Oxford)",
+        "Paul M. Ricker (Illinois)",
+        "Margaret E. Ridder (NRL)",
+        "Roberta Paladini (IPAC-Caltech)",
+        "Alexandra Tetarenko (Lethbridge)",
+        "Grazia M. Umana (Catania)",
+        "T. Eftekhari (Northwestern)",
+        "Philip Lubin (UCSB)",
+        "Bruce Partridge (Haverford)",
+        "Magaretha Pretorius (SAAO)",
+        "Joaquin Vieira (Illinois)"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "url": "https://arxiv.org/abs/2612.02256",
+      "abstract": "Wide-field millimeter band surveys made for measuring the cosmic microwave background (CMB) and discovering clusters of galaxies exhibiting the Sunyaev-Zel'dovich effect have also started to reveal interesting foreground sources of emission. Future generations of CMB experiments are anticipated to include more coverage of the Galactic Plane than has been achieved in the past. This white paper contains ideas originally developed as part of the CMB-S4 Science Book, version 2, about Galactic sources of millimeter emission, both transient and persistent, that could have been expected from its deep-wide survey. Because much of the same science can still be done with other CMB and wide-field millimeter surveys, and because these ideas are mostly absent from past science cases for such projects, we are publishing this paper as a community resource.",
+      "score": 85,
+      "reason": "🌌📡🔭 広域CMBサーベイで見える銀河系内のミリ波前景源(突発・定常)をまとめたホワイトペーパー！銀河面を広く覆う将来計画の前景理解に役立ちそう✨",
+      "summary": "📚 CMB-S4サイエンスブック第2版向けに練られた、銀河系内ミリ波放射源のアイデアを再構成。他のCMB・広域ミリ波サーベイでもできるサイエンスとしてコミュニティに公開🧮"
+    }
+  ]
+}
