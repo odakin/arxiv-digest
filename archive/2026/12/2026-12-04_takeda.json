@@ -1,0 +1,58 @@
+{
+  "total_fetched": 249,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.04308",
+      "title": "Entanglement-enhanced multimode boson bunching",
+      "authors": [
+        "L'eo Pioge",
+        "Nicolas J. Cerf",
+        "Leonardo Novo"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.04308",
+      "abstract": "Boson bunching is a paradigmatic signature of quantum interference and is typically maximal when photons are indistinguishable in all internal degrees of freedom. This is exemplified by the seminal Hong-Ou-Mandel experiment, in which two identical photons always exit a balanced beam splitter in the same mode. Accordingly, in multiphoton experiments, the probability that all photons exit an interferometer within a given subset of modes has been viewed as a potential experimental witness of indistinguishability, which may be suited for validating large-scale quantum interferometry experiments. Whether such a multimode bunching probability may indeed be always maximal for a product state of fully indistinguishable photons (compared with other - separable or entangled - states) is linked to the permanent-on-top conjecture for positive-semidefinite matrices, which was disproved in 2016. As a consequence, it has since been known that there exist counterexamples of partially distinguishable photons that are entangled in their internal degrees of freedom and, yet, are more likely to bunch than fully indistinguishable photons. These counterexamples, however, rely on high-dimensional entangled states, found numerically, obscuring the physical mechanism underlying this effect. Here, we exploit a reformulation of the permanent-on-top conjecture due to Bapat and Sunder - or more precisely a weaker form due to Pate - in order to construct simple interferometric scenarios with five polarization-entangled photons exhibiting entanglement-enhanced two-mode bunching. Our setup simply consists of a Fourier interferometer followed by a beam splitter coupled to an ancillary mode. We identify the mechanism responsible for this enhancement, in particular the fact that entanglement in the input state leads to modified suppression laws in the Fourier interferometer.",
+      "score": 88,
+      "reason": "👯💡🔀 HOM効果の多光子版で、内部自由度がもつれた光子の方が完全に区別不能な光子より束になりやすい例を5光子で簡潔に構成！二光子干渉と識別不能性の直観を揺さぶる",
+      "summary": "多モード干渉計で全光子が一部のモードに出る確率は識別不能性の指標とされてきた。偏光もつれ5光子とフーリエ干渉計＋ビームスプリッタで、もつれが束になりやすさを増す仕組みを示す。"
+    },
+    {
+      "arxiv_id": "2612.03829",
+      "title": "A study of entanglement among particle momenta, II: $Z$ bosons, top quarks and jets at the LHC",
+      "authors": [
+        "Marco Fabbrichesi",
+        "Roberto Floreanini",
+        "Luca Marzola"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.03829",
+      "abstract": "The momenta of the particles produced in a collision are quantum variables, and the $S$ matrix predicts that they are entangled. We study this entanglement at the LHC by means of hemispherical projections, which discretize the momentum state of each particle pair into a two-qubit state that we compute at leading order. The decay $H\\to ZZ^*$ gives a Bell state for any choice of hemispheres. In top-quark pair production, with hemispheres transverse to the beam, gluon fusion gives a Bell state and quark--antiquark annihilation a mixture of two Bell states, so that the state of the pair is strongly entangled and its entanglement grows with the invariant mass. For final states with jets ($b\\bar b$, $\\gamma+$jet, and a quark jet with a gluon jet) the state is a Bell state for any acceptance. Extending our analysis to the spins, we find that momenta and spins become entangled only in the $q\\bar q\\to t\\bar t$ process, and that, with the spins quantized along the beam, parity and angular momentum fix the momentum state. All the results depend on how the spin states at different momenta are identified, most strongly for massless partons.",
+      "score": 87,
+      "reason": "⚛️🔗🎯 衝突で出る粒子の運動量そのものがS行列で量子もつれる！半球への射影で2量子ビットに落とし、LHCのZ・トップ・ジェットでベル状態を示す。連続変数のEPR相関と素粒子をつなぐ話",
+      "summary": "運動量状態を半球射影で2量子ビット化し主要次数で計算。H→ZZ*やグルーオン融合のトップ対はベル状態、qq̄消滅は2つのベル状態の混合。運動量とスピンのもつれはqq̄→tt̄でのみ生じる。"
+    },
+    {
+      "arxiv_id": "2612.02883",
+      "title": "Approaching the Luders bound of the Leggett-Garg inequality with near-maximal atmospheric leptonic mixing",
+      "authors": [
+        "Son Cao",
+        "Ngoc Tran",
+        "Duc Quach"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.02883",
+      "abstract": "For any dichotomic projective measurement on a single system evolving in time, the quantum-mechanical value of the three-time Leggett-Garg parameter is not only separated from the classical (macrorealistic) bound K_3 <= 1 but is also limited by the Luders bound K_3 <= 3/2. We show that muon-neutrino disappearance is a nearly ideal system for approaching this bound. Using the exact three-flavor survival probability in vacuum, we find that (i) the intermediate measurement must be placed at half the total baseline, L_2 = L_3/2; (ii) the optimal oscillation phase is Delta m^2_31 L_3/(4E) = (pi/3)[1 + epsilon |U_mu2|^2/(1 - |U_mu3|^2)], with epsilon = Delta m^2_21/Delta m^2_31; and (iii) the maximal violation is K_3^max = 3/2 - 2(|U_mu3|^2 - 1/2)^2, up to O(epsilon^2). Because the atmospheric mixing angle theta_23 is close to maximal, K_3^max lies within 1.5% of the Luders bound over the entire allowed range of theta_23 and reaches the bound at sin^2(theta_23) = 1/(2 cos^2(theta_13)). Under the stationarity assumption, the two shorter-interval correlators coincide, so K_3 = 4 P_mumu(L_3/2, E) - 2 P_mumu(L_3, E) - 1 can be measured in a single neutrino-energy bin with only two detectors. For the J-PARC neutrino beam and the upcoming Hyper-Kamiokande detector (L_3 = 295 km), an additional water Cherenkov detector at 147.5 km, at the same off-axis angle, realizes this test at E ~ 0.88 GeV without the energy-as-time proxy used in single-detector analyses. A numerical simulation shows that energy reconstruction and backgrounds reduce the measured violation only slightly, giving K_3 ~ 1.46 +/- 0.03 per 50 MeV bin. The same detector also improves the Hyper-Kamiokande sensitivity to the neutrino mass ordering and to leptonic CP violation.",
+      "score": 85,
+      "reason": "🌊⏱️🔍 ミューニュートリノの消失で、巨視的実在性を試す3時刻のLG不等式が量子力学の上限ぎりぎりまで破れる！振動を時間相関の量子干渉として読む視点が面白い",
+      "summary": "3世代の真空中生存確率で3時刻LGパラメータを最適化。中間測定は全基線の半分、最適位相を解析的に求め、θ23がほぼ最大混合なため最大値は上限3/2の1.5%以内に入る。"
+    }
+  ]
+}

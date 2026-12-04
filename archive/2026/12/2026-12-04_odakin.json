@@ -1,0 +1,38 @@
+{
+  "total_fetched": 249,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.04219",
+      "title": "v-branes -- vortex-like pre-geometric string theory",
+      "authors": [
+        "G. E. Volovik"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.04219",
+      "abstract": "The Akama-Diakonov-Wetterich pregeometry, the Rasetti-Regge dynamics of vortex lines in superfluids and the Hawking 4-form field strength suggest the vortex-like pre-geometric string theory in terms of the differential forms.",
+      "score": 87,
+      "reason": "🧵🌀🌌🔥✨ フェルミオンからテトラッドを組むプレ幾何を、超流動の渦糸の力学と4形式の場でひも理論風に拡張！スピノルループから重力が出る話と地続きで、ど真ん中に刺さる",
+      "summary": "計量を後から生むプレ幾何、超流動中の渦線の力学、4形式の場の強さを手がかりに、微分形式で書く渦糸状の前幾何的ひも理論「v-brane」を提案する短い論考。"
+    },
+    {
+      "arxiv_id": "2612.03316",
+      "title": "The Process of Particle Localization in a Quantum Theory of Fields",
+      "authors": [
+        "Charles T. Sebens"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-th",
+        "physics.hist-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.03316",
+      "abstract": "In non-relativistic quantum mechanics, if you have a particle that is in a superposition of two far-separated locations and look for it at one location, its state appears to collapse. To better understand the relation of particles to fields, we can ask how relativistic quantum field theory handles such particle position measurements, given that what you do in one region cannot alter the reduced density matrix state of a distant region (by the locality of the theory's unitary dynamics). In quantum field theory, one can represent the quantum state as a wave functional over field configurations and examine the evolution of this wave functional to see how quantum fields give rise to particle-like behavior in experiments like the one just described. For that setup, the wave functional's amplitude-squared that is peaked around field configurations with lumps at both locations. Before measurement, the particle has pieces in two distant places. When you look for the particle in one place, what happens to the distant piece? Adopting the many-worlds interpretation, there is branching upon measurement but the physical state of the distant piece is unaffected (regardless of whether branching is viewed as local or global). An alternative Bohmian approach would be to add a field, in a particular true configuration, that is guided by the wave functional. Finding the particle at one location gives you information about the true field configuration far away, changing your probability distribution so that it is peaked at their being no lump in the field at the distant location. Seeing how these two interpretations handle particle position measurements is a step towards addressing the challenge for wave-functional-based approaches of explaining how particles emerge from what is fundamentally a theory of fields.",
+      "score": 85,
+      "reason": "🌊📍⚛️🔥✨ 2か所に分かれた粒子を片方で見つけたとき、場の量子論では何が起きるかを波動汎関数で追う！粒子らしさが場からどう出るか、波束で考える好みのテーマ",
+      "summary": "場の配位上の波動汎関数で、離れた2か所に塊をもつ状態の位置測定を解析。局所性で遠方の縮約密度行列は不変。多世界解釈とボーム型の場の配位で測定の扱いを比べる。"
+    }
+  ]
+}
