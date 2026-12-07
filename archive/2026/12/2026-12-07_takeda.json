@@ -1,0 +1,39 @@
+{
+  "total_fetched": 258,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.04428",
+      "title": "Limits of spin-alignment-based entanglement certification in vector-current decays",
+      "authors": [
+        "Chunyang Chen",
+        "Yuhao Peng"
+      ],
+      "categories": [
+        "hep-ph",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.04428",
+      "abstract": "Spin-density tomography is now used to search for entanglement at colliders and in engineered quantum devices, but the object inferred from two-body decay angles is often a compressed spin-1 observable. We derive the exact tree-level map from a massive vector source to two final fermions of arbitrary masses and show that it is generically a rank-three Bell-state demultiplexer with channel weights (1,1,\\mu). Here \\mu is the longitudinal-to-transverse current weight, with the exact formula \\mu=(m_1+m_2)/M_V; for equal masses this reduces to 2m_f/M_V. Every spin-summed decay angular distribution depends only on the symmetric part \\rho_S of the spin-1 density matrix. The antisymmetric spin-orientation part \\rho_A is invisible to that entire data set, yet it can change two-fermion concurrence. While special rank-1 alignment states force \\rho_A=0 and allow certification, spin-alignment data are not in general sufficient to certify entanglement. We formalize this via the extremal concurrences C_min(S,\\mu) and C_max(S,\\mu) over the positive-semidefinite alignment fibre F(S) and give an exact three-parameter positive-partial-transpose (PPT) feasibility test. We exhibit both an explicit continuous family at \\mu=0.9 (separable vs. entangled with concurrence 0.3109(1)) and a tree-level QED realization in polarized e^-(P_L)e^+ -> V\\gamma. Finally, we show that a minimal three-setting single-spin completion closes the gap with lower bias than full nine-setting tomography.",
+      "score": 88,
+      "reason": "🎯🔀⚛️ コライダーのもつれ検証、2体崩壊の角度分布から本当にもつれを言えるのか？を厳密に詰めた論文！崩壊角では見えないスピン密度行列の反対称部分が共起度を変えうる、という落とし穴の指摘が鋭い",
+      "summary": "質量のあるベクトル粒子から2フェルミオンへの崩壊の木レベル写像を導出し、重み(1,1,μ)のベル状態分配器と判明。スピン和の角度分布は密度行列の対称部分しか見ず、整列データだけではもつれ認証に限界がある。"
+    },
+    {
+      "arxiv_id": "2612.05440",
+      "title": "Day--night asymmetry and flavour-mode correlations of mass-decohered three-flavour solar neutrinos",
+      "authors": [
+        "Ajay Singh Rawat",
+        "Bipin Singh Koranga",
+        "Vivek Kumar Nautiyal"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.05440",
+      "abstract": "Solar $^{8}$B neutrinos reach the Earth as a mixed state of mass eigenstates, and at night the Earth regenerates their $\\nu_e$ component. Treating Earth crossing as an open quantum system, we ask what the day--night asymmetry measures about their quantum state, and what it cannot. Class-M decoherence (Lindblad operators that are functions of the local Hamiltonian) acts only inside the Earth. Any Lindblad evolution with Hermitian jump operators produces entropy, so the night--day change of the von Neumann entropy witnesses it. To first order in the potential and all orders in the decoherence rate, regeneration splits into a local term set by the density at the detector and interference terms damped as $e^{-\\Gamma d}$, where $d$ is the distance of a density change from the detector. The energy-averaged asymmetry is therefore nearly blind to class-M decoherence. With an SSM source, PREM with a crustal top layer and the Super-Kamiokande response, $A_{\\rm DN}=\\ADNesSevenFive$, which changes by less than $\\ADNMjuno$ for rates allowed by reactor data. Mass-basis decoherence (class V) adds incoherent relaxation that enlarges the asymmetry. With systematics, Hyper-Kamiokande could probe it down to $\\HKVsystdm$\\,eV inside the Earth. The $e|\\mu\\tau$ concurrence is a function of $P_{ee}$ and the purity, so the asymmetry measures its night--day change. Super-Kamiokande data show at $3.1\\sigma$ that Earth crossing increases flavour entanglement by $(1.12\\pm0.36)\\times10^{-2}$. Decoherence only in the Earth would bias solar $\\Delta m^2_{21}$ by up to $\\dmVthree$. In short, the asymmetry measures the Earth-induced change of flavour entanglement, not the neutrino's coherence inside the Earth. Genuinely three-flavour correlations change by $\\sim\\!10^{-3}$ and are unobservable; probability-only formulas misjudge them by a factor of two.",
+      "score": 86,
+      "reason": "☀️🌍🌊 太陽ニュートリノの昼夜非対称を開放量子系として扱い、デコヒーレンスと干渉項の関係を整理！ニュートリノ振動を量子干渉として見る視点とコヒーレンスの話にぴったり",
+      "summary": "地球通過を開放量子系とみなし、局所ハミルトニアンの関数であるジャンプ演算子による減衰を解析。再生効果は検出器での局所項と e^{-Γd} で減衰する干渉項に分かれ、エネルギー平均の非対称はこの減衰にほぼ鈍感。"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "total_fetched": 258,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.05577",
+      "title": "Cosmic birefringence from oscillating dark matter without washout",
+      "authors": [
+        "Iman Motie"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.HE"
+      ],
+      "url": "https://arxiv.org/abs/2612.05577",
+      "abstract": "A hint of isotropic CMB birefringence, $\\beta\\simeq0.3^\\circ$, is hard to attribute to axion dark matter: its oscillations during recombination wash out the polarization. We note that an oscillating dark-matter field $\\phi$ carries a non-oscillating quantity, $\\langle\\phi^2\\rangle=\\rhoDM/m^2$. If $\\phi^2$ sources a light axion through a single CP-violating coupling, the rotation is generated at last scattering with a washout below $\\beta^2\\approx3\\times10^{-5}$ and no variation of $\\alpha$. An ultralight-mass window remains open, and the reionization signal is unrotated, a calibration-insensitive test for LiteBIRD.",
+      "score": 93,
+      "reason": "🌈🛰️🔭 宇宙複屈折 β≈0.3° を振動するアクシオン暗黒物質で説明すると偏光が洗い流される問題を、φ² の非振動成分で回避！再電離の信号は回転しないという、LiteBIRD で較正に左右されずに試せる予言付き",
+      "summary": "振動する暗黒物質場の ⟨φ²⟩=ρ_DM/m² が CP を破る結合で軽いアクシオンを駆動し、最終散乱面で回転を生成。洗い流しは β² で 3×10⁻⁵ 程度以下、微細構造定数も変えず、超軽量の質量窓が残る。"
+    }
+  ]
+}
