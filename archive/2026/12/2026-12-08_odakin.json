@@ -1,0 +1,54 @@
+{
+  "total_fetched": 224,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.06882",
+      "title": "Momentum coherence and spin entanglement in twisted lepton collisions",
+      "authors": [
+        "Ji-Yuan Liu"
+      ],
+      "categories": [
+        "hep-ph",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.06882",
+      "abstract": "Two incident momentum pairs in twisted $e^-e^+\\to\\mu^-\\mu^+$ annihilation can produce a muon pair with the same measured momenta. The relative phase of the two incident paths controls the two-muon spin state: at fixed incident helicities it can convert a Bell state into a separable state at finite intensity, or reverse a mixed-axis spin correlation at unchanged concurrence and intensity. For a prescribed longitudinal Bell state we derive the tight upper bound on intensity at a given fidelity for incoherent paths with the same momentum priors and arbitrary separable spin preparations. At a transverse dark fringe the surviving axial current draws on the transverse momentum separation of the paths. In two ideal configurations this scale exceeds the electron mass, giving intensity gains of 215 and 322 at unit fidelity. The shift of the fidelity peak is quadratic in the radial packet width. Moving the acceptance center cancels most of the orthogonal spin amplitude induced by broadening, leaving a much smaller quartic fidelity loss. For a 5% radial width and a relative displacement of 0.05 fm rms along $y$, two finite bins retain fidelities of 0.996 and 0.925. The numerically integrated coherent probabilities are 11.04 and 5.93 times the respective conservative upper bounds obtained by bounding the incoherent contribution in each integration cell.",
+      "score": 88,
+      "reason": "🌀💫🎯✨ ねじれた（twisted）e⁻e⁺ 衝突で、2つの入射運動量経路の相対位相がミューオン対のスピンもつれを操る！波束の動径幅が忠実度ピークのずれに効くという、波束形式ど真ん中の散乱論😆🔥",
+      "summary": "同じ終状態運動量を与える2経路の干渉で、ベル状態を分離状態に変えたりスピン相関を反転できる。所与の忠実度での強度上限を導き、横方向の暗縞では強度利得 215・322 倍。ピークのずれは波束幅の2乗。"
+    },
+    {
+      "arxiv_id": "2612.07670",
+      "title": "Magnetic monopole strings as torsion defects in five dimensions: charge and torsion-flux quantization, and their brane-world realization",
+      "authors": [
+        "J. M. Romero"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.07670",
+      "abstract": "In five spacetime dimensions the axial torsion and the Hodge dual $\\hodge F$ of an Abelian field strength are both 3-forms, so they admit a linear, gauge-invariant coupling $\\frac\\lambda4\\,T\\cdot\\hodge F$: the Nieh--Yan 3-form wedged with $F$. In the resulting Einstein--Cartan model the Sciama--Kibble equation is solved uniquely by $T=\\alpha\\hodge F$, so the torsion is sourced by the dual field strength. Inverting it, $F=-\\alpha^{-1}\\hodge\\Ax$, Maxwell's equations become first-order equations for the torsion. Its exterior derivative is the electric current, which is the Nieh--Yan density, and its divergence is the magnetic current, carried by the antisymmetric Riemann--Cartan Ricci tensor. Magnetic monopoles, which are strings in 5D, are therefore torsion defects, and Dirac quantization becomes a quantization of torsion fluxes. We give an exact magnetic black string dressed with torsion. We then realize the construction in a Randall--Sundrum brane world on an interval, with constant $\\alpha$, where the monopole string ends on the branes as a point-like monopole. The connection induced on the brane is torsion-free for the photon zero mode, while the 4D Maxwell field is the antisymmetric part of the extrinsic curvature of the brane, so the 4D monopole equation is Gauss's law for that curvature. The Dirac integer is the same for the 5D bare, 5D canonical and 4D effective charges, and the torsion-flux quantization carries over to the brane. Brane currents induce only a contact axial torsion, far below experimental bounds.",
+      "score": 87,
+      "reason": "🌀🧲🔥✨ 5次元のアインシュタイン-カルタン重力で軸性ねじれと双対場の強さを線形結合！磁気単極子（5D では弦）がねじれの欠陥になり、ディラック量子化がねじれフラックスの量子化に化ける😆🎯",
+      "summary": "Sciama-Kibble 方程式の一意解 T=α⋆F でマクスウェル方程式がねじれの1階方程式に。電流は Nieh-Yan 密度、磁流は反対称リッチテンソルが担う。ねじれをまとった厳密な磁気ブラックストリングとブレーンワールド実現も。"
+    },
+    {
+      "arxiv_id": "2612.07872",
+      "title": "Fate of the Electroweak Vacuum in Standard Model Warm Inflation",
+      "authors": [
+        "Kyohei Mukaida",
+        "Tenta Tsuji",
+        "Hidenaga Watanabe"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.07872",
+      "abstract": "We show that the very dissipation that sustains Standard Model warm inflation can trigger the decay of the electroweak vacuum. One might instead expect the thermal bath to protect the vacuum by giving the Higgs a positive thermal mass. However, dissipation through QCD sphalerons can generate charge asymmetries large enough to induce Bose-Einstein condensation of the Higgs. As the Higgs condenses, it takes up part of the charge, reducing the chemical potential that drives condensation. By evaluating the free energy at fixed charge densities, we show that the Higgs can either run away or become trapped in a local minimum. Tracking the evolution of the Higgs condensate and accounting for thermal tunneling, we exclude part of the parameter space previously allowed by CMB observations. The Higgs condensate in turn modifies inflaton dissipation, potentially altering inflationary predictions such as the scalar spectral index $n_s$.",
+      "score": 85,
+      "reason": "🌡️💥🌌⚡ SM だけの暖かいインフレーションでは、それを支える散逸そのものが電弱真空を崩壊させうる！ヒッグスのボース-アインシュタイン凝縮という意外な経路で、ヒッグス×インフレーションの好みのテーマに直撃😆",
+      "summary": "QCD スファレロンによる散逸が大きな電荷非対称を作りヒッグスが凝縮。固定電荷での自由エネルギーから暴走か局所極小への捕捉かを判定し、熱トンネルも含め CMB で許されていた領域の一部を排除。n_s にも影響しうる。"
+    }
+  ]
+}

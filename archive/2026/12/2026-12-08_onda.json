@@ -1,0 +1,41 @@
+{
+  "total_fetched": 224,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.07860",
+      "title": "A persistent $\\tau$ension? Constraints on the CMB optical depth with kSZ power spectrum and trispectrum limits and the Ly$\\alpha$ forest",
+      "authors": [
+        "Joseph Thornton",
+        "Christopher Cain",
+        "Blake D. Sherwin",
+        "Niall MacCrann",
+        "Alexander Van Engelen",
+        "Srinivasan Raghunathan"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.07860",
+      "abstract": "The latest results from DESI, when combined with CMB data, provide a preference for evolving dark energy or a neutrino mass posterior that lies low relative to the expected minimum. These tensions within $\\Lambda$CDM could be eased if the optical depth to the CMB, $\\tau_{\\rm CMB}$, is $\\sim 0.09$, several sigma above the latest low-$\\ell$ EE measurement from Planck. We investigate this solution's consistency with constraints on the endpoint of reionization from the Ly$\\alpha$ forest, upper limits on the patchy kSZ power spectrum signal from ACT DR6, and limits on the trispectrum signal from SPT-3G. We aim to address three challenges to any kSZ power spectrum analysis by conservatively accounting for: (i) foreground modeling uncertainty, by including a systematic error on the kSZ amplitude that spans the full range of foreground models explored by ACT; (ii) the degeneracy of ``late-time'' kSZ ($z < 5$) with reionization signals, by including only the minimal realistic amount of late-time kSZ when quoting upper limits, allowing the most room for reionization; and (iii) uncertainty in the reionization model, by varying all relevant parameters in the AMBER reionization model with broad priors; some model dependence nonetheless remains. Our baseline analysis gives $\\tau_{\\rm CMB} < 0.0686$ at 95% confidence, excluding $\\tau_{\\rm CMB} = 0.09$ at 99.9% ($\\approx 3.1\\sigma$). Adding the SPT-3G trispectrum to our baseline gives $\\tau_{\\rm CMB} < 0.0663$ at 95% ($\\approx 3.4\\sigma$ exclusion of 0.09). Our more realistic late-time kSZ model constrains $\\tau_{\\rm CMB} = 0.0503^{+0.0033(+0.0153)}_{-0.0098(-0.0111)}$ (mean and 68% (95%) highest-density interval). Our results suggest either that a different explanation for the DESI-CMB tension is required, or that reionization is not fully described by the standard Pop II galaxy-driven reionization models as implemented in AMBER. (Abridged)",
+      "score": 92,
+      "reason": "🛰️📡 τ_CMB≈0.09 なら DESI と CMB の緊張が解ける…という案を kSZ と Lyα の森で正面から検証！LiteBIRD が宇宙分散限界で測る τ の位置づけにど真ん中の結果",
+      "summary": "ACT DR6 の patchy kSZ 上限・SPT-3G のトライスペクトル・Lyα の森を、前景や再電離模型の不定性を保守的に扱って結合。τ<0.0686 (95%) で τ=0.09 を約 3σ 排除、別の説明が必要と示唆。"
+    },
+    {
+      "arxiv_id": "2612.07393",
+      "title": "The Linear Response of the CMB-Inferred Hubble Constant to Perturbations in the Expansion History",
+      "authors": [
+        "Olga Avsajanishvili",
+        "Oyvind G. Gron"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.07393",
+      "abstract": "We develop a model-independent response-window formalism that describes how small perturbations of the cosmological expansion history around that of the standard $\\Lambda$CDM model affect the Hubble constant, $H_0$, inferred from the cosmic microwave background (CMB) acoustic-scale constraint. The formalism is independent of the physical origin of the perturbation, which may, for example, arise from a modification of the dark-energy contribution to the expansion history. By considering perturbations at fixed physical matter and radiation densities, we derive a first-order functional relation in which the response is determined by a single projection of the expansion-history perturbation onto a signed response kernel. The kernel is normalized by the difference between the pre-recombination sound-horizon and post-recombination distance contributions, with the latter dominating for the fiducial cosmology. We show that the resulting response window is strongly localized at late times, with an effective redshift $z_{\\rm eff}\\simeq0.46$ and a dominant contribution concentrated near the present epoch. Numerical tests demonstrate substantial sensitivity to the temporal profile of smooth perturbations, while perturbations with identical kernel projections are linearly equivalent in their effect on the inferred $H_0$. The formalism provides a model-independent framework for quantifying and comparing the CMB response to modifications of the late-time expansion history.",
+      "score": 86,
+      "reason": "🔭📉 CMB の音響スケールから推定する H₀ が、膨張史の小さな摂動にどう応答するかをモデル非依存に定式化！H₀ テンションの CMB 側の推論の鎖を見通すのに便利な道具",
+      "summary": "ΛCDM 周りの膨張史の摂動を、符号付き応答核への射影1つで H₀ の変化に結ぶ1次の関係を導出。応答窓は晩期に強く局在し有効赤方偏移 z≈0.46。核への射影が同じ摂動は H₀ への効果が線形に等価。"
+    }
+  ]
+}
