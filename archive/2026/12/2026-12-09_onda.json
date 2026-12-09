@@ -1,0 +1,51 @@
+{
+  "total_fetched": 358,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.11407",
+      "title": "Standard Crosses (+) and tracks (=): using jet-powered radio sources to constrain Cosmic Birefringence",
+      "authors": [
+        "Neal Jackson (JBCA",
+        "Physics & Astronomy",
+        "University of Manchester)",
+        "Richard A. Battye (JBCA",
+        "Physics & Astronomy",
+        "University of Manchester)",
+        "Adam J. Moss (Physics & Astronomy",
+        "University of Nottingham)",
+        "Ian W. A. Browne (JBCA",
+        "Physics & Astronomy",
+        "University of Manchester)"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "url": "https://arxiv.org/abs/2612.11407",
+      "abstract": "We discuss statistical approaches for constraining cosmic birefringence (CB) using jet-powered radio sources, an approach that is independent of that using the polarization of the cosmic microwave background. We find a strong correlation between structural and polarization position angles of radio sources measured over a wide range of angular resolutions. There are three populations of components in sources: standard crosses (+), where the polarization E-vector is perpendicular to the jet axis; standard tracks (=), where the polarization is parallel to the jet axis; and those with no apparent correlation. The first two populations can be used to constrain parity-violating propagation effects such as CB; the latter acts as a noise background. These correlations exist in combinations of publicly available data from the RFC, CLASS, NVSS, FIRST and SPICE-RACS surveys. The strongest constraints are obtained from the SPICE-RACS sample, comprising 251,806 polarized components associated with 136,191 radio sources, for which we obtain a mean rotation (-0.15 +/- 0.20) degrees, optimizable to (0.09 +/- 0.16) degrees using a signal-to-noise weight; the quoted uncertainty is statistical. Although systematic calibration uncertainties remain, the statistical precision is now approaching that of the CMB measurements. Using the redshifts available for ~19% of the sources, we investigate implications of our results for a number of scalar field models of cosmic birefringence. In particular, we demonstrate that models predicting an oscillatory dependence of birefringence on redshift can be constrained independently of the absolute polarization angle calibration. We discuss prospects for improving these constraints with future radio surveys and redshift measurements.",
+      "score": 87,
+      "reason": "🔄📡 宇宙複屈折を CMB 偏光とは独立に、ジェットを持つ電波源の構造角と偏光角の相関で制限する方法！CMB 側の偏光角較正の系統誤差と切り離せるので、LiteBIRD の複屈折測定のクロスチェックとして気になる👀",
+      "summary": "偏光 E ベクトルがジェット軸に垂直な「十字型」と平行な「軌道型」の成分を使い複屈折を制限。SPICE-RACS の約25万成分で平均回転 (0.09±0.16)° と、統計精度は CMB に迫る。"
+    },
+    {
+      "arxiv_id": "2612.10516",
+      "title": "Lack of CMB Correlations in a Statistically Isotropic Universe",
+      "authors": [
+        "Akshank Tyagi",
+        "Vaishali R",
+        "Javier Carr'on Duque",
+        "Dipayan Mukherjee",
+        "Tarun Souradeep"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "physics.data-an"
+      ],
+      "url": "https://arxiv.org/abs/2612.10516",
+      "abstract": "The unexpectedly low value of the two-point angular correlation function at large angular separations in the Cosmic Microwave Background (CMB) is one of the most persistent large-scale anomalies of the standard cosmological model. Quantified by the $S_{1/2}$ statistic, this anomaly has also been invoked as evidence for a violation of Statistical Isotropy (SI) in the CMB. We investigate this lack of correlations using Planck PR3 temperature maps and challenge claims that the low-$S_{1/2}$ anomaly indicates an SI violation. Working in harmonic space, we show that the observed lack of large-angle correlations directly results from, and is equivalent to, low power in the quadrupole and octopole. We also assess how far an SI violation can minimise the expected $S_{1/2}$ and see a weak increase in the probability of the observed anomaly for such non-SI models, which is significantly less than what SI models with low $C_2$ and $C_3$ can produce. Therefore, the $S_{1/2}$ statistic remains a poor quantifier of any SI violation in the CMB. We also demonstrate that for the lower multipoles, the cut-sky pseudo-$C_\\ell$ estimator exhibits a pronounced alignment-dependent bias. This effect is particularly relevant for the observed CMB sky, where the quadrupole plane and the unusually planar octopole are closely inclined, by $\\approx 30^\\circ$, to the Galactic cut. We demonstrate that this geometric coupling suppresses the recovered $C_2$ and $C_3$ in cut-sky simulated maps, thereby producing a correspondingly low $S_{1/2}$. This bias can substantially explain the increased significance of the lack-of-correlations anomaly on cut-sky compared to full-sky CMB, without requiring new physics or a statistically anisotropic CMB.",
+      "score": 85,
+      "reason": "🌌📉 CMB の大角度の相関の欠如 (低 S_{1/2}) は統計的等方性の破れの証拠か？を Planck PR3 で検証し、四重極・八重極のパワーが低いことと等価だと示した論文。大スケールの異常の読み方を整理するのに良さそう✨",
+      "summary": "Planck PR3 で、大角度の相関の欠如は四重極・八重極の低パワーと等価と示す。銀河面マスクの下での疑似 C_ℓ 推定量の配置依存のバイアスが、マスク付きでの有意度の上昇をかなり説明すると指摘。"
+    }
+  ]
+}

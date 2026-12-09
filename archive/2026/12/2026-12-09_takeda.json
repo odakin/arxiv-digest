@@ -1,0 +1,20 @@
+{
+  "total_fetched": 358,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.10765",
+      "title": "Angle-locked R\\'enyi entropy plateau in wave-packet decoherence of neutrino oscillations: a population-preserving diagnostic",
+      "authors": [
+        "Neda Razzaghi"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.10765",
+      "abstract": "We compute the R\\'enyi entropy $H_{\\alpha}$ of the flavor state of a propagating neutrino after tracing out the unobserved spatial wave packet. For Gaussian packets the two-flavor reduced density matrix depends on the baseline only through $\\Xip(L)=[\\cos^{2}2\\theta+\\sin^{2}2\\theta\\,\\Dmp^{2}(L)]^{1/2}$ with $\\Dmp(L)=\\exp[-(L/\\Lcoh)^{2}]$, so that the whole family $H_{\\alpha}(L)$ is available in closed form. In the asymptotic regime $\\Xip\\to|\\cos2\\theta|$ and the entropy saturates at a value locked to the mixing angle, reaching $\\ln2$ only at maximal mixing. Because $H_{\\alpha}$ is a function of the spectrum alone, the plateau height does not identify the basis in which coherences are lost; it records whether the mass-basis populations $|U_{\\alpha i}|^{2}$ are preserved. Pure dephasing in any basis leaves those populations intact and gives the same angle-locked value, whereas only a channel that also equalizes populations reaches $\\ln2$. In three flavors the curve acquires a two-riser structure, with an inflection at $u\\simeq1.7$ and a second riser at $u\\simeq\\Delta m^{2}_{31}/\\Delta m^{2}_{21}$, where $u$ is the baseline in units of the shortest coherence length; the upper asymptote stays below $\\ln3$. We give the short-baseline expansions of $H_{\\alpha}$, correct the coherence-length scales quoted in prior versions of this analysis, and show that at realistic packet widths the effect is a solar-neutrino signature. The entropy is not itself a counting observable: extracting it requires a tomographic reconstruction of $\\rho_f$, so the plateau height is a diagnostic of the reconstructed state.",
+      "score": 90,
+      "reason": "🌊🔀 ニュートリノ振動を量子干渉として扱い、空間波束をトレースアウトしたときのフレーバー状態のエントロピーを厳密に計算！コヒーレンス長を超えるとエントロピーが混合角で決まる値に張り付く、という波束形式らしい結果👀",
+      "summary": "ガウス波束で2フレーバー縮約密度行列が基線長に一つの量を通じてのみ依存し、レニーエントロピー H_α(L) が閉じた形で得られる。漸近値は |cos2θ| で決まり、デコヒーレンスの基底は識別できないと指摘。"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "total_fetched": 358,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.09532",
+      "title": "Attainable Quantum Speed Limits Universal for Qubit Evolutions",
+      "authors": [
+        "Zi-yi Mai",
+        "Chang-shui Yu"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.09532",
+      "abstract": "Quantum speed limits (QSLs) provide fundamental lower bounds on the minimum time required for quantum evolution and play a central role in quantum settings. Most existing QSLs are formulated for prescribed dynamical processes and quantify how efficiently a given evolution proceeds relative to its theoretical limit. A more fundamental yet largely unexplored problem is to determine the shortest physically achievable evolution connecting an arbitrary pair of initial and target states. Here we address this problem for general qubit systems by developing a geometric framework for arbitrary state transformations. We introduce a distance measure that decomposes the transformation into angular and radial components associated with coherent rotations of eigenvectors and dissipative changes of eigenvalues, respectively. This decomposition leads to a unified quantum speed limit applicable to both unitary and nonunitary dynamics, governed by the generalized energy fluctuation and the rate of purity variation. More importantly, we explicitly identify the shortest evolution trajectory and construct the corresponding time-optimal dynamics for arbitrary pairs of qubit states. The resulting bound is therefore operationally attainable and provides the minimum evolution time among all admissible dynamical processes connecting the prescribed states. Our results establish a constructive solution to the state-transformation problem for qubits and provide a fundamental benchmark.",
+      "score": 92,
+      "reason": "⏱️🎯 量子速度限界を「与えられた時間発展の効率」ではなく「任意の始状態と終状態をつなぐ最短の物理的な発展」として問い直した論文！一般の量子ビットで到達可能な限界を幾何学的に構成していて、まさに好みのテーマ✨",
+      "summary": "状態変換を固有ベクトルの回転(角度成分)と固有値の散逸的変化(動径成分)に分解し、ユニタリ・非ユニタリ両方に効く QSL を導出。任意の2状態間で最短の軌道と時間最適な発展を具体的に構成。"
+    },
+    {
+      "arxiv_id": "2612.09541",
+      "title": "Uniform quantum recurrence under spectral approximation",
+      "authors": [
+        "Zhi-Rong Deng"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.09541",
+      "abstract": "How soon can all states of a quantum system return to their initial states if its energy spectrum must approximate a prescribed set? We construct bounded Hamiltonians with purely singular continuous spectrum that approximate any compact target of positive bandwidth within an energy tolerance \\(\\rho\\). At fixed trace-distance tolerance \\(\\ee\\), their first uniform return after an excursion occurs within \\(O(\\hb/\\rho)\\). For a full band, any spectrum that contains both edges and has actual Hausdorff error \\(\\delta>0\\) obeys \\(\\trc\\delta\\geq\\hb(\\pi-\\arcsin\\ee)\\). Purely singular continuous spectra attain this bound at arbitrarily small \\(\\delta\\) when the seed is chosen for the prescribed \\(\\ee\\). For a fixed factorial seed repeated across the band, we determine the leading coefficient of the first return time and bound the additive error independently of the number of cells. A target consisting of two separated narrow bands admits arbitrarily accurate approximants with bounded return time.",
+      "score": 86,
+      "reason": "🔁⏳ エネルギースペクトルを幅 ρ の範囲で指定したとき、全状態が元に戻る再帰時間は ℏ/ρ で抑えられる…という時間とエネルギーの不確定性型の厳密な境界！特異連続スペクトルで境界が達成されるのも面白い💡",
+      "summary": "目標スペクトルを許容誤差 ρ で近似する有界ハミルトニアンを構成し、トレース距離 ε での一様な初回再帰が O(ℏ/ρ) で起こると証明。帯域全体ではハウスドルフ誤差 δ に対し下限 ℏ(π−arcsin ε) を与える。"
+    }
+  ]
+}

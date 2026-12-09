@@ -1,0 +1,37 @@
+{
+  "total_fetched": 358,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.10765",
+      "title": "Angle-locked R\\'enyi entropy plateau in wave-packet decoherence of neutrino oscillations: a population-preserving diagnostic",
+      "authors": [
+        "Neda Razzaghi"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.10765",
+      "abstract": "We compute the R\\'enyi entropy $H_{\\alpha}$ of the flavor state of a propagating neutrino after tracing out the unobserved spatial wave packet. For Gaussian packets the two-flavor reduced density matrix depends on the baseline only through $\\Xip(L)=[\\cos^{2}2\\theta+\\sin^{2}2\\theta\\,\\Dmp^{2}(L)]^{1/2}$ with $\\Dmp(L)=\\exp[-(L/\\Lcoh)^{2}]$, so that the whole family $H_{\\alpha}(L)$ is available in closed form. In the asymptotic regime $\\Xip\\to|\\cos2\\theta|$ and the entropy saturates at a value locked to the mixing angle, reaching $\\ln2$ only at maximal mixing. Because $H_{\\alpha}$ is a function of the spectrum alone, the plateau height does not identify the basis in which coherences are lost; it records whether the mass-basis populations $|U_{\\alpha i}|^{2}$ are preserved. Pure dephasing in any basis leaves those populations intact and gives the same angle-locked value, whereas only a channel that also equalizes populations reaches $\\ln2$. In three flavors the curve acquires a two-riser structure, with an inflection at $u\\simeq1.7$ and a second riser at $u\\simeq\\Delta m^{2}_{31}/\\Delta m^{2}_{21}$, where $u$ is the baseline in units of the shortest coherence length; the upper asymptote stays below $\\ln3$. We give the short-baseline expansions of $H_{\\alpha}$, correct the coherence-length scales quoted in prior versions of this analysis, and show that at realistic packet widths the effect is a solar-neutrino signature. The entropy is not itself a counting observable: extracting it requires a tomographic reconstruction of $\\rho_f$, so the plateau height is a diagnostic of the reconstructed state.",
+      "score": 92,
+      "reason": "🌊🧬🎯✨ ニュートリノ振動の波束デコヒーレンスを、空間波束をトレースアウトした後のフレーバー状態のレニーエントロピーで丸ごと閉じた形に！プラトーの高さが混合角にロックされるという、波束形式ど真ん中の話😆🔥",
+      "summary": "ガウス波束で2フレーバー縮約密度行列が基線長に Ξ(L) だけを通じて依存すると示し、H_α(L) を厳密に導出。漸近値は |cos2θ| で決まり、最大混合でのみ ln2。個数を保つ診断量として提案。"
+    },
+    {
+      "arxiv_id": "2612.09248",
+      "title": "Metric-affine gravity with dynamical chronology protection and no gradient instabilities",
+      "authors": [
+        "Moustafa Ismail",
+        "David Mattingly"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.09248",
+      "abstract": "In previous work, we introduced metric-affine gravity imposing chronology (MAGIC), a model that realizes chronology protection in the infrared by turning a projective mode of metric-affine gravity into a time function. In the original model, however, fluctuations of this time function suffer from a gradient instability. Here, we trace this instability back to an arbitrary choice in the construction. In particular, the constraint that renders the projective mode timelike depends on the ratio of a background four-volume $\\sqrt{\\mathfrak{m}}$ to the metric volume $\\sqrt{-g}$, raised to a power $\\ell$, that is, $(\\sqrt{\\mathfrak{m}}/\\sqrt{-g})^\\ell$. The original model sets $\\ell=4$, but the geometric construction works equally well for any $\\ell>0$. On shell, the chronology-protecting sector is effectively a barotropic fluid whose equation-of-state parameter $w_{\\rm eff}$ and sound speed $c_s$ are related by $c_s^2 = w_{\\rm eff} = \\ell/(2-\\ell)$, so $\\ell=4$ gives $c_s^2=-2$ and hence the gradient instability. When matter does not couple to $\\mathfrak{m}$, this fluid is free of ghosts and gradient instabilities only for $0<\\ell<2$. Requiring fluctuations of the time function to propagate on the light cone, $c_s^2=1$, singles out $\\ell=1$. Everything that made the original MAGIC protect chronology survives this modification, and the resulting theory is also stable.",
+      "score": 85,
+      "reason": "🌀🕰️🔧💡 計量アフィン重力の射影モードを時間関数に化けさせて因果律保護を実現する模型の改良版！勾配不安定性の出どころを体積比のべきの選び方まで突き止めていて、Einstein-Cartan 系の自由度の扱いに効きそう👀✨",
+      "summary": "MAGIC 模型で射影モードを時間的にする拘束の体積比のべき ℓ に着目。有効流体は c_s²=w=ℓ/(2−ℓ) で、元の ℓ=4 が勾配不安定の原因。0<ℓ<2 で安定、光速伝播の要請で ℓ=1 が選ばれる。"
+    }
+  ]
+}
