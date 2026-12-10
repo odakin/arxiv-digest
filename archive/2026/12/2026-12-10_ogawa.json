@@ -1,0 +1,20 @@
+{
+  "total_fetched": 241,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.13442",
+      "title": "Testing temporal order, memory, and entanglement with quantum states over spacetime",
+      "authors": [
+        "Seok Hyung Lie"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13442",
+      "abstract": "A quantum state over spacetime extends the density operator from coexisting systems to quantum systems localized anywhere in spacetime, called events, as an operator on their joint Hilbert space determined by interferometry. Without assuming a causal relation between two events, we characterize when their spacetime state admits a realization in a specified temporal order. When non-Markovian memory is allowed, such a realization exists precisely when a matrix convex-linear in the state is positive semidefinite, and its factorization yields a compatible evolution. A two-qubit family with a single varying coherence separates spacetime states by causal structure. Successive thresholds rule out a fixed order with classical memory, any fixed order, any mixture of orders, and any process matrix, yet tests assisted by shared entanglement still give valid probabilities just beyond the last. We extend ordinary separability to general spacetime states as well and show that even a classical system can be temporally entangled with the quantum system whose measurement outcome it records. Finally, we prove a spacetime monogamy relation for three events of equal dimension. If two pure maximally entangled marginals share an event, the remaining marginal is a mixture of a unitary evolution and its reverse, even when the three events have no common causal realization.",
+      "score": 86,
+      "reason": "⏳🔀🧠✨ 時空のどこにある系も一つの演算子で扱う「時空上の量子状態」で、時間順序を仮定せずに因果構造を判定！時間と観測量を対等に扱う量子基礎論として気になる👀",
+      "summary": "2事象の時空状態が指定の時間順序で実現できる条件を半正定値条件として特徴づけ。2量子ビット族で古典記憶・固定順序・順序の混合・過程行列を順に排除し、時空のモノガミー関係も証明。"
+    }
+  ]
+}

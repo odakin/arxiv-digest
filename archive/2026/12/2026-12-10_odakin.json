@@ -1,0 +1,63 @@
+{
+  "total_fetched": 241,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.13628",
+      "title": "Understanding Uncertainties in Global PDF Fits: Beyond Conventional Error Treatments",
+      "authors": [
+        "M. Reader",
+        "T. Cridge",
+        "L. A. Harland-Lang",
+        "R. S. Thorne"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13628",
+      "abstract": "Experimental data are becoming extremely precise, with the uncertainties in the data now dominated by systematic errors, which in turn play an increasing role in the uncertainties of extracted Parton Distribution Functions (PDFs). However, there is often uncertainty in the magnitude of these errors, the distribution ascribed to these uncertainties and the exact correlation structure. In this work we examine and develop a new framework for incorporating these uncertainties in the errors into our global PDF fits. We do this by introducing and extending a model that can incorporate these ``error on errors'', and also by proposing a new correlation model that enables a more controlled and intuitive approach to the decorrelation of some of these systematic errors. We examine, within the MSHT20 PDF regime, the impact of these new frameworks on data currently included in the global fit that have larger than expected $\\chi^2$. We consider the ATLAS 7TeV $W$, $Z$ data, NuSea and Seaquest fixed target Drell-Yan data, and ATLAS 7TeV inclusive jet data as examples. We then study data not yet included into the PDFs, focusing on the 13TeV inclusive jet and dijet data from ATLAS and CMS. We incorporate both errors on errors and a new approach to decorrelating two-point systematic uncertainties and examine the impacts on the output PDFs. Overall we find that the presence of uncertainties in the magnitude of the systematic errors naturally result in fit qualities, $\\chi^2/N_{\\rm dat} > 1$, even if the error on the error is accounted for. This also results in a standard deviation on the $\\chi^2$ greater than the typically applied $\\Delta\\chi^2 = 1$, this therefore contributes to and motivates the need for a tolerance in determining PDF uncertainties. At the same time, these data can be particularly sensitive to the precise decorrelation approach utilised, which we examine in more detail.",
+      "score": 88,
+      "reason": "📊🧮🎯🔥✨ PDF フィットに「誤差の誤差」を本格的に取り込む枠組み！系統誤差の大きさも分布も相関も不確かという状況をモデル化していて、errors on errors はまさにど真ん中のテーマ😆👀",
+      "summary": "MSHT20 の大域フィットに error-on-error のモデルを拡張して導入し、系統誤差の脱相関の新しい相関モデルも提案。誤差の誤差があると χ²/N>1 が自然に出て tolerance の必要性を裏づける📉🔍"
+    },
+    {
+      "arxiv_id": "2612.13608",
+      "title": "Towards the Metric-Affine Lovelock's Gravity",
+      "authors": [
+        "Jhan N. Martinez (Universidad Industrial de Santander",
+        "Universidad Antonio Narino)",
+        "Yeinzon Rodriguez (Universidad Industrial de Santander",
+        "Universidad Antonio Narino)",
+        "Jose F. Rodriguez-Ruiz (Universidad Antonio Narino",
+        "ICRANet)"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.13608",
+      "abstract": "Lovelock's hypotheses are a set of reasonable conditions one can impose on the gravitational action that hugely narrow the set of possible gravity theories. In four dimensions, and for a Lorentzian space-time manifold, the set of gravity theories reduces to just one: General Relativity. This incarnation of the Ockham's razor philosophy has influenced in one way or another the research on the foundations of gravity and modified gravity theories for over fifty years. One of the hypotheses, not explicitly declared as such by Lovelock, is that the space-time manifold is Riemannian. In this work, we have extended Lovelock's work to spacetimes that enjoy an affine structure fully independent of the metric one, i.e., to spacetimes that not only exhibit curvature but also torsion and non metricity. As our work relies on the Mardones and Zanelli's incomplete torsionful extension of Lovelock's work, the adjective ``incomplete'' employed here due to the fact that the latter extension does not contain the full set of gravitational actions that are both diffeomorphism invariant and free of the Ostrogradsky's instability, the former extension is incomplete too. Nevertheless, the obtained family of actions represents the first example in the literature of an extension of Lovelock's programme to fully non-Riemannian spacetimes.",
+      "score": 87,
+      "reason": "🌀🔩📐✨🚀 Lovelock の定理を捩れと非計量性を持つ計量アフィン時空へ拡張する試み！「時空はリーマン的」という暗黙の仮定を外すので、Einstein-Cartan 系の重力の土台として気になる😆👀",
+      "summary": "計量と独立なアフィン接続 (曲率・捩れ・非計量性) を許す時空で Lovelock の仮定を課し、許される作用の族を構成。完全ではないが非リーマン時空への最初の拡張例🧩📝"
+    },
+    {
+      "arxiv_id": "2612.13079",
+      "title": "Hodge-like decomposition of gauge fields and harmonic-mode condensation on $M^4 \\times S^2$",
+      "authors": [
+        "Kento Asai",
+        "Yuki Honda",
+        "Joe Sato",
+        "Kotaro Tanaka",
+        "Yujiro Tsuchiya"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.13079",
+      "abstract": "We study pure Yang--Mills theory with a general gauge group on a six-dimensional spacetime, $M^4\\times S^2$, in the presence of a nontrivial background, $\\langle A_\\varphi \\rangle = \\boldsymbol{\\mu}\\cdot\\boldsymbol{H}\\cos\\theta$. Since the covariant exterior derivative associated with this background is not nilpotent, a naive extension of the conventional Hodge decomposition of the extra-dimensional gauge components is not orthogonal. We therefore construct an orthogonal, background-gauge-covariant Hodge-like decomposition. The extra-dimensional gauge fields are decomposed into an exact-like mode (Nambu--Goldstone mode), a coexact-like mode (physical scalar), and a harmonic-like mode. Performing the Kaluza--Klein (KK) mode expansion with a suitable gauge-fixing term, we diagonalize the quadratic action so that the physical scalar, the Nambu--Goldstone mode, and the harmonic-like scalar modes have no mixing with each other, and derive their KK mass spectra. We show that the harmonic-like modes are tachyonic and indicate an instability of the background. In particular, some of the harmonic-like modes correspond to the solution of the coset space dimensional reduction (CSDR) method. We identify tachyonic degrees of freedom that have not been considered in previous studies based on the CSDR method. To investigate the condensation, we evaluate the potential of the harmonic modes and work out examples in $SU(3)$. We find that minima of the harmonic potential do not necessarily satisfy the full six-dimensional Yang--Mills equations.",
+      "score": 86,
+      "reason": "🌐🧲🎯🔥✨ M⁴×S² の6次元 Yang-Mills を非自明な背景場の上で KK 分解！背景共変な Hodge 型分解で NG モード・物理スカラー・調和モードを分けていて、余剰次元のゲージ場の扱いとして直球😆",
+      "summary": "非冪零な共変外微分に合わせた直交分解を構成し、3種のスカラーを混合なしに対角化。調和モードはタキオン的で背景の不安定性を示し、SU(3) で凝縮のポテンシャルを評価🔬📐"
+    }
+  ]
+}
