@@ -1,0 +1,39 @@
+{
+  "total_fetched": 213,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.15398",
+      "title": "The Scalar Spectral Index of Standard Model Higgs Inflation",
+      "authors": [
+        "John McDonald"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.15398",
+      "abstract": "We consider whether Higgs Inflation based on the unmodified Standard Model (SM) can be consistent with a significant increase of the observed value of scalar spectral index $n_{s}$. The Higgs scalar potential is known to be sufficiently stable to support inflation when the t-quark mass is at least 2$\\sigma$ below its central value based on the t-quark pole mass from cross-section measurements or when the strong coupling constant is at least 3$\\sigma$ above its central value. Here we consider how the quantum corrections to the Higgs potential affect the value of $n_{s}$. We show that, for renormalisation in the Jordan frame, the value of $n_{s}$ is significantly below the classical Higgs Inflation value, $n_{s} = 0.966$, unless the t-quark mass is at least 3$\\sigma$ below its central value or the strong coupling constant is at least 4$\\sigma$ above its central value, in which case $n_{s}$ approaches the classical value. For renormalisation in the Einstein frame, the value of $n_{s}$ is essentially unchanged from the classical value when the potential is sufficiently stable to support inflation. Therefore a significant increase of the observed $n_{s}$ from the Planck 2018 value, as suggested by recent CMB and BAO observations as well as by early dark energy resolutions of the Hubble tension, would strongly disfavour unmodified Standard Model Higgs Inflation and suggest the existence of new particles in the 1-10 TeV mass range in order to stabilise the Higgs potential at a larger $n_{s}$.",
+      "score": 95,
+      "reason": "🔥🎯 Higgs インフレーションど真ん中！🚀 SM のままで、上がってきた n_s の観測値に合うのかを量子補正込みで真正面から検証🧐✨",
+      "summary": "Jordan フレームで繰り込むと n_s は古典値 0.966 より有意に下がる📉 t クォーク質量が 3σ 下か α_s が 4σ 上でないと合わない⚛️"
+    },
+    {
+      "arxiv_id": "2612.14766",
+      "title": "Effective Field Theory for Gravitational Theories with Curvature and/or Torsion",
+      "authors": [
+        "Philipp Neckam",
+        "Mario Pitschmann"
+      ],
+      "categories": [
+        "hep-ph",
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.14766",
+      "abstract": "We review the effective field theory treatment of gravity and extend it from pure curvature theories to theories with non-vanishing torsion. We start by discussing the gauge structure of General Relativity, Teleparallel Gravity and Poincare Gravity and analyze several concrete models. Next we construct the gauge-fixing actions, as well as the Faddeev-Popov ghost sectors for all theories under investigation and obtain the cubic and quartic ghost vertices. By making use of the spin projector formalism we compute the propagators and extract the physical degrees of freedom encoded in each model. We then obtain the cubic and quartic gravitational vertices for all theories. As a consistency check we compute the four-graviton scattering amplitudes at tree-level and compare them to the result in GR. Finally, we also consider the coupling of matter to the theory and give the cubic and quartic matter-gravity vertices. The propagators and interaction vertices given in this work are all that is needed to calculate one-loop amplitudes for $2\\to2$ scattering with at most one external graviton. All computations are automated in the supplementary Mathematica notebooks and can easily be applied to any other gravitational theory formulated in terms of curvature and/or torsion.",
+      "score": 90,
+      "reason": "🌀✨ teleparallel・Poincaré 重力まで EFT を拡張！🔧 Einstein-Cartan 系の好みにドンピシャ、ゴーストも頂点も全部揃ってて便利すぎる📚🎉",
+      "summary": "GR・teleparallel・Poincaré 重力のゲージ固定と FP ゴースト、プロパゲーターと3・4点頂点を導出🧮 4重力子散乱を GR と照合✅"
+    }
+  ]
+}

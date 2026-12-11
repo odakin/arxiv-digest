@@ -1,0 +1,41 @@
+{
+  "total_fetched": 213,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.13768",
+      "title": "Polarization Calibration Tensions in Cosmic Birefringence Measurements Using the CMB",
+      "authors": [
+        "Anto I. Lonappan",
+        "Brian Keating",
+        "Kam Arnold"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.13768",
+      "abstract": "Cosmic birefringence has been reported with a statistical significance of $4.8\\sigma$ in a joint ACT and Planck analysis that calibrates Planck with Galactic dust and ACT with an optics model. In this work, instead of using Galactic dust, we transfer the ACT instrument calibration to Planck through cross-spectra that isolate the polarization-angle calibration offset between the two instruments, separate from any uniform cosmic rotation. Our calibration method agrees with the previous joint analysis on the relative angles of all 19 maps, but calibrating Planck with ACT gives $\\beta_{\\rm Planck}=0.05^\\circ\\pm0.12^\\circ$. Calibrating Planck separately with the ACT 90-GHz and 150-GHz channels gives birefringence angles that differ at 2.6$\\sigma$. The current evidence for cosmic birefringence is limited by the methods and uncertainty of polarization angle calibration.",
+      "score": 95,
+      "reason": "🎯 宇宙複屈折 4.8σ の根拠を偏光角較正の側から問い直す論文🔭 LiteBIRD の較正戦略を考える上で必読レベル⚠️✨",
+      "summary": "ACT の装置較正を cross-spectra で Planck に移すと β=0.05°±0.12° で有意性が消える。90/150 GHz 別の較正では 2.6σ のずれ📉"
+    },
+    {
+      "arxiv_id": "2612.14868",
+      "title": "First evidence for a light axion-like particle in the CMB",
+      "authors": [
+        "Amogh Srivastav",
+        "Rishi Khatri",
+        "Subhabrata Majumdar"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.14868",
+      "abstract": "We report the first-ever evidence for a light axion-like particle (ALP) in the cosmic microwave background (CMB) data. The spectral shape of the resonant conversion of CMB photons to ALPs is almost indistinguishable from the CMB temperature anisotropies in Planck data. Standard component separation algorithms cannot remove the ALP distortion, which manifests as an anomalous decrement in CMB temperature maps. Resonant conversion of the CMB photons to ALPs explains all qualitative features of the recently reported $3-4\\sigma$ temperature decrement signal, including its profile as a function of the impact parameter and its behaviour as a function of the filament density. The ALP mass determines the shape of the temperature profile, while the amplitude of the signal depends on the product of the photon-ALP coupling $g_{a\\gamma}$ and the root-mean-square magnetic field at resonance $B_{\\rm rms}$. The values of the ALP parameters that best explain all observed features fall in the range $2.8 \\times10^{-14}\\lesssim m_a\\lesssim 3.5\\times 10^{-14}$ eV and $2.7\\times 10^{-10}\\lesssim g_{a\\gamma}B_{\\rm rms}\\lesssim 4.2 \\times10^{-10}\\,{\\rm GeV^{-1}\\, nG}$.",
+      "score": 86,
+      "reason": "🌌 CMB 温度マップに ALP 共鳴変換の痕跡か！？成分分離で消せない歪みという話で、ALP×CMB 好きは要チェック👀🔥",
+      "summary": "フィラメント周りの 3-4σ の温度減少を CMB 光子の ALP 共鳴変換で説明。プロファイルの形は ALP 質量、振幅は結合と磁場で決まる🧲"
+    }
+  ]
+}

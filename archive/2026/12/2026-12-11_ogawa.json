@@ -1,0 +1,39 @@
+{
+  "total_fetched": 213,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.14948",
+      "title": "Robust bounds on variance products under restricted unitary control",
+      "authors": [
+        "Xiaoli Hu",
+        "Xia Zhang",
+        "Yunkun Zhu",
+        "Ming Liu"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.14948",
+      "abstract": "We study lower bounds on the product of variances of two operators, not necessarily Hermitian, on a finite-dimensional Hilbert space, when the unitary inserted between the centered operators is restricted to a prescribed family. Using the polar decomposition, we derive a lower bound on the maximal squared overlap in terms of its unrestricted value and the operator norm of the deviation from an optimal unitary on the range of the matrix defining the overlap. This bound is exact when the matrix has rank at most one. Optimizing over the number of leading singular vectors yields a stronger bound that can remain positive even when the estimate on the full support vanishes. We further compare the bounds obtained by optimizing the unitary for each state with those obtained using a single control setting for a prescribed preparation class, and examine their dependence on calibration errors. In a four-level example with a convex preparation class, the bound obtained with a single nominal unitary equals the minimum variance product, and the bound under calibration errors can exceed the product of the separate variance minima by an arbitrarily large factor. For a depolarized qutrit family, the exact minimax value under an unknown angular offset bounded by $\\delta$ equals its nominal value multiplied by $\\cos^2\\delta$ for $0\\leq\\delta\\leq\\pi/2$.",
+      "score": 87,
+      "reason": "🎯 分散積の下限＝不確定性関係を、ユニタリ制御が制限された現実的な状況に一般化📐 不確定性関係好きには刺さるはず✨",
+      "summary": "非エルミートも含む2演算子の分散積の下限を、挟むユニタリが特定の族に制限された場合に極分解で評価。較正誤差への依存も検討🔍"
+    },
+    {
+      "arxiv_id": "2612.15176",
+      "title": "One-Photon Threshold for a Finite Mean Time to First Emission",
+      "authors": [
+        "R. Wang",
+        "X. Z. Zhang"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.15176",
+      "abstract": "An atom can emit with certainty yet have an infinite mean waiting time. For a conserved driving quadrature, the mean at weak drive grows as the inverse square of the drive strength, so rare trials can dominate the average. For a finite-energy field, a node in the quadrature density at zero drive makes the full mean finite and requires at least one photon in mean occupation. Below one photon, interference between vacuum and two-photon amplitudes suppresses the probability of weak drives. For every positive budget in this range, the fraction still waiting at a sufficiently late deadline falls below the vacuum-calibrated bound for all coherent-state mixtures of the same mode within budget. A first-passage record can thus reveal changes in the weight of rare events even when its mean remains infinite.",
+      "score": 85,
+      "reason": "⏱️ 最初の光子放出までの平均待ち時間が有限になるには平均1光子以上が要る、という時間の量子論の面白い結果🌟 到着時間問題とも地続き🤔",
+      "summary": "弱い駆動では平均待ち時間が発散。有限エネルギー場では真空と2光子振幅の干渉で弱駆動の確率が抑えられ、1光子の閾値が現れる📊"
+    }
+  ]
+}
