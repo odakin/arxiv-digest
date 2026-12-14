@@ -1,0 +1,40 @@
+{
+  "total_fetched": 273,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.16093",
+      "title": "Constraints on inflationary gravitational waves and their contribution to the NANOGrav signal",
+      "authors": [
+        "Alexandra Nemtinova",
+        "Santiago Agüí Salcedo",
+        "Christian L. Reichardt",
+        "Jessica A. Zebrowski"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.16093",
+      "abstract": "We present updated constraints on inflationary gravitational waves (IGWs), parameterized by the tensor-to-scalar ratio $r$ and the tensor spectral tilt $n_{\\rm t}$, using the latest cosmic microwave background (CMB) data from Planck, ACT, BICEP/Keck, and SPT. We find 95% confidence limits of $-1.1 < n_{\\rm t} < 1.5$ and $r < 0.033$, providing the tightest CMB-only constraint on $n_{\\rm t}$ to date. The upper limit on the tensor spectral tilt tightens significantly when data from LIGO-Virgo-KAGRA (LVK) are added, yielding $-1.24 < n_{\\rm t} < 0.39$, an improvement over previous CMB+LVK constraints. We find that the Big Bang nucleosynthesis bound on the total IGW energy density gives a comparable upper limit, as tight as $n_{\\rm t} < 0.40$. We also test whether the gravitational-wave background observed by pulsar timing arrays can be explained by a power-law primordial tensor spectrum. Combining the CMB, LVK, and NANOGrav data, we find that IGWs contribute less than 0.021% of the NANOGrav signal at 95% confidence. We discuss our constraints in light of different inflationary models.",
+      "score": 92,
+      "reason": "Planck・ACT・BICEP/Keck・SPTの最新CMBでr<0.033、n_tもCMB単独で最も強い制限📡 LiteBIRDの射程を考える基準として必読レベル🔥",
+      "summary": "テンソル・スカラー比rとテンソル傾きn_tをCMB+LVK+BBNで制限し、PTAの信号を冪乗則の原始テンソルで説明できるかも検定🌌"
+    },
+    {
+      "arxiv_id": "2612.17108",
+      "title": "Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic",
+      "authors": [
+        "Óscar Marzal Bardón",
+        "Javier Carrón Duque"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.17108",
+      "abstract": "Statistical isotropy is a foundational assumption of $\\Lambda$CDM, but persistent unexplained features in the largest scales of the cosmic microwave background (CMB) motivate the search for models that break it. Given that the orientation of any such model is unknown, a robust test of isotropy should be invariant under rotations of the sky. We present aGNNostic, a graph neural network (GNN) for orientation-agnostic statistical tests of isotropy in the CMB. We test its performance and assess the relative importance of geometric and spectral information across four different models. With full-sky CMB realizations ($\\ell_{\\textrm{max}}=20$), we compute the multipole vectors (MVs) and build a sparse graph from their pairwise distances, ensuring invariance to $SO(3)$ (and, more generally, $O(3)$) by construction. Using a transformer-based GNN, we classify CMB realizations between isotropic or anisotropic cosmologies, evaluating four different anisotropic models: a cubic 3-torus cosmic topology, a Bianchi VII$_0$ vector-mode cosmology, and dipolar and quadrupolar modulations. Using only rotationally invariant geometric information, aGNNostic can distinguish all four models from isotropic $\\Lambda$CDM, reaching $70\\%$ accuracy at torus size $L = 0.45$ (in units of the last-scattering surface diameter), Bianchi amplitude $\\eta = 0.80$, and modulation amplitudes $A_{\\mathrm{dip}} = 0.25$ and $A_{\\mathrm{quad}} = 0.35$. Additionally including $C_{\\ell}$ information does not change the modulation thresholds, but significantly improves sensitivity to physical models ($L=0.75$ for the torus, $\\eta=0.45$ for Bianchi). Geometric information alone is sufficient to detect each of the four anisotropic signatures in a rotationally invariant way, while the angular power spectrum adds sensitivity only for the physical models. (abridged)",
+      "score": 85,
+      "reason": "大角度アノマリーと統計的等方性の検定を、回転不変なGNNでやる試み🛰️ 等方性の破れを探す道具として面白い✨",
+      "summary": "ℓ≤20の全天CMBから多重極ベクトルを作り、その距離でグラフを組んでtransformer型GNNで等方/非等方を分類。4つの非等方模型で性能を評価📊"
+    }
+  ]
+}

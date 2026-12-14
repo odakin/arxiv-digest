@@ -1,0 +1,40 @@
+{
+  "total_fetched": 273,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.15661",
+      "title": "Exploring KATRIN neutrino mass data with Bayesian probabilistic modeling",
+      "authors": [
+        "Ezequiel Alvarez",
+        "Luciano Carullo",
+        "Anabella De Bortoli"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex"
+      ],
+      "url": "https://arxiv.org/abs/2612.15661",
+      "abstract": "The neutrino mass is a key parameter in cosmology and an important probe of physics beyond the Standard Model. The KATRIN experiment probes the effective electron-neutrino mass through precision measurements of the tritium beta-decay spectrum near its endpoint. Its standard analysis treats the squared neutrino mass as a fit parameter and, using a prescription to extend the spectrum for $m_\\nu^2<0$, constructs confidence intervals in the physical region. We present an alternative Bayesian framework that dispenses with this prescription and directly parametrizes the physical neutrino mass, $m_\\nu \\geq 0$, while allowing selected components of the spectral model to vary jointly with it. Motivated by their sizable contributions to the measured spectral shape, we introduce flexibility in the electron-tritium scattering energy-loss distribution and the molecular final-state distribution. We assign phenomenological, uncalibrated priors centered on their nominal predictions, allowing controlled variations subject to some physical constraints. When applied to KATRIN data, the framework yields a marginalized neutrino-mass posterior concentrated near zero and constraints broadly consistent with KATRIN's reported limits. We also analyze a near-endpoint subset of the data for which the signal is largely insensitive to the inelastic scattering energy-loss distribution. This restricted analysis yields similar mass constraints and motivates further study of its sensitivity to modeling uncertainties. We discuss the limitations of this initial analysis and possible refinements of the framework, as well as the steps needed to assess the robustness of its conclusions.",
+      "score": 88,
+      "reason": "ベイズで物理計測、まさにど真ん中🎯🔥 m²<0の処方を捨てて物理的なm_ν≥0を直接パラメタ化し、系統の分布ごと揺らす発想は「誤差の誤差」に直結しそう📊✨🧮",
+      "summary": "KATRINのトリチウムβ崩壊端点データを、エネルギー損失分布と分子終状態分布にも柔軟な事前分布を与えたベイズ模型で再解析し、m_νの上限を導く🧪📉"
+    },
+    {
+      "arxiv_id": "2612.15833",
+      "title": "Inflation and the Scalar Amplitude in Asymptotically Safe Gravity",
+      "authors": [
+        "Nobuyoshi Ohta"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.15833",
+      "abstract": "Can the running of the Einstein--Hilbert couplings generate both an inflationary plateau and the observed amplitude $A_s$ of primordial curvature perturbations? We integrate the coupled gravitational renormalization-group (RG) flow with and without matter and implement the curvature scale prescription $k^2=\\xi R$ at the action level, where $k$ is the RG cutoff, $R$ the Ricci scalar, and $\\xi>0$ a dimensionless parameter. The resulting scalaron drives inflation through the end of accelerated expansion. At 60 Einstein-frame e-folds, the pure-gravity trajectory gives a viable scalar spectral index and tensor fraction for some $\\xi$, but among the values tested in $0.1\\leq\\xi\\leq15.3$, its smallest formal scalar power is $A_s\\simeq18$. Standard Model matter reverses the sign of the infrared slope of the dimensionless cosmological coupling. This sign reversal generates a positive contribution to the induced $R^2$ coefficient proportional to $\\xi^2$ and suppresses the scalar power accordingly. In the large-$\\xi$ matter regime, the scalar spectral index $n_s\\simeq0.9673$ and tensor-to-scalar ratio $r\\simeq0.00307$ are insensitive to moderate variations in $\\xi$ at fixed e-fold number. The scalar amplitude falls approximately as $\\xi^{-2}$, requiring $\\xi\\simeq1.16\\times10^5$ to match the observed $A_s$ with Standard Model field content. Adding three right-handed neutrinos lowers the fitted $\\xi$ by about $5\\%$, and a further real scalar singlet shifts it by less than one percent. The normalization probes the low-scale part of the dimensionless flow and depends on the curvature scale prescription.",
+      "score": 87,
+      "reason": "漸近的安全重力のRG走りでスカラロン(R²)インフレ😲🌀 SM物質が誘導R²係数を押し上げてA_sを観測値へ寄せる流れは、Higgsインフレ・スケール不変重力好きに刺さるはず🚀🔥",
+      "summary": "k²=ξRの処方でEinstein-Hilbert結合のRG流を作用に入れ、物質込みで誘導R²項がA_sを抑制。大ξでn_s≃0.967、rは小さめ📈🌌"
+    }
+  ]
+}

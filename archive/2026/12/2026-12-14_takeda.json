@@ -1,0 +1,41 @@
+{
+  "total_fetched": 273,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.17136",
+      "title": "Does quantum wave-particle duality relation warrant nonclassicality?",
+      "authors": [
+        "Vishnu Purushothaman",
+        "Akarshit Baranwal",
+        "A.K. Pan"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.17136",
+      "abstract": "We answer this question affirmatively. Wave--particle duality captures quantum complementarity via a trade-off between which-path information and interference visibility. Although the standard quadratic duality relation is operationally valid, it does not certify the nonclassical nature of it. We address this question within the ontological models framework, taking preparation noncontextuality (PNC) as the criterion for classicality. We show that any PNC model satisfies a trade-off relation that differs from the standard quadratic relation. This yields an experimentally testable region of the plane formed by the which-path information and interference visibility; beyond which the quantum duality relation certifies nonclasicality.",
+      "score": 86,
+      "reason": "which-path情報と干渉visibilityのトレードオフが本当に非古典性の証拠になるのか🤔 相補性を正面から扱っていて好みのテーマ✨",
+      "summary": "前準備非文脈性(PNC)を古典性の基準に、PNC模型が満たすduality関係を導出。標準の二次関係を超える領域が実験で非古典性を判定できると示す🔬"
+    },
+    {
+      "arxiv_id": "2612.16600",
+      "title": "Spectrally pure frequency-comb photon pairs through superlattice engineering",
+      "authors": [
+        "Muskan Arora",
+        "Romain Dalidet",
+        "Sebastien Tanzilli",
+        "Laurent Labonte",
+        "Jasleen Lugani"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.16600",
+      "abstract": "In this work, we numerically exploit superlattice engineering in lithium niobate on insulator waveguides for generating spectrally pure photon-pair states in a frequency comb structure spanning telecommunication band. Considering type II phase matched spontaneous parametric down conversion process in a superlattice waveguide, we examine the influence of waveguide design parameters on the output biphoton spectra, thus providing a strategy for frequency domain quantum state engineering. Based on this analysis, we propose an optimized superlattice waveguide design that supports multiple high purity, spectrally factorable photon pair states arranged in a frequency comb pattern, spanning 124 nm with a channel spacing of 7 to 8 nm. The proposed source holds a strong potential for frequency domain quantum technologies, including wavelength multiplexed quantum communication and quantum spectroscopy.",
+      "score": 85,
+      "reason": "SPDCの双光子スペクトルを導波路設計でどう作り込むかの数値研究📐 双光子状態のモデル化の参考になりそう🌈",
+      "summary": "LN-on-insulator超格子導波路でtype-II SPDCを解析し、スペクトル的に分離可能な高純度光子対が7〜8nm間隔の周波数コム状に並ぶ設計を提案💡"
+    }
+  ]
+}
