@@ -1,0 +1,38 @@
+{
+  "total_fetched": 225,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.17531",
+      "title": "Quantum Speed Limits for Weak Values",
+      "authors": [
+        "Andr'as Grabarits",
+        "Budhaditya Bhattacharjee",
+        "Adolfo del Campo"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.17531",
+      "abstract": "Quantum speed limits set the maximum rate of change of the expectation value of an observable obtained from strong measurements. A weak measurement followed by post-selection instead probes the weak value of an observable, which depends jointly on the pre- and post-selected states and is amplified by their inverse overlap. We derive weak-value generalizations of the Ehrenfest theorem and of the Mandelstam-Tamm quantum speed limit. The latter is governed by the fluctuations of the observable about its weak value in the post-selected state and is amplified by the inverse overlap of the pre- and post-selected states. The same framework yields a speed limit for the generalized purity, which encodes the pseudo-entropy between pre- and post-selection. Using the symmetric logarithmic derivative, we extend both results to arbitrary open quantum dynamics: the quantum Fisher information replaces the energy dispersion and splits into coherent and incoherent contributions, which post-selection couples through the observable. We illustrate the framework with a driven dissipative qubit, in a setting accessible to current trapped-ion and superconducting-qubit experiments.",
+      "score": 93,
+      "reason": "量子速度限界を弱値に拡張した論文⏱️ 時間・エネルギー不確定性の速度限界が事後選択で増幅される構造が見えて、ど真ん中のテーマ🎯✨",
+      "summary": "弱測定+事後選択の弱値について運動方程式と速度限界を導出。揺らぎは事後状態で測り、状態の重なりの逆数で増幅。開放系では QFI がエネルギー分散を置き換える🧮"
+    },
+    {
+      "arxiv_id": "2612.17628",
+      "title": "Optimal Error Trade-offs for Jointly Measuring Sharp Binary Observables",
+      "authors": [
+        "Jin Cai",
+        "Sixia Yu"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.17628",
+      "abstract": "We study joint approximations to incompatible sharp binary observables in finite dimensions. Each marginal error is a squared statistical distance. We compare errors maximized separately over input states with the error vectors of all states maximizing a positively weighted sum of errors. For any incompatible pair we determine the individual error region and show that the common-state Pareto boundary is a segment. Every approximation realizing a point on the segment has the segment's intercept vector as its individual error vector. All approximations with this vector realize the segment if and only if the target commutator has equal singular values. For pairwise anticommuting families we determine the minimum worst-case loss for all positive weights. The common-state boundary is a full simplex exactly when this minimum does not exceed the smallest weight. Otherwise only a proper face is attained on the supporting hyperplane, and further Pareto points approach every point of that face from above. In both classes the intercepts establish a one-to-one correspondence between full boundary simplices, including segments, and strictly positive individual boundary points. Varying the pure input state of any fixed loss-minimizing measurement realizes every point on the attained part of the supporting hyperplane.",
+      "score": 85,
+      "reason": "非可換な2値観測量の同時測定の誤差トレードオフを厳密に決定📏 測定の不確定性関係の最適境界がきれいに出ていて、測定理論の基礎として面白い🧠✨",
+      "summary": "有限次元で鋭い2値観測量の同時近似を解析。誤差を統計距離で測り、個別の誤差領域とパレート境界(線分・単体)を決定。反可換族の最小最悪損失も求めた🧮"
+    }
+  ]
+}

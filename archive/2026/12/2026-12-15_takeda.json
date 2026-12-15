@@ -1,0 +1,22 @@
+{
+  "total_fetched": 225,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.17793",
+      "title": "Probing virtual-photon entanglement and identical-lepton exchange interference in double-Dalitz decays",
+      "authors": [
+        "Yihui Lai",
+        "Sitian Qian"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex"
+      ],
+      "url": "https://arxiv.org/abs/2612.17793",
+      "abstract": "High-energy colliders produce large samples of light pseudoscalar mesons, whose rare double-Dalitz decays offer a promising probe of quantum entanglement between virtual photons. We propose to test the separability of the two-photon polarization state in $P\\to\\gamma^*\\gamma^*\\to\\ell^+\\ell^-\\ell'^+\\ell'^-$ decays, and demonstrate that a $5\\sigma$ rejection of separability is achievable in $\\eta\\to\\mu^+\\mu^-e^+e^-$ decays under LHC-like experimental conditions. Extending the study to other pseudoscalar mesons and four-lepton decays, including identical-fermion interference effects, we assess the prospects for quantum-entanglement measurements at current and future experiments.",
+      "score": 87,
+      "reason": "η などの二重 Dalitz 崩壊で仮想光子対のエンタングルメントを検証する提案⚛️ 同種レプトン交換の干渉まで扱っていて、崩壊での量子干渉という好みのテーマ🎯✨",
+      "summary": "P→γ*γ*→4レプトン崩壊で二光子偏極状態の分離可能性を検定🧮 LHC 的な条件で η→μμee なら5σで分離可能性を棄却できると示し、他の中間子と同種フェルミオン干渉も評価📊"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "total_fetched": 225,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.18551",
+      "title": "From spherical CMB maps to cosmological constraints: neural Wiener filtering and optimal quadratic power spectrum estimation",
+      "authors": [
+        "Bel'en Costanza",
+        "Claudia G. Sc'occola",
+        "Mat'ias Zaldarriaga"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.18551",
+      "abstract": "We present an extension of our neural network-based Wiener filtering framework for Cosmic Microwave Background (CMB) polarization to realistic partial-sky observations on the sphere. The method combines Wiener-filtered map reconstruction with an Optimal Quadratic Estimator (OQE) to recover the underlying $B$-mode power spectrum and constrain cosmological parameters. To retain the computational advantages of a two-dimensional convolutional U-Net architecture, spherical $Q$ and $U$ maps are projected onto regular planar grids before Wiener filtering. We show that the Equidistant projection minimizes the distortions and mode mixing introduced by this procedure. We test the complete pipeline using two partial-sky configurations representative of the Simons Observatory and QUBIC, including inhomogeneous noise and realistic sky coverage. The OQE recovers input power spectra that differ from the fiducial model used to construct the estimator and yields smaller bandpower uncertainties than the standard pseudo-$C_\\ell$ approach, with the largest improvement at low multipoles, where the primordial $B$-mode contribution is most relevant. For the SO-like survey geometry, constraining $r$ and $A_L$ from $B$-mode bandpowers over $24 \\le \\ell < 927$, the OQE reduces the marginalized uncertainties by $12$--$13\\%$ on $r$ and $9$--$11\\%$ on $A_L$ relative to the pseudo-$C_\\ell$ estimator with C1 apodizations of $5^\\circ$ and $10^\\circ$, while the OQE does not require mask apodization. Parameter inference over 200 independent realizations shows no appreciable systematic offset in the recovered parameters, and the residual shifts associated with the choice of fiducial cosmology are substantially reduced after a single iterative update.",
+      "score": 90,
+      "reason": "B モードのパワースペクトル推定を NN の Wiener フィルタ+OQE で改善🛰️ 低 ℓ の原始 B モードで効いて r の誤差が1割以上縮むのは、衛星の解析にも示唆大🎯✨",
+      "summary": "球面の Q/U マップを平面に射影し U-Net で Wiener フィルタ、OQE でスペクトル推定🧮 SO/QUBIC 型の部分天空で pseudo-Cℓ より r の誤差12–13%、A_L で9–11%減📉"
+    },
+    {
+      "arxiv_id": "2612.18978",
+      "title": "A posterior-predictive perspective on CMB and DESI consistency",
+      "authors": [
+        "Marco Bonici",
+        "Will J. Percival",
+        "Nadir El Ariny",
+        "Ethan Smith"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.18978",
+      "abstract": "We investigate the posterior predictive consistency of cosmic microwave background (CMB) and Dark Energy Spectroscopic Instrument (DESI) second data release baryon acoustic oscillation (BAO) measurements using the leave-one-out probability integral transform (LOO-PIT). We consider three high-$\\ell$ CMB likelihoods, Plik, HiLLiPoP, and HiLLiK, and quantify departures from predictive calibration using a dependence-aware pointwise calibration test. We find no significant inconsistencies within flat $\\Lambda$CDM for CMB-only analyses. Combining CMB with DESI BAO within flat $\\Lambda$CDM, however, leads to significant departures from posterior predictive calibration, as expected given the known tension between the matter densities recovered from each dataset individually. We investigate how a mis-measurement of either the optical depth to reionization, $\\tau$, or the lensing amplitude, would affect this conclusion from the LOO-PIT test. Replacing the low-$\\ell$ polarization constraint on $\\tau$ with a prior centered at $\\tau=0.09$ restores predictive calibration, bringing the inferred $\\Omega_m$ closer to the DESI value. Allowing a larger or freely varying phenomenological lensing amplitude $A_{\\rm lens}$ similarly restores predictive calibration. Our posterior predictive checks therefore show that CMB-DESI consistency under the $\\Lambda$CDM model is sensitive to both the assumed optical depth and lensing amplitude, such that a miscalibration of either in the CMB data could account for the observed tension, without extending the cosmological model to include evolving dark energy.",
+      "score": 86,
+      "reason": "CMB と DESI の不一致を事後予測で検証🔭 τ やレンズ振幅 A_lens の較正ずれで張力を説明できるという結論は、τ を測る衛星の役割に直結🎯✨",
+      "summary": "LOO-PIT で CMB 尤度3種と DESI BAO の予測整合性を検定🧮 ΛCDM で CMB+DESI は不整合だが、τ=0.09 の事前分布や A_lens の自由化で整合が回復📈"
+    }
+  ]
+}

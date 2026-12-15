@@ -1,0 +1,98 @@
+{
+  "total_fetched": 225,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.17544",
+      "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
+      "authors": [
+        "Catarina Cosme"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.17544",
+      "abstract": "We investigate heavy real-scalar Higgs-portal dark matter production during Pauli-blocked seesaw reheating, in which a scalar population transfers energy to the Standard Model through right-handed neutrinos (RHNs). Using a reheating background obtained from momentum-dependent kinetic equations including Pauli blocking, we consider thermal Higgs scatterings, collisions between energetic Higgs particles from RHN decays and thermal Higgs particles (primary hard-thermal production), and dark matter pair annihilations. The energetic Higgs population is modeled by a phenomenological continuous-energy-loss prescription. For $m_s=5\\,\\mathrm{TeV}$ and $T_{\\max}\\simeq526\\,\\mathrm{GeV}$, the observed relic abundance admits low- and high-coupling solutions, corresponding to freeze-in and freeze-out during reheating within our reduced kinetic description. Primary hard-thermal production shifts the required couplings and extends the viable mass range, with solutions up to $m_s=10\\,\\mathrm{TeV}$ for $\\kappa=10^{-3}$, the largest mass investigated. The high-coupling branch is potentially testable: LZ 2025 already excludes part of the lower-mass region, while the $5\\,\\mathrm{TeV}$ benchmark predicts $\\sigma_{\\rm SI}\\simeq2.59\\times10^{-47}\\,\\mathrm{cm}^2$, below the LZ 2025 limit but within the projected XLZD sensitivity for 1000 tonne-years. The low-coupling branch remains beyond XLZD reach throughout the investigated mass range.",
+      "score": 88,
+      "reason": "Higgs portal DM が seesaw 再加熱中に作られる話🔥🌌 Pauli blocking 込みの運動論で freeze-in/out 両方の解が出て、XLZD で検証できる枝まであるのはど真ん中🎯✨💥",
+      "summary": "右巻きν経由の再加熱背景で重い実スカラー Higgs portal DM の生成を計算🧮 熱散乱・硬い Higgs の衝突・対消滅を含め、5–10 TeV で残存量を再現する低/高結合の解を得た📈"
+    },
+    {
+      "arxiv_id": "2612.18703",
+      "title": "Primordial Black Holes in Dark Dimensions: From Quantum Evaporation to Gravitational-Wave Signatures",
+      "authors": [
+        "Waqas Ahmed",
+        "George K. Leontaris"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.18703",
+      "abstract": "Primordial black holes (PBHs) provide a rare setting in which short-distance gravity, early-universe cosmology, and gravitational-wave astronomy can be examined within a common framework. In dark-dimension scenarios, the compactification scale, Kaluza--Klein (KK) spectrum, and effective gravitational cutoff are linked to the same higher-dimensional construction. We review PBHs in $D=4+n$ dimensions, emphasizing five- and six-dimensional realizations. We first summarize compactification relations, KK thresholds, and the thermodynamics of static and rotating higher-dimensional black holes, including astrophysical bounds on the compactification radius. We then examine how the memory-burden effect, a hypothesized and not yet established quantum correction to Hawking evaporation, could prolong PBH lifetimes, confronting this possibility with diffuse gamma-ray and early-universe energy-injection limits. We discuss PBH formation and abundance, distinguishing survival to the present epoch from an allowed all-dark-matter window, and identify the mass range over which a four-dimensional formation history and a higher-dimensional black-hole description can be used together. We review the standard radiation-era mapping between the primordial curvature spectrum and scalar-induced gravitational waves (SIGWs), clarifying where the four-dimensional treatment remains a useful benchmark and where a higher-dimensional analysis is required. We compare illustrative PBH and gravitational-wave benchmarks with spectral-distortion limits, abundance arguments, pulsar-timing data, and future detector reach. Finally, we identify the main ingredients needed for a quantitative test of dark-dimension PBHs: a consistent formation history, an emission model incorporating brane and bulk channels, and a treatment of massive KK tensor modes.",
+      "score": 87,
+      "reason": "余剰次元 × 原始BH × Hawking 蒸発 × GW を一気通貫でレビュー🕳️🌀 回転する高次元BHの熱力学や KK 閾値まで整理されてて、TeV 重力が好きなら刺さる🔥💫🚀",
+      "summary": "D=4+n の dark dimension での PBH を総説📚 コンパクト化の関係・KK 閾値・memory burden による寿命延長とγ線制限、SIGW との対応、ブレーン/バルク放射の要点を整理🔭"
+    },
+    {
+      "arxiv_id": "2612.17657",
+      "title": "Cosmological gravitational particle production in supergravity",
+      "authors": [
+        "Edward W. Kolb",
+        "Andrew J. Long",
+        "Evan McDonough",
+        "Sarunas Verner",
+        "Jingyuan Wang"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.17657",
+      "abstract": "We develop the formalism for cosmological gravitational particle production (CGPP) in $\\mathcal{N}=1$ supergravity with $N$ chiral multiplets, a general K\\\"ahler potential, and a general superpotential. We provide a general form of the mode equations for the spin-$0, 1/2$, and $3/2$ particles. We illustrate this calculation using three models of supergravity with a quadratic inflaton potential: in the first model the supersymmetry-breaking field is strongly stabilized, in the second it is weakly stabilized, and in the third the inflaton itself breaks supersymmetry. We are especially interested in the production of light spin-$\\frac32$ gravitinos having $m < H_\\mathrm{inf}$. It has been shown that a spin-$\\frac32$ Rarita-Schwinger field can have a sound speed $c_s = 0$ momentarily after inflation, and thus CGPP leads to a spectrum of longitudinally polarized particles that rises without bound (if back reaction is neglected). This ``catastrophic production'' occurs in certain theories of supergravity (with constrained and nilpotent chiral superfields) that decouple the longitudinal gravitino from the spin-$\\frac12$ matter fermions, and it has been argued that the longitudinal gravitino's mixing with matter fermions will inhibit the catastrophic production. Here we demonstrate that the mixing exactly compensates $c_s<1$, for any number of multiplets and any K\\\"ahler metric, implying that the gravitino's high-momentum modes propagate at the speed of light even where $c_s$ is small. Instead, a small $c_s$ indicates strong mixing with the matter fermions, and the catastrophe is avoided. Gravitino production can nevertheless be large. When the inflaton or an oscillating stabilizer can decay into gravitinos, the spectra grow with momentum until the oscillating field has decayed, through reheating or through these decays. We discuss its implications for gravitino dark matter and late decays.",
+      "score": 86,
+      "reason": "超重力での宇宙論的な重力粒子生成を一般の Kähler で定式化🌌⚡ 縦グラビティーノの「破局的生成」が物質フェルミオンとの混合で回避されるという結論がアツい🔥🎉🧠",
+      "summary": "N=1 SUGRA で spin-0,1/2,3/2 のモード方程式を導出🧮 c_s<1 は混合で厳密に補償され高運動量モードは光速で伝播、破局は起きない。ただし崩壊経由の生成は大きくなり得る📈"
+    },
+    {
+      "arxiv_id": "2612.17531",
+      "title": "Quantum Speed Limits for Weak Values",
+      "authors": [
+        "Andr'as Grabarits",
+        "Budhaditya Bhattacharjee",
+        "Adolfo del Campo"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.17531",
+      "abstract": "Quantum speed limits set the maximum rate of change of the expectation value of an observable obtained from strong measurements. A weak measurement followed by post-selection instead probes the weak value of an observable, which depends jointly on the pre- and post-selected states and is amplified by their inverse overlap. We derive weak-value generalizations of the Ehrenfest theorem and of the Mandelstam-Tamm quantum speed limit. The latter is governed by the fluctuations of the observable about its weak value in the post-selected state and is amplified by the inverse overlap of the pre- and post-selected states. The same framework yields a speed limit for the generalized purity, which encodes the pseudo-entropy between pre- and post-selection. Using the symmetric logarithmic derivative, we extend both results to arbitrary open quantum dynamics: the quantum Fisher information replaces the energy dispersion and splits into coherent and incoherent contributions, which post-selection couples through the observable. We illustrate the framework with a driven dissipative qubit, in a setting accessible to current trapped-ion and superconducting-qubit experiments.",
+      "score": 85,
+      "reason": "弱値版の量子速度限界⏱️✨ 弱値の運動方程式と速度限界を導出していて、時間とエネルギーの不確定性の話に直結🎯🔥 事後選択で増幅されるのも面白い💥🧠",
+      "summary": "弱測定+事後選択で測る弱値の速度限界を導出🧮 事後状態での弱値まわりの揺らぎが支配し、始状態と事後状態の重なりの逆数で増幅。開放系では QFI に拡張📈"
+    },
+    {
+      "arxiv_id": "2612.18654",
+      "title": "Radiative corrections favor light neutrino masses",
+      "authors": [
+        "Diego Buccio",
+        "Astrid Eichhorn",
+        "Zois Gyftopoulos",
+        "Aaron Held"
+      ],
+      "categories": [
+        "hep-ph",
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.18654",
+      "abstract": "In a setting in which neutrinos are purely Dirac and the mass differences between them are fixed to the observed values, we find that the absolute neutrino mass scale is bounded from above. Radiative corrections drive the electron neutrino mass towards an attractor from above. At the resulting upper bound, the observed configuration of neutrino mixing angles does not constitute an attractor. To suppress radiative corrections that would drive the neutrino mixing angles towards zero and outside of the 95\\% confidence interval of experimental values, it has to hold that $m_{\\nu_e}< 0.55\\, \\rm eV$ under the assumption of no new physics below the Planck scale. This bound becomes significantly sharper in the asymptotically safe Standard Model, which unifies the Standard Model with quantum gravity. In this setting, which also prohibits neutrinoless double beta decay, we obtain the testable prediction that $m_{\\nu_e} < 0.25 \\, \\rm eV$.",
+      "score": 85,
+      "reason": "Dirac ν の質量が輻射補正で上から attractor に引かれて上限が出る話🧲✨ Planck まで新物理なし+漸近的安全な SM で m_νe<0.25 eV という予言がアツい🔥🌌🎯",
+      "summary": "ν の質量差を固定した純 Dirac の設定で RG による上限を評価🧮 混合角を実験範囲に保つには m_νe<0.55 eV、漸近的安全な SM では <0.25 eV（0νββ も禁止）📉"
+    }
+  ]
+}
