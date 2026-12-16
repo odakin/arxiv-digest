@@ -1,0 +1,41 @@
+{
+  "total_fetched": 409,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.22146",
+      "title": "Restoring propagation-resilient spatial entanglement in SPDC: detection and certification",
+      "authors": [
+        "Anit Ranjan Roy",
+        "Sourav Kesharee Sahoo",
+        "Harshawardhan Wanare"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.22146",
+      "abstract": "Quantum correlations of SPDC photons in the transverse spatial basis is a valuable high dimensional resource. However, accessing this resource has remained a challenge beyond the exit surface of the nonlinear crystal as free propagation results in a shear among the spatial coordinates due to fresnel diffraction. We demonstrate the retrieval of quantum correlation in an appropriate generalized coordinate, made accessible through fractional Fourier transform. This direct access further allows the construction of high dimensional mutually unbiased basis in the pixelated spatial domain. The high dimensional entanglement is crucial found to be propagation invariant across multiple metrics such as entanglement of formation and mutual predictability.",
+      "score": 93,
+      "reason": "🎯 SPDC光子対の横方向空間エンタングルメントが自由伝播で見えなくなる問題にど真ん中で答える一本！Fresnel回折のシアを分数Fourier変換で解く 🔦✨",
+      "summary": "🔬 伝播後の適切な一般化座標(分数Fourier変換)で量子相関を回収し、画素化空間で高次元の相互不偏基底を構成。エンタングルメントが伝播不変と確認 📊"
+    },
+    {
+      "arxiv_id": "2612.20179",
+      "title": "A Universal Spin-Correlation Node in Quark Entanglement at the Electron-Ion Collider",
+      "authors": [
+        "Sanskriti Agrawal",
+        "Raktim Abir"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "hep-th",
+        "nucl-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.20179",
+      "abstract": "Entanglement has been observed in top-antitop pairs, whose decays reveal their spins; lighter quarks hadronize, and their spin analyzers are poorly known. We find a universal node in quark-antiquark spin correlations in deep-inelastic scattering whose position needs no analyzer calibration. At Born level, a transverse spin correlation changes sign at $Q^4+M^4=4\\varepsilon Q^2M^2$ (pair mass $M$, photon polarization parameter $\\varepsilon$), independent of quark mass, scattering angle and gluon density. For massless quarks, the node marks a separable state between entangled regions. The node can be tested across quark flavors at the Electron-Ion Collider, with light-quark dijets accessible at nominal integrated luminosities.",
+      "score": 85,
+      "reason": "⚛️ コライダーでのエンタングルメント検証の新ネタ！軽いクォークでもスピン解析能の較正なしで使える「ノード」を見つけてて、EICで試せるのが面白い 👀",
+      "summary": "📐 DISのクォーク・反クォーク対の横スピン相関が Q⁴+M⁴=4εQ²M² で符号を変えることを示す。クォーク質量・散乱角・グルーオン密度に依らない普遍的な節"
+    }
+  ]
+}

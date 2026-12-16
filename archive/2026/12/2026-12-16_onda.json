@@ -1,0 +1,57 @@
+{
+  "total_fetched": 409,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.20024",
+      "title": "Likelihood Ratio Tests with Correlated Parameters near Boundaries: Implications for CMB B-mode Searches",
+      "authors": [
+        "Georgia Kiddier",
+        "Steven Gratton"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.20024",
+      "abstract": "In inference problems, physically acceptable parameter values are often bounded. For example, the tensor-to-scalar ratio r, constrained by the B-mode polarisation of the cosmic microwave background (CMB), must be nonnegative. CMB B-mode pipelines are commonly validated on simulations with r=0, by comparing the fraction of simulations whose marginal posterior for r peaks at zero with the Chernoff value of one half. However, r is inferred jointly with foreground amplitudes that are also nonnegative. When both r and a foreground amplitude are zero in the null model, this fraction depends on the correlation between them. In a Gaussian model with flat amplitude priors, we derive an exact one-dimensional integral for the fraction, and obtain the rest of the null distribution of the ratio of the marginal posterior at zero to its maximum from a single numerical grid computation, which does not incur sampling noise. Negative correlation between r and the bounded nuisance parameter raises the fraction above one half, more strongly than for the profile likelihood. In simulations of a bandpower model motivated by CMB analyses, the measured fraction agrees with the Gaussian-model prediction. At the mean bandpowers for the published null simulation inputs, the public BICEP/Keck likelihoods show anticorrelations of the required sign, between r and the synchrotron amplitude in BICEP/Keck 2018, and between r and the departure from perfect dust correlation in BICEP/Keck 2015. An excess or deficit of simulations peaking at zero can therefore arise from marginalising over correlated bounded foreground parameters.",
+      "score": 92,
+      "reason": "🎯 B-mode解析のr=0検証に直結！rと前景振幅がどちらも非負の境界にあると「事後分布が0でピークする割合=1/2」が相関で崩れる、という実務上大事な指摘 🛰️",
+      "summary": "📊 ガウス模型でrと前景振幅の相関がnull分布を変えることを示し、その割合を1次元積分で厳密に表示。シミュレーションでのパイプライン検証の基準を修正"
+    },
+    {
+      "arxiv_id": "2612.22868",
+      "title": "Massive Spectator Loops in the Primordial Tensor Spectrum",
+      "authors": [
+        "Hassan Firouzjahi",
+        "Haidar Sheikhahmadi"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.22868",
+      "abstract": "We study the one-loop corrections to the primordial gravitational-wave power spectrum induced by a massive spectator field during inflation. Approximating the inflationary background by an exact de Sitter spacetime, we employ dimensional regularization and the perturbative in-in formalism to calculate the loop corrections for arbitrary values of the spectator field mass \\(m\\). Using a Green function method, we develop an analytical approach to evaluate the nested in-in integrals associated with the cubic interaction Hamiltonian. The secular growth present in the individual cubic and quartic contributions cancels in their bare sum at fixed regulated dimension. We compute the contribution of local curvature counterterms to the tensor spectrum and use it to absorb the remaining time-independent ultraviolet pole at fixed renormalized Hubble rate. The resulting renormalized spectrum freezes on superhorizon scales, with a finite mass-dependent shift in its amplitude in the chosen subtraction prescription. In the heavy-mass limit, \\(m\\gg H\\), the direct contributions of order \\(m^4/M_P^4\\) cancel at fixed Hubble rate \\(H\\), leaving a correction of order \\(m^2H^2/M_P^4\\), up to a logarithmic dependence. We independently reproduce this result from the one-loop effective action, identifying the leading heavy-mass contribution with the renormalization of Newton's constant.",
+      "score": 85,
+      "reason": "🌌 原始重力波スペクトルへの重いスペクテイター場のループ補正！テンソル揺らぎの予言がどこまで頑健かを押さえるのにちょうどいい理論側の一本 🔭",
+      "summary": "🧮 de Sitter上でin-in形式と次元正則化を使い任意質量で1ループを計算。3点・4点相互作用の永年成長は相殺し、繰り込み後のスペクトルは凍結する"
+    },
+    {
+      "arxiv_id": "2612.21031",
+      "title": "Geometric Reconstruction and Comparison of Single-Field Inflationary Potentials",
+      "authors": [
+        "Debottam Nandi (VIT Chennai)"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.21031",
+      "abstract": "Two canonical single-field inflationary models can predict the same scalar tilt $n_s$ and tensor-to-scalar ratio $r$ at the pivot scale yet give different numbers of e-folds before inflation ends. We show how to compare their potentials by writing $U=\\sqrt{V/V_0}$, where $V_0$ sets the scale of the potential, and defining $G=(\\ln U')''$ as the curvature of the logarithm of the positive slope $U'$. Primes denote derivatives with respect to the inflaton field in reduced Planck units. We match each model to a Starobinsky-type reference with $G=0$ and the same leading-order $n_s$ and $r$. If $G$ stays positive from the pivot up to whichever end of inflation is reached first as the field decreases, the model gives fewer e-folds than the reference and the inflaton moves a shorter distance. At the illustrative pivot $n_s=0.974$ and $r=0.003$, the reference gives about 74 e-folds, while the plateau benchmarks give roughly 54-56 e-folds under instantaneous thermalization. Positive curvature offers a way to reduce the e-fold count while keeping the same pivot predictions. Prescribing the curvature also lets us construct familiar potential shapes and compare how they evolve until inflation ends. Of the 24 benchmarks studied under instantaneous thermalization, three fall within the quoted ACT range for the scalar tilt and below the separate tensor bound; all three are plateau potentials with polynomial approach to the plateau.",
+      "score": 85,
+      "reason": "📈 同じn_sとrを出す単一場インフレ模型をどう区別するか、の実用的な処方箋！r=0.003付近=LiteBIRDの狙い所でStarobinsky型と比べてるのが嬉しい 🛰️",
+      "summary": "📐 U=√(V/V0)の対数傾きの曲率Gでポテンシャルを特徴付け、G=0のStarobinsky型参照と比較。Gの符号でe-fold数とインフラトンの移動距離の大小が決まる"
+    }
+  ]
+}

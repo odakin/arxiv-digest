@@ -1,0 +1,59 @@
+{
+  "total_fetched": 409,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.22066",
+      "title": "CP-odd Observables from Subleading Majorana Mass Effects in Neutrino Oscillations",
+      "authors": [
+        "Nicholas J. Benoit",
+        "Takuya Morozumi",
+        "Tomoharu Tahara"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.22066",
+      "abstract": "Neutrino oscillations provide clear evidence that neutrinos are massive and mixed particles. In the standard quantum-mechanical description, oscillations arise from an interference among mass eigenstates and successfully account for existing data. However, within this single-particle framework, the Majorana phases of the leptonic mixing matrix do not appear in vacuum oscillation probabilities. This naturally raises the question of whether a quantum field theoretical treatment of Majorana neutrinos can lead to observable effects of Majorana phases. In this work, we study neutrino oscillations in a quantum field theoretical framework that explicitly incorporates the Bogoliubov structure induced by the Majorana mass term. In our study of the one-flavor case, we found that the time evolution of a neutrino state includes lepton-number-violating pair components generated from the vacuum, which give extra contributions to the oscillation probability. These effects disappear in the ultra-relativistic limit, but become relevant at order (m/E)^2 in non-relativistic regime. We extend the one-flavor formulation to the realistic three-flavor case and show that flavor mixing together with lepton-number violation opens additional pair-creation channels and generates new interference effects. We then identify time-dependent CP-odd asymmetries associated with these pair components. Our results show that these asymmetries depend explicitly on the Majorana phases, including their signs, providing a new probe of CP-violation originated from Majorana nature of neutrinos beyond the conventional oscillation framework.",
+      "score": 88,
+      "reason": "🔥🌀 ニュートリノ振動を場の理論で扱うど真ん中テーマ！Majorana質量のBogoliubov構造から真空で消えるはずのMajorana位相がCP-oddな観測量に効くかも、って話 👀✨",
+      "summary": "🧮 1フレーバーの場の理論的扱いで、時間発展にレプトン数を破る対生成成分が真空から混入。Majorana質量の亜主要効果からCP-odd観測量を導出 📐"
+    },
+    {
+      "arxiv_id": "2612.19901",
+      "title": "Global holonomy, affine volume and dynamical sector selection in teleparallel gravity",
+      "authors": [
+        "Ertan K\"ok"
+      ],
+      "categories": [
+        "gr-qc",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2612.19901",
+      "abstract": "We investigate the role of global holonomy in the variational formulation of symmetric and general teleparallel gravity. After summarizing the metric-affine geometry in the language of exterior algebra, we consider a class of Lagrangians in which the non-Riemannian content enters through the trace of non-metricity. We show that the periods of this closed 1-form determine the determinant of linear holonomy. Then we derive the connection equations and determine the space of scalar variations induced by compactly supported generators of connection pullbacks. In symmetric teleparallel geometry the space of induced scalar primitives has codimension one in the compactly supported test-function space for trivial determinant holonomy and zero otherwise. We relate the missing variation to a normalized affine volume and show that a non-vanishing integration constant is allowed only in the trivial determinant sector with appropriate boundary data. We extend the construction to finite deformations and compare it with general teleparallel geometry. Finally, we give explicit realizations on compact flat spatial manifolds and some exact cosmological solutions, and exhibit a global obstruction to the integrability of linearized solutions.",
+      "score": 87,
+      "reason": "🌀🔭 テレパラ重力の変分原理を大域ホロノミーから攻める珍しい切り口！接続の変分で取りこぼす1自由度がアフィン体積と結びつくのが面白い 🤔💡",
+      "summary": "📐 symmetric/general teleparallelで非計量のトレース(閉1形式)の周期が線形ホロノミーの行列式を決定。積分定数が許されるのは自明ホロノミーの時だけと示す 🧩"
+    },
+    {
+      "arxiv_id": "2612.21276",
+      "title": "Pair creation of neutral Dirac fermions by frame dragging in the ultracold Kerr--de Sitter geometry",
+      "authors": [
+        "Ryoma Mizutani",
+        "Nobuyuki Sawado"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th",
+        "math-ph",
+        "math.MP"
+      ],
+      "url": "https://arxiv.org/abs/2612.21276",
+      "abstract": "A uniform electric field creates particle--antiparticle pairs from the vacuum, the Schwinger effect. A rotating black hole also emits neutral fermions at zero Hawking temperature, although no electric field is present. The rotation enters the metric through an off-diagonal term, which describes the frame-dragging. Near the horizon of the ultracold Kerr--de Sitter black hole, the frame-dragging term is linear in the radial coordinate $r$, and the $t,r$ sector of the metric is proportional to $dt^2-dr^2$, as for a uniform electric field. We show that the frame-dragging can play the role of a uniform electric field. For a neutral fermion, we separate the Dirac equation on the near-horizon geometry and find that its radial part has the same form as Sauter's equation, with the azimuthal number as the charge and the angular eigenvalue as the mass. The transmission probability of each mode is then Sauter's exponential. To obtain the pair-creation probability directly, we change coordinates that co-rotate with the dragged space, where the Dirac equation becomes a Landau--Zener problem. We find the same exponential, of the form in Schwinger's formula. We derive the pair-creation rate as the weighted sum of this exponential over the azimuthal numbers and the angular eigenvalues. The rate is explicit apart from the angular eigenvalues, which we compute numerically. For a massless field the rate per unit four-volume is $1.0\\times10^{-2}$, with the de Sitter radius $\\ell_{\\rm dS}=1$. The ultracold condition fixes the rotation parameter, so to change the rotation we add a charge,to which the fermion does not couple. Along the resulting ultracold Kerr--Newman--de Sitter family, we numerically find that in terms of the rotation, the rate monotonically increases from zero. The pairs are therefore created by the rotation.",
+      "score": 85,
+      "reason": "🌪️🕳️ 回転BHのフレームドラッギングが一様電場の代わりになってSchwinger的に中性フェルミオン対を作る！ゼロ温度でも放射が出る仕組みがすっきり見える 😳⚡",
+      "summary": "🧮 ultracold Kerr-de Sitterの近地平線でDirac方程式を分離、動径部がSauter方程式と同形に。方位量子数が電荷、角固有値が質量の役で透過確率を導出 📊"
+    }
+  ]
+}

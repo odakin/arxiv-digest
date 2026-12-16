@@ -1,0 +1,43 @@
+{
+  "total_fetched": 409,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.20093",
+      "title": "Attainable Quantum Speed Limit Based on Frobenius-Norm Imaginarity",
+      "authors": [
+        "Hai-qing Zhao",
+        "Chang-shui Yu"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.20093",
+      "abstract": "The quantum speed limit (QSL) is a fundamental concept in quantum mechanics that sets a bound on the time required for quantum evolution. The attainability of QSL remains a challenging open problem, particularly for high-dimensional systems, as it depends on the underlying dynamics and the structure of the state space, with different interpretations existing in the literature. Here, we derive an attainable speed limit governing the variation of quantum Frobenius-norm imaginarity. For arbitrary finite-dimensional initial states, we construct finite-time attainable unitary trajectories that monotonically raise imaginarity to its unitarily permitted maximum or reduce imaginarity down to zero. We further demonstrate that pure-dephasing dynamics constitute a {non-unitary} trajectory along which imaginarity asymptotically decays toward zero. Exact saturation of this bound is illustrated via pure-dephasing processes and two-qubit unitary protocols, including evolution passing through intermediate stationary states. These results establish the constructive attainability of imaginarity generation and erasure, going beyond merely providing a formal lower bound on the evolution time for these processes.",
+      "score": 88,
+      "reason": "⏱️ 量子速度限界の「到達可能性」に正面から挑む一本！高次元でも実際に飽和するユニタリ軌道を構成してて、QSLの解釈問題に効きそう 👀",
+      "summary": "📐 Frobeniusノルムの虚数性(imaginarity)の変化率に到達可能な速度限界を導出。任意有限次元で最大化・ゼロ化する有限時間ユニタリ軌道を構成、純位相緩和も解析"
+    },
+    {
+      "arxiv_id": "2612.22884",
+      "title": "Reaching quantum speed limit in a photonic lattice",
+      "authors": [
+        "Eris Rom'an-Cort'es",
+        "Maxim Mazanov",
+        "Andrei A. Stepanenko",
+        "Lucas Hern'andez-Pranzini",
+        "Rodrigo A. Vicencio",
+        "Maxim A. Gorlach"
+      ],
+      "categories": [
+        "physics.optics",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.22884",
+      "abstract": "Optical waveguide lattices provide a natural platform to encode and coherently transfer optical information. While propagation of optical signals along the waveguides is inherently fast, the transfer in the transverse direction requires engineered couplings and sufficient propagation lengths. The tight-binding nature of waveguide lattices sets an upper limit on the speed of such transfer known as the quantum speed limit. Being an active topic of theoretical research, this limit remained elusive in experiments. Here, we implement experimentally the lattice of 10 optical waveguides demonstrating the transfer of optical excitation from the first to the last waveguide close to quantum speed limit, outperforming alternative transfer strategies and abandoning the assumption of adiabaticity.",
+      "score": 87,
+      "reason": "🚀 理論の話が多いQSLを実験で狙った貴重な例！導波路格子で端から端への光の移送が速度限界近くに到達してて、時間とエネルギーの関係を実物で見られる ✨",
+      "summary": "🔬 10本の光導波路格子を作製し、第1→第10導波路への励起移送を量子速度限界近くで実証。断熱性の仮定を捨て、他の移送方式より高速 📈"
+    }
+  ]
+}
