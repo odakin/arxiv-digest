@@ -1,0 +1,75 @@
+{
+  "total_fetched": 320,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.23122",
+      "title": "Time-resolved energy detectors at null infinity",
+      "authors": [
+        "Kevin Nguyen"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.23122",
+      "abstract": "We initiate a study of local energy measurements at future null infinity within particle scattering theory. Building upon the KMOC formalism, we consider the scattering of two massive wavepackets and express the expectation value of the energy detector in terms of scattering amplitudes. We decompose it into the energy flux of the classical radiation field and a contribution from quantum fluctuations. Unlike its time-integrated counterpart, this local energy detector is not diagonal on momentum eigenstates: besides an elastic part, it receives contributions associated with the emission of collinear pairs of massless particles. As an illustration of the general formalism, we consider the scattering of charged particles in scalar electrodynamics. We obtain the classical reading of the time-resolved energy detector in closed form at $O(e^6)$. At $O(e^4)$, the detector reading is entirely given by the collinear quantum pair-emission contribution which, although suppressed in the classical limit, dominates at weak coupling and yields a locally negative energy flux.",
+      "score": 90,
+      "reason": "🎯 波束どうしの散乱で、無限遠のエネルギー検出器を時間分解して見る話！💥 振幅から局所エネルギー流を組み立てる構成で、波束形式ど真ん中 🌊✨",
+      "summary": "📐 KMOC 形式を拡張し、2 つの質量のある波束の散乱で null 無限遠の時間分解エネルギー検出器の期待値を振幅で表示。古典放射の流れと量子ゆらぎ寄与に分解、運動量固有状態で非対角 🔍"
+    },
+    {
+      "arxiv_id": "2612.25101",
+      "title": "Direct detection of ultraheavy dark matter through strong gravitational scattering in large extra dimensions",
+      "authors": [
+        "Dionysios P. Theodosopoulos",
+        "Manuel Ettengruber",
+        "Katherine Freese",
+        "Florian K\"uhnel"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.25101",
+      "abstract": "We propose searches for ultraheavy dark matter (DM) particles near the Planck mass $\\sim 10^{19}$ GeV in underground direct detection experiments through gravitational interactions alone. Whereas four-dimensional gravity is too weak to produce observable nuclear recoils, gravity enhanced at microscopic distances can make them detectable. We study DM-nucleus interactions in the Arkani-Hamed$\\unicode{x2013}$Dimopoulos$\\unicode{x2013}$Dvali (ADD) model, in which gravity propagates through $n$ large extra spatial dimensions in addition to the ordinary four dimensions. For $n = 2$, we reinterpret XENON1T's published multiscatter search and estimate that XENON1T is sensitive to a six-dimensional gravitational scale up to $M_6\\sim15$ TeV for DM masses up to $m_\\chi\\sim10^{17}$ GeV. Paleodetectors could reach DM masses of $\\sim10^{23}$ GeV; for example, at $m_\\chi\\sim10^{22}$ GeV, gypsum paleodetectors could probe $M_6\\sim100$ TeV. Our results establish a new route to probing ultraheavy DM and enhanced gravity at microscopic distances through gravitational interactions alone.",
+      "score": 88,
+      "reason": "🚀 余剰次元で強くなった重力だけで、プランク質量級の超重 DM を地下直接探索で捕まえる提案！🌌 TeV 重力好きには刺さるはず 🎯",
+      "summary": "🧪 ADD 模型 (n 個の大きな余剰次元) で DM–原子核の重力散乱を計算。n=2 で XENON1T の多重散乱探索を再解釈し M6〜15 TeV まで感度、古代鉱物の検出器なら 10^23 GeV まで 💎"
+    },
+    {
+      "arxiv_id": "2612.24653",
+      "title": "Dark matter from rotating primordial black holes: extended mass distributions and superradiance",
+      "authors": [
+        "Valentina De Romeri",
+        "Anish Ghoshal",
+        "Agnese Tolino"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.24653",
+      "abstract": "Light primordial black holes (PBHs) that evaporate before Big Bang Nucleosynthesis can produce purely gravitationally interacting dark matter (DM) through Hawking radiation and, if they rotate and the DM is bosonic, through superradiant instabilities that convert part of their spin into bound DM clouds. Previous studies of this interplay assumed a monochromatic PBH population, whereas realistic formation scenarios generically predict extended mass distributions. We go beyond this approximation by consistently evolving the masses, spins and superradiant clouds of lognormal and power law PBH populations together with the radiation bath and gravitational UV freeze-in, for both scalar and vector DM. We show that, at fixed peak mass and initial abundance, the monochromatic approximation can overestimate or underestimate the final DM abundance by several orders of magnitude. Extended populations tend to enhance DM production when their light or heavy tail lies in the superradiant window, but suppress it when the peak lies inside the window and part of the distribution falls outside it. As a result, the superradiant feature in the parameter space broadens and extends to lighter peak masses for wider distributions.",
+      "score": 87,
+      "reason": "🌀 回転する原始 BH の蒸発と超放射で、重力でしか相互作用しない DM を作る話！⚫ 重力生成・回転 BH・超放射の欲張りセット 🎁",
+      "summary": "📊 BBN 前に蒸発する軽い原始 BH から蒸発放射と超放射不安定性で DM 生成。対数正規・べき分布で質量・スピン・雲を放射浴や重力 UV freeze-in と一緒に発展、スカラーとベクトル両方 🔢"
+    },
+    {
+      "arxiv_id": "2612.24212",
+      "title": "Universal emergence of quantum interference patterns of massive particles",
+      "authors": [
+        "Andreu Riera-Campeny",
+        "Patrick Maurer",
+        "Oriol Romero-Isart"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.24212",
+      "abstract": "We show that the first appearance of quantum interference in the dynamics of a single particle in the macroscopic quantum regime is restricted to a small set of universal patterns that can be efficiently derived from classical trajectories. Given the inherent challenge of overcoming decoherence in this regime, these patterns are likely to constitute the first signatures of quantum interference observed in experiments with increasingly massive particles evolving in nonharmonic potentials, ranging from matter-wave interferometry to the center-of-mass and librational dynamics of levitated nanoparticles. Combining semiclassical methods with catastrophe theory, we show that these interference patterns are asymptotically Gaussian--Airy or Gaussian--Pearcey functions, fully characterized by three length scales. All three can be computed from classical trajectories, sometimes in closed form. Their interplay determines how the interference patterns scale with the system parameters and yields a dimensionless coherence parameter that quantifies the amount of observable quantum interference. Our results thus uncover a universal and quantitatively predictive description of the emergence of macroscopic quantum interference, providing a foundation for the design and optimization of experiments probing this regime.",
+      "score": 86,
+      "reason": "🌊 重い粒子で量子干渉が最初に現れるときの模様は、少数の普遍形に限られるという話！波束が古典軌道からガウス–Airy 型に化けるのが楽しい ✨",
+      "summary": "🔬 半古典法とカタストロフ理論で、非調和ポテンシャル中の巨視的量子領域の単一粒子の干渉の出現を解析。模様は漸近的にガウス–Airy かガウス–Pearcey 関数で、古典軌道から出る 3 つの長さで決まる 📏"
+    }
+  ]
+}

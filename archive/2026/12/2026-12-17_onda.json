@@ -1,0 +1,40 @@
+{
+  "total_fetched": 320,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.25071",
+      "title": "Cosmic birefringence tomography with radio galaxies II: Constraints on dark energy induced birefringence and its frequency independence",
+      "authors": [
+        "Fumihiro Naokawa",
+        "Toshiya Namikawa"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.25071",
+      "abstract": "We constrain the redshift evolution of cosmic birefringence induced by dark energy using the standard cross samples obtained by Battye, Jackson \\& Browne (2026). We conclude that dark-energy-induced birefringence for nonzero integer values of $n$ associated with the $n\\pi$ phase ambiguity are rejected. If $n=0$, we obtain $\\beta_{\\mathrm{CMB}} = -0.3 \\pm 1.3~\\mathrm{deg}$ that could still include systematics from miscalibration angle. This result is consistent with zero but also includes the values of $\\beta_{\\mathrm{CMB}}$ reported from CMB observations within $1\\sigma$. We further investigate the frequency dependence of the reported cosmic birefringence signal using our dataset, and obtain the most stringent constraint on the spectral index for the late time cosmic birefringence, $d = -0.11^{+0.39}_{-0.33}$, excluding Faraday rotation ($d=-2$) at more than $5\\sigma$.",
+      "score": 90,
+      "reason": "🌀 電波銀河で宇宙複屈折を赤方偏移ごとに切り分け、暗黒エネルギー起源の模型を検証。較正角の系統誤差と周波数依存の話は LiteBIRD の偏光角較正にも直結 🎯",
+      "summary": "電波銀河の標準サンプルで暗黒エネルギー起源の宇宙複屈折の赤方偏移発展を制限。nπ の位相の曖昧さで n≠0 は棄却、n=0 で β_CMB=-0.3±1.3 度。報告された信号の周波数依存も最も強く制限 📡"
+    },
+    {
+      "arxiv_id": "2612.25042",
+      "title": "A Varying Electron-Mass Solution to the $H_0$ and Neutrino-Mass Tensions",
+      "authors": [
+        "Hanyu Cheng",
+        "Eleonora Di Valentino",
+        "Luis A. Anchordoqui",
+        "Jens Chluba"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.25042",
+      "abstract": "We investigate whether a larger electron mass at recombination can provide a common solution to the Hubble tension and the preference for a negative effective neutrino mass found in some analyses of cosmic microwave background (CMB) and DESI data. We analyse Planck, ACT, and SPT measurements together with DESI DR2 baryon acoustic oscillations, DES-Dovekie supernovae, and the local $H_0$ measurement from the Local Distance Network (H0DN). A larger electron mass shortens the sound horizon, allowing the DESI distances to accommodate both a higher $H_0$ and a larger positive neutrino mass. Even in flat geometry, the resulting mass bounds are compatible with oscillation measurements for either ordering. When curvature is also free, the $H_0$ inferred from CMB+DESI alone agrees with H0DN at about the $2\\sigma$ level, although including supernovae leaves a larger residual discrepancy. For the full Planck-based combination of CMB, DESI, supernovae, and H0DN, the Bayesian evidence is higher for the curved varying-$m_e$ model than for flat $\\Lambda$CDM+$\\sum m_\\nu$. In the curved model, the joint fit gives an electron mass at recombination above its present laboratory value and a nonzero neutrino mass sum, $\\sum m_\\nu=0.25^{+0.10}_{-0.13}$ eV, with zero excluded at $95\\%$ credibility. The strength of the mass preference depends on the CMB likelihood. These results identify a change in recombination physics that can address both tensions while retaining a cosmological constant.",
+      "score": 85,
+      "reason": "⚖️ 再結合時の電子質量を大きくして、H0 テンションと負のニュートリノ質量の問題を同時に解く提案。再結合史の変更と CMB 側の制限の最新版として押さえたい 📊",
+      "summary": "電子質量を大きくすると音響地平線が縮み、DESI の距離が高い H0 と正のニュートリノ質量を両立。Planck・ACT・SPT・DESI DR2・超新星・局所 H0 で解析し、どちらの質量順序とも矛盾しない 🔭"
+    }
+  ]
+}

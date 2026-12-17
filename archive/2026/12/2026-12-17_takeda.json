@@ -1,0 +1,57 @@
+{
+  "total_fetched": 320,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.23442",
+      "title": "Longitudinal coherence, photon statististics and non-classical correlation of SPDC bi-photons",
+      "authors": [
+        "Nigam Samantaray"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.23442",
+      "abstract": "I have studied coherence of SPDC bi-photons at different plane of propagation away from far- field plane of lens using field propagation approach. In this situation, before any measurements is performed, signal photon propagates from the reference plane of its origin to the far-field plane, whereas its twin idler photon propagates further away from it. With proper normalization of the bi-photon state, I have calculated all statistical quantities including intensity-intensity correlation function. Furthermore, I have also calculated a quantifier of photon number non-classical correlation, known as, noise reduction factor in this context and demonstrated how it gets affected as the propagation distance increases.This approach paves a way to calculate Photon statistics without normal ordering of Bosonic operators. It is found that non-classical correlation deteriorates as propagation distance increases and it is retained up to 100 cm before becoming classical. This work may be useful for both futuristic 3D quantum imaging applications with enhanced signal to noise ratio and shot noise enhanced sensitivity.",
+      "score": 93,
+      "reason": "🎯 SPDC 双光子の片方だけ遠くまで伝播させたときのコヒーレンスと相関を、場の伝播で追う話。伝播ダイナミクスと条件付き分布の見方にそのまま効きそう ✨",
+      "summary": "レンズの遠方場面から外れた面での SPDC 双光子のコヒーレンスを場の伝播法で計算。正規化した双光子状態から強度相関などの統計量と非古典相関の指標 (雑音低減因子) を求め、伝播距離依存を示す 📏"
+    },
+    {
+      "arxiv_id": "2612.24748",
+      "title": "Dual-Heterodyne Spectroscopy of photon pairs: Direct certification of 28-ebit energy-time entanglement",
+      "authors": [
+        "James Schneeloch",
+        "Christopher C. Tison",
+        "Richard J. Birrittella",
+        "Ryan D. Riutta",
+        "Samuel Petruescu",
+        "Steven J. Bercik",
+        "Michael L. Fanto"
+      ],
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2612.24748",
+      "abstract": "The energy-time degrees of freedom of photon pairs produced through spontaneous parametric processes are capable of containing massive amounts of entanglement due to the fact that the generated photons' individual and joint bandwidths are decoupled. For pure states, such ratios approximate the Schmidt rank and can exceed $10^{9}$, but experimental demonstrations have only observed on the order of $10^{3}$. In this work, we develop a new technique of dual-heterodyne interference and measure the biphoton bandwidth with unprecedented resolution. Through this approach, we directly certify a lower bound on the entanglement of formation of $28.28\\pm0.02$ ebits per photon pair, corresponding to a Schmidt rank greater than $327$ million.",
+      "score": 88,
+      "reason": "💡 SPDC 光子対のエネルギー–時間もつれを二重ヘテロダイン干渉で直接測り、28 ebit を認証。双光子のスペクトル構造と二光子干渉の測定技術として参考になる 🔬",
+      "summary": "光子対の単一と結合の帯域幅が分離することを利用し、新しい二重ヘテロダイン干渉で双光子帯域を超高分解能で測定。形成もつれの下限 28.28±0.02 ebit、Schmidt 階数 3.27 億超を直接認証 📈"
+    },
+    {
+      "arxiv_id": "2612.23122",
+      "title": "Time-resolved energy detectors at null infinity",
+      "authors": [
+        "Kevin Nguyen"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.23122",
+      "abstract": "We initiate a study of local energy measurements at future null infinity within particle scattering theory. Building upon the KMOC formalism, we consider the scattering of two massive wavepackets and express the expectation value of the energy detector in terms of scattering amplitudes. We decompose it into the energy flux of the classical radiation field and a contribution from quantum fluctuations. Unlike its time-integrated counterpart, this local energy detector is not diagonal on momentum eigenstates: besides an elastic part, it receives contributions associated with the emission of collinear pairs of massless particles. As an illustration of the general formalism, we consider the scattering of charged particles in scalar electrodynamics. We obtain the classical reading of the time-resolved energy detector in closed form at $O(e^6)$. At $O(e^4)$, the detector reading is entirely given by the collinear quantum pair-emission contribution which, although suppressed in the classical limit, dominates at weak coupling and yields a locally negative energy flux.",
+      "score": 86,
+      "reason": "🌊 平面波でなく波束どうしの散乱から、無限遠での時間分解したエネルギー測定を振幅で書く話。S 行列を波束で扱う QFT 側のテーマにぴったり ✨",
+      "summary": "2 つの質量のある波束の散乱で、null 無限遠の局所エネルギー検出器の期待値を散乱振幅で表示。古典放射のエネルギー流と量子ゆらぎ寄与に分解し、スカラー電磁気学の荷電粒子散乱で例示 📐"
+    }
+  ]
+}

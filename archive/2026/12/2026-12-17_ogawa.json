@@ -1,0 +1,42 @@
+{
+  "total_fetched": 320,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.24748",
+      "title": "Dual-Heterodyne Spectroscopy of photon pairs: Direct certification of 28-ebit energy-time entanglement",
+      "authors": [
+        "James Schneeloch",
+        "Christopher C. Tison",
+        "Richard J. Birrittella",
+        "Ryan D. Riutta",
+        "Samuel Petruescu",
+        "Steven J. Bercik",
+        "Michael L. Fanto"
+      ],
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2612.24748",
+      "abstract": "The energy-time degrees of freedom of photon pairs produced through spontaneous parametric processes are capable of containing massive amounts of entanglement due to the fact that the generated photons' individual and joint bandwidths are decoupled. For pure states, such ratios approximate the Schmidt rank and can exceed $10^{9}$, but experimental demonstrations have only observed on the order of $10^{3}$. In this work, we develop a new technique of dual-heterodyne interference and measure the biphoton bandwidth with unprecedented resolution. Through this approach, we directly certify a lower bound on the entanglement of formation of $28.28\\pm0.02$ ebits per photon pair, corresponding to a Schmidt rank greater than $327$ million.",
+      "score": 86,
+      "reason": "⏱️ 光子対のエネルギー–時間のもつれを、二重ヘテロダイン干渉で 28 ebit まで直接認証。エネルギー幅と時間幅の切り離しが主役で、時間–エネルギーの話に直結 ✨",
+      "summary": "SPDC 光子対の単一と結合の帯域幅が分離することを使い、二重ヘテロダイン干渉で双光子帯域を超高分解能で測定。形成もつれの下限 28.28±0.02 ebit、Schmidt 階数 3.27 億超を認証 📈"
+    },
+    {
+      "arxiv_id": "2612.23122",
+      "title": "Time-resolved energy detectors at null infinity",
+      "authors": [
+        "Kevin Nguyen"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.23122",
+      "abstract": "We initiate a study of local energy measurements at future null infinity within particle scattering theory. Building upon the KMOC formalism, we consider the scattering of two massive wavepackets and express the expectation value of the energy detector in terms of scattering amplitudes. We decompose it into the energy flux of the classical radiation field and a contribution from quantum fluctuations. Unlike its time-integrated counterpart, this local energy detector is not diagonal on momentum eigenstates: besides an elastic part, it receives contributions associated with the emission of collinear pairs of massless particles. As an illustration of the general formalism, we consider the scattering of charged particles in scalar electrodynamics. We obtain the classical reading of the time-resolved energy detector in closed form at $O(e^6)$. At $O(e^4)$, the detector reading is entirely given by the collinear quantum pair-emission contribution which, although suppressed in the classical limit, dominates at weak coupling and yields a locally negative energy flux.",
+      "score": 85,
+      "reason": "🕰️ 無限遠でエネルギーを「いつ」測るかを、波束の散乱で定式化した話。時間分解すると運動量固有状態で対角でなくなる点が、時間とエネルギーの測定の関係として面白い 🔍",
+      "summary": "2 つの質量のある波束の散乱で、null 無限遠の時間分解エネルギー検出器の期待値を散乱振幅で表示。古典放射のエネルギー流と量子ゆらぎ寄与に分け、弾性部分に加え共線の無質量対放出の寄与も出る 📐"
+    }
+  ]
+}
