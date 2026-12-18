@@ -1,0 +1,84 @@
+{
+  "total_fetched": 294,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.26884",
+      "title": "Reversal of Hong-Ou-Mandel Interference and Emergence of Coincidence Plateaus",
+      "authors": [
+        "E. Skirdova",
+        "D. Rinaldi",
+        "D. Nigro",
+        "R. L. Capurso",
+        "M. Maffei",
+        "P. Facchi",
+        "G. Magnifico",
+        "N. Voronova",
+        "D. Gerace"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "url": "https://arxiv.org/abs/2612.26884",
+      "abstract": "When two indistinguishable single photons independently impinge on a balanced linear beam splitter, destructive interference exactly suppresses coincidence events, giving rise to the celebrated Hong-Ou-Mandel (HOM) dip, a hallmark of the bosonic nature of light quanta. We show that this behavior is dramatically altered when the beam-splitting element itself is nonlinear at the quantum level. Considering a distributed beam splitter formed by two coupled waveguides with self-Kerr interactions, we develop a quantum theory of two-photon interference during propagation and derive a non perturbative closed-form expression for the coincidence probability. Our analytical framework accommodates arbitrary input wavepacket spectra and finite temporal delays between the incident photons, thereby accounting for partial distinguishability. Remarkably, photon-photon interactions can reverse the conventional HOM effect, transforming the characteristic coincidence dip into a structured HOM peak, signaling photon antibunching. For identical Gaussian wavepackets, this peak evolves into a remarkably flat coincidence plateau at specific values of the nonlinear interaction strength, revealing robust photon antibunching over temporal delays comparable to the photon coherence time. These analytical predictions are corroborated by time-bin and tensor-network simulations of a discretized model with a phenomenological, delay-dependent interaction. Our results establish distributed optical nonlinearities as a resource for engineering two-photon interference and its sensitivity to temporal distinguishability.",
+      "score": 91,
+      "reason": "🎯💡🔀 HOM ディップが「逆転」してピークになる！自己 Kerr 相互作用のある結合導波路をビームスプリッタにして、伝播中の2光子干渉を非摂動で解いてる。任意の波束スペクトルと時間遅延込みなのが嬉しい✨",
+      "summary": "自己 Kerr 非線形をもつ分布型ビームスプリッタでの2光子干渉を伝播中の量子論で扱い、同時計数確率を閉じた形で導出。光子間相互作用で HOM 干渉が反転し、同時計数のプラトーが現れる。"
+    },
+    {
+      "arxiv_id": "2612.25741",
+      "title": "Spin polarization in Breit-Wheeler pair production by linearly polarized vortex photons",
+      "authors": [
+        "Ji-Yuan Liu"
+      ],
+      "categories": [
+        "hep-ph",
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2612.25741",
+      "abstract": "The spin of a lepton produced by two photons can probe coherence between incident momenta even when each momentum component of each photon is linearly polarized. We study this effect in tree-level Breit-Wheeler pair production. Two linearly polarized plane waves give zero single-lepton polarization at every outgoing momentum. For two ideal Bessel photons of equal transverse momentum magnitude, shifting both angular momentum projections along a common axis by the same integer leaves the relative phase of the two incident paths unchanged. In normalized wave packets, pairs of unequal radii can reach the same final state and acquire different phases under this shift. The varying polarization vectors on the two cones weight the transverse spin-triplet amplitudes differently. Their interference favors one of the two parallel-spin outcomes. For coincident packets with equal projections, reversing both projections interchanges these outcomes and reverses the electron and positron polarizations. In an example with MeV photons the polarization along the common axis reaches 83.6% on the angular grid. Integrating over all relative directions in a finite bin of pair four-momentum gives 52.6% polarization for each lepton and a probability of $5.85\\times10^{-8}$ per incident pair. The packets with unit projections retain 69% of the yield of packets with zero projections and identical momentum spectra and local polarizations. The absolute probability of parallel spins increases, with a ratio of 5.33 between the favored and disfavored orientations. Spin-resolved pair production thus distinguishes azimuthal phases that are invisible in the equal-radius limit.",
+      "score": 87,
+      "reason": "🌊⚛️🌀 平面波でなく規格化した波束で Breit-Wheeler 対生成を計算して、入射運動量間のコヒーレンスがレプトンのスピン偏極に出る話！平面波を超えた S 行列の波束扱いとしてど真ん中寄り🎯",
+      "summary": "線偏光の Bessel 型ボルテックス光子2つによる e+e- 対生成を木レベルで解析。半径の違う波束成分が同じ終状態に届く経路間の位相差で偏極が生じ、MeV 光子で約52%と見積もる。"
+    },
+    {
+      "arxiv_id": "2612.26158",
+      "title": "Quantum swept-source optical coherence tomography tailored for ultrahigh precision and wide dynamic range",
+      "authors": [
+        "Yunhao Yao",
+        "Hanyao He",
+        "Xishang Shi",
+        "Feng Wang",
+        "Yuanyuan Chen",
+        "Qian Chen",
+        "Xiubao Sui"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.26158",
+      "abstract": "Hong-Ou-Mandel (HOM) interferometry holds great promise for quantum sensing and optical coherence tomography, yet it suffers from an inherent trade-off between measurement precision and ambiguity-free dynamic range. Although spectrally resolved HOM interferometry can circumvent this limitation beyond the single-photon coherence time, measurements within the sub-coherence-time regime remain fundamentally constrained. Specifically, conventional HOM dips span the entire coherence-time envelope with limited timing resolution, whereas fixed frequency-entangled schemes enhance precision at the expense of a severely restricted dynamic range due to rapid quantum beating oscillations. Here, we demonstrate quantum swept-source optical coherence tomography to break this trade-off within the sub-coherence-time regime. By employing a color-entangled biphoton source with continuously tunable frequency detuning, our probe state reaches the ultimate quantum Cram\\'er-Rao bound, governed by the single-photon temporal bandwidth and the maximal tunable spectral range. Simultaneously, sweeping the difference frequency allows deterministic phase unwrapping, preserving an ambiguity-free dynamic range across the coherence time. Experimentally, we realize the quantum swept-source via temperature-tuned spontaneous parametric down-conversion in cascaded type-II nonlinear crystals, and incorporate Fisher information analysis with maximum likelihood estimation to achieve optimal precision even under realistic photon loss and imperfect interference visibility. Our results establish a practical pathway toward simultaneously achieving ultrahigh temporal resolution and a wide dynamic range, offering new capabilities for quantum metrology and spectral-temporal biphoton engineering.",
+      "score": 86,
+      "reason": "🌈💡⏱️ 周波数もつれ双光子で HOM 干渉の「精度と測定レンジのトレードオフ」を破る量子 OCT！離調を掃引する色もつれ光源で量子 Cramér-Rao 限界に到達してて、双光子の時間相関の使い方が面白い✨",
+      "summary": "周波数離調を連続に変えられる色もつれ双光子源を使った掃引型の量子 OCT を実証。単一光子コヒーレンス時間より短い領域で、HOM 干渉の精度と曖昧さのない測定レンジを両立させる。"
+    },
+    {
+      "arxiv_id": "2612.27204",
+      "title": "Per-event quantum state tomography at particle colliders",
+      "authors": [
+        "Radoslaw Piotr Grabarczyk",
+        "Christopher Gorham Lester"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.27204",
+      "abstract": "We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies. Using a neural-network-based approach, we introduce a loss function capable of fitting the spin-density matrix directly from the sample at hand without the need for calibration curves or extrapolation to full phase space. The method is based on previous work of one of the authors on finding broken symmetries in collider data; in our case, the relevant symmetry consists of spatial rotations in the parent particle's rest frame. We demonstrate our method on simulated $pp \\rightarrow Z jj$ and dileptonic $pp\\rightarrow t\\bar{t}$ events. In both cases, a single fit permits changes of spin basis and the extraction of linear and nonlinear spin observables without retraining.",
+      "score": 85,
+      "reason": "⚛️📊🔬 コライダーでスピン密度行列をイベントごとに推定する新手法！ビン分けや全位相空間への外挿なしで、ニューラルネットで直接フィット。コライダーでのエンタングルメント検証の道具として使えそう✨",
+      "summary": "崩壊粒子のスピン密度行列を、親粒子静止系での回転対称性を手がかりに検出効率やカットのあるデータから直接推定する方法。pp→Zjj と dileptonic tt̄ のシミュレーションで実証。"
+    }
+  ]
+}

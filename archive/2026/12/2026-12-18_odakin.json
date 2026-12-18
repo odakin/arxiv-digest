@@ -1,0 +1,57 @@
+{
+  "total_fetched": 294,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.25741",
+      "title": "Spin polarization in Breit-Wheeler pair production by linearly polarized vortex photons",
+      "authors": [
+        "Ji-Yuan Liu"
+      ],
+      "categories": [
+        "hep-ph",
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2612.25741",
+      "abstract": "The spin of a lepton produced by two photons can probe coherence between incident momenta even when each momentum component of each photon is linearly polarized. We study this effect in tree-level Breit-Wheeler pair production. Two linearly polarized plane waves give zero single-lepton polarization at every outgoing momentum. For two ideal Bessel photons of equal transverse momentum magnitude, shifting both angular momentum projections along a common axis by the same integer leaves the relative phase of the two incident paths unchanged. In normalized wave packets, pairs of unequal radii can reach the same final state and acquire different phases under this shift. The varying polarization vectors on the two cones weight the transverse spin-triplet amplitudes differently. Their interference favors one of the two parallel-spin outcomes. For coincident packets with equal projections, reversing both projections interchanges these outcomes and reverses the electron and positron polarizations. In an example with MeV photons the polarization along the common axis reaches 83.6% on the angular grid. Integrating over all relative directions in a finite bin of pair four-momentum gives 52.6% polarization for each lepton and a probability of $5.85\\times10^{-8}$ per incident pair. The packets with unit projections retain 69% of the yield of packets with zero projections and identical momentum spectra and local polarizations. The absolute probability of parallel spins increases, with a ratio of 5.33 between the favored and disfavored orientations. Spin-resolved pair production thus distinguishes azimuthal phases that are invisible in the equal-radius limit.",
+      "score": 88,
+      "reason": "🔥🌊🌀💫 ボルテックス光子を規格化した波束で扱って、Breit-Wheeler 対生成のレプトン偏極を出す話！平面波ではゼロになる偏極が、入射運動量間のコヒーレンスで立ち上がる。波束で散乱を見るど真ん中✨",
+      "summary": "線偏光の Bessel 型光子2つによる e+e- 対生成を木レベルで計算。半径の違う波束成分が同じ終状態に届く際の位相差で偏極が生じ、MeV 光子で約52%の偏極を見積もる。"
+    },
+    {
+      "arxiv_id": "2612.26011",
+      "title": "Black Hole Greybody Factors as Fermi-Dirac from Quantum Chaos",
+      "authors": [
+        "Dimitrios Giataganas",
+        "Alex Kehagias",
+        "Antonio Riotto"
+      ],
+      "categories": [
+        "gr-qc",
+        "astro-ph.HE",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.26011",
+      "abstract": "We uncover a connection between black hole greybody factors, quantum chaos at photon rings and the thermal origin of quasinormal modes. In the eikonal limit, the greybody factor turns out to be a Fermi-Dirac distribution whose temperature is associated with the Lyapunov exponent of the photon ring such that the quantum chaos bound is saturated. We find agreement with numerical greybody factors of Schwarzschild and Kerr black holes to within a few percentage points even at the quadrupole. For near-extremal Kerr, the induced temperature approaches the Hawking temperature, and the Fermi-Dirac distribution emerges from properly resumming the tower of zero-damped modes excited by a plunging particle. Finally, we derive a closed-form resummation of the leading high-frequency oscillations of the absorption cross section, providing a thermal interpretation of their damping.",
+      "score": 87,
+      "reason": "🕳️🔥🌡️⚡ BH の灰色体因子が eikonal 極限で Fermi-Dirac 分布になる！温度は光子リングの Lyapunov 指数で、カオス限界を飽和。Kerr でもよく合ってて、Hawking 放射の灰色体因子好きには刺さる🎯",
+      "summary": "Schwarzschild/Kerr の灰色体因子を光子リングの量子カオスと準固有振動に結びつける。近極限 Kerr では温度が Hawking 温度に近づき、吸収断面積の高周波振動の再和も閉じた形で与える。"
+    },
+    {
+      "arxiv_id": "2612.25486",
+      "title": "Unbounded superradiance in string-inspired black holes",
+      "authors": [
+        "Oskar Borgvall Gonz'alez",
+        "Filipe Moura"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.25486",
+      "abstract": "We investigate superradiant scattering around static, spherically symmetric black holes in Einstein-Gauss-Bonnet gravity coupled to Born-Infeld electrodynamics in four and higher dimensions. We use black hole perturbation theory in the test-field approximation for a charged, massive Klein-Gordon field.\n  The low-momentum behaviour of the absorption cross section is shown to depend qualitatively on spacetime dimension. In four dimensions, Born-Infeld electrodynamics modifies the horizon potential and extremal charge, opening a near-extremal region of unbounded superradiance that is absent for Reissner-Nordstr\\\"om black holes. In five dimensions, the inverse-square asymptotic potential produces parameter-dependent power laws, while Gauss-Bonnet and Born-Infeld corrections enlarge the region compatible with unbounded superradiance. In six and higher dimensions, the $\\ell=0$ contribution generically dominates and diverges as the inverse momentum.",
+      "score": 85,
+      "reason": "🌀🕳️💥📐 Gauss-Bonnet+Born-Infeld の BH で荷電スカラーの超放射が「無制限」になる領域が出る！4次元と5次元、6次元以上で振る舞いが変わる余剰次元つきの超放射の話🚀",
+      "summary": "4次元以上の EGB-BI ブラックホールでの荷電質量 Klein-Gordon 場の超放射散乱を摂動論で解析。低運動量の吸収断面積の次元依存性を調べ、6次元以上では ℓ=0 が逆運動量で発散する。"
+    }
+  ]
+}

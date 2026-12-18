@@ -1,0 +1,37 @@
+{
+  "total_fetched": 294,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.26466",
+      "title": "Quantum speed limits for chiral quantum walks on circulant graphs",
+      "authors": [
+        "Leo Gentilomo",
+        "Matteo G. A. Paris"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.26466",
+      "abstract": "We investigate orthogonalization quantum speed limits for continuous-time chiral quantum walks on circulant graphs. For arbitrary pure initial states, we express the Mandelstam-Tamm and Margolus-Levitin bounds in terms of coherences and ground-state energy, making explicit their dependence on hopping phases and graph connectivity. We also establish a symmetry-sector embedding that transfers the dynamics of smaller circulant systems to larger ones. For ring graphs, we analyze localized states and equal-weight superpositions of two energy eigenspaces, including opposite-momentum states whose energy splitting is controlled by the chiral phase. These examples distinguish saturation of a state's own speed limit from minimization of the orthogonalization time over initial states. We then consider next-nearest-neighbor couplings, which introduce additional loops in the graph, and phase dependence in the dynamics. To assess saturation, we evaluate the departure probability at the quantum speed-limit time. Our results clarify how chirality affects the bound and its attainability, and why phase dependence of the survival dynamics need not be reflected in the bound itself.",
+      "score": 89,
+      "reason": "⏱️🚀🔄 Mandelstam-Tamm と Margolus-Levitin の速度限界を、カイラル量子ウォークでコヒーレンスと基底エネルギーで書いた！「自分の限界を飽和」と「直交化時間の最小化」を分けて見せてて QSL の解釈に効く🎯",
+      "summary": "巡回グラフ上の連続時間カイラル量子ウォークで直交化の量子速度限界を解析。ホッピング位相と連結性への依存を明示し、リング上の局在状態や二固有空間の重ね合わせで飽和条件を調べる。"
+    },
+    {
+      "arxiv_id": "2612.25951",
+      "title": "Design Principles of Efficient and Precise Quantum Clocks",
+      "authors": [
+        "Hayato Yunoki",
+        "Yoshihiko Hasegawa"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.25951",
+      "abstract": "Clocks are indispensable to everyday life, and cutting-edge industry and science have continually demanded greater timekeeping precision. Consequently, in recent years, the quantum clocks, which are minimal clock models constrained only by the principles of quantum mechanics, have attracted significant attention. These models allow us to study the limits of the precision that can be achieved in principle and the energy efficiency required to achieve it. Through thermodynamic and kinetic bounds, it has become clear that quantum clocks can achieve higher precision and efficiency than the fundamental limits of classical systems. However, which models and designs realize this quantum advantage has remained unclear. Here, we address this question using quantum kinetic uncertainty relations for continuous measurement. Although many such relations have been derived, we show that their bounds generally cannot be saturated and therefore do not provide design principles. We derive a tight, saturable kinetic uncertainty relation for continuous measurement. Using this, we provide design principles for quantum clocks that surpass classical limit on precision and efficiency, as well as designs that are absolutely unable to surpass the classical limit.",
+      "score": 87,
+      "reason": "🕰️⚡📏 量子時計の精度とエネルギー効率をどう設計で引き出すか、を連続測定の運動論的不確定性関係で整理した話！時計の精度限界と時間–エネルギーのトレードオフを考えるのにちょうどいい✨",
+      "summary": "量子力学の原理だけで制約される最小の量子時計模型について、連続測定の量子運動論的不確定性関係を使い、古典限界を超える精度と効率を実現する模型と設計の条件を明らかにする。"
+    }
+  ]
+}
