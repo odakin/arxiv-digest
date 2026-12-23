@@ -1,0 +1,57 @@
+{
+  "total_fetched": 479,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.33926",
+      "title": "Sharp energy limit on suppressing quantum revivals",
+      "authors": [
+        "Yu-Hao Chen",
+        "Renata Wong"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.33926",
+      "abstract": "A quantum state that becomes orthogonal to its initial state at time $\\tau$ can later return to it. We ask how much energy is needed to keep the survival probability small until time $T$. For mean excitation energy $\\mathcal E$ and $x=\\mathcal E\\tau/\\hbar$, a Boixo-Knill-Somma bound implies the largest survival probability cannot fall faster than $e^{-\\pi x}$. We extend this bound to orthogonal states and construct a distribution reaching this decay, so the bound is asymptotically sharp.",
+      "score": 92,
+      "reason": "⏱️⚡🎯 状態が元に戻るのを防ぐのに要るエネルギーの鋭い下限！直交化時間の議論をリバイバル抑制へ広げた、時間とエネルギーの不確定性ど真ん中の一本😆",
+      "summary": "⏳📉 平均励起エネルギーで生存確率の下がり方に限界があることを示し、既存の上界を直交状態へ拡張。その減衰を実現する分布も作って漸近的に鋭いと証明。"
+    },
+    {
+      "arxiv_id": "2612.35339",
+      "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
+      "authors": [
+        "Wen-jun Shi",
+        "Carlo Cafaro"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.35339",
+      "abstract": "Quantum acceleration limits, which characterize how rapidly the speed of a quantum system can change in Hilbert space, have recently attracted considerable attention because of their potential applications in quantum thermodynamics, quantum control, and other areas of quantum science. Although inequalities governing quantum acceleration and the corresponding upper bounds have been primarily derived from time-energy uncertainty relations, their investigation has so far focused mainly on single-particle systems.\n  In this paper, we take a step toward extending the study of quantum acceleration limits to twoqubit systems. In particular, we investigate the relationship between quantum acceleration and its corresponding upper bound. Starting from rigorous analytical expressions for both quantities, we examine the underlying Hamiltonian structure and derive exact conditions that provide further insight into the nature of the acceleration bounds. Using Mathematica, we perform extensive numerical investigations of two representative interaction models and identify several distinctive features of quantum acceleration limits. These include scenarios in which quantum acceleration progressively approaches and eventually overlaps with its upper bound as time evolves, as well as regimes in which the degree of proximity between the acceleration and its bound becomes increasingly stable as the interaction parameters vary. Furthermore, by examining the geometrical relationship between quantum entanglement and the quantum acceleration bound, we find that entanglement does not generally have a unique or universal effect on the extent to which quantum acceleration approaches its upper bound. This observation provides additional insight into the interplay between quantum correlations and the dynamical constraints governing quantum evolution.",
+      "score": 90,
+      "reason": "🚀⏱️✨ 量子速度限界の次は『量子加速度限界』！時間とエネルギーの不確定性関係から出る上界を2量子ビット相互作用系へ広げていて、QSL好きには刺さるはず🤩",
+      "summary": "📐🔗 ヒルベルト空間内の速度の変化率の上界を2量子ビット系で解析し、ハミルトニアン構造から上界に達する厳密条件を導出、エンタングルメントとの関係を数値で調べる。"
+    },
+    {
+      "arxiv_id": "2612.32291",
+      "title": "Page-Wootters mechanism in spontaneous free-electron-photon interactions",
+      "authors": [
+        "Tom Fraysse",
+        "Adrien Teurtrie",
+        "Axel Lubk",
+        "Mathieu Kociak",
+        "Florent Houdellier",
+        "Hugo Lourenco-Martins"
+      ],
+      "categories": [
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2612.32291",
+      "abstract": "Spontaneous electron-photon interactions in electron microscopy provide an internal clock for light via the Page-Wootters mechanism. Despite the global state being stationary, the electron position and the photonic phase evolve relationally, as visualized in phase space. We harness the resulting dynamics to engineer Kerr and cross-Kerr nonlinearities in cavities, without the need for an external clock provided by a laser.",
+      "score": 88,
+      "reason": "🕰️💡😲 電子顕微鏡の自発的な電子と光子の相互作用が光の内部時計になる！全体は定常なのに相対的に時間が流れる、関係的な量子時計の実演っぽい話✨",
+      "summary": "⏱️🔬 電子位置と光子位相が関係的に時間発展する様子を位相空間で可視化し、外部レーザーの時計なしで共振器にカー型・交差カー型の非線形性を作る提案。"
+    }
+  ]
+}

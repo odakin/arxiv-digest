@@ -1,0 +1,90 @@
+{
+  "total_fetched": 479,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.34416",
+      "title": "Field-Theoretical Treatment of Neutrino Wave Packet Evolution with Distance",
+      "authors": [
+        "Vadim Naumov",
+        "Dmitry Shkirmanov"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-th",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.34416",
+      "abstract": "The field-theoretical $S$-matrix approach to neutrino propagation and oscillations assumes that the initial and final particle states are wave packets, which are superpositions of plane waves, and treats the neutrino as a purely virtual particle propagating over macroscopic distances. Neutrino oscillations arise from the interference of macroscopic Feynman diagrams with intermediate neutrinos of different masses. A duality is established between the modified neutrino propagator and the effective neutrino wave packet evolving with time and distance. We predict the violation of the classical inverse-square law at sub-macroscopic or ultra-short macroscopic baselines (USBL), which are inaccessible in current experiments, as well as at macroscopic short baselines (SBL) via short-distance corrections to the long-baseline (LBL) asymptotics. Available data from former and current SBL reactor antineutrino experiments and from gallium-based solar neutrino detectors with artificial radioactive neutrino sources provide a consistent hint of this latter possibility.",
+      "score": 95,
+      "reason": "🎯🌊✨🔥🧠 波束×ニュートリノ振動のど真ん中！ニュートリノを純仮想粒子として巨視的ファインマン図の干渉で振動を出す流儀で、実と仮想の伝播の話にもろ刺さるはず😆",
+      "summary": "🌊📐 波束で始状態・終状態を組むS行列で、修正伝播関数と有効波束の双対性を示し、短基線で逆二乗則の破れを予言。原子炉・ガリウムのデータに兆候ありと主張。"
+    },
+    {
+      "arxiv_id": "2612.33380",
+      "title": "Naturally Super-Resonant Dark Matter from Five-Dimensional $SO(N)$ Gauge Symmetry",
+      "authors": [
+        "Murat Abdughani"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.33380",
+      "abstract": "Super-Resonant Dark Matter (SRDM) combines long-range Sommerfeld enhancement from a light mediator ($m_{A}\\ll m_{\\chi}$) with a narrow $s$-channel Breit--Wigner resonance ($m_{\\Phi}\\simeq 2m_{\\chi}$), generating a factorized cross-section enhancement that induces early kinetic decoupling and strong relic-abundance suppression. Existing phenomenological SRDM studies impose both the $2:1$ mass degeneracy and the mediator mass hierarchy by hand and face an Abelian coupling ceiling that restricts strong self-interactions to $\\mathcal{O}(100)\\,\\mathrm{GeV}$. We present an ultraviolet-complete framework based on a five-dimensional (5D) gauged $SO(N)$ symmetry compactified on the orbifold $S^{1}/(\\mathbb{Z}_{2}\\times\\mathbb{Z}_{2}')$ for general $N\\ge 3$. The first Kaluza--Klein (KK) fundamental fermion $\\chi^{(1)}\\in\\mathbf{N}$ ($m_{\\chi}=1/R$) provides KK-parity-stabilized Dirac dark matter; the zero-mode $SO(N)$ gauge bosons $A_{\\mu}^{a(0)}$ acquire a small brane-localized mass $m_{A}\\ll 1/R$ and mediate a Casimir-amplified attractive Yukawa force in the $SO(N)$-singlet channel; and the second KK mode of a $(-,-)$ bulk $SO(N)$-singlet pseudoscalar $\\Phi^{(2)}$ naturally satisfies $m_{\\Phi^{(2)}}=2/R=2m_{\\chi}$ at tree level with an unsuppressed $s$-wave ($^{1}S_{0}$) coupling. Solving the general-$N$ coupled Boltzmann equations across $SO(3)$, $SO(4)$, and $SO(6)$ for six Standard Model (SM) portal configurations ($\\nu\\bar{\\nu}$, $\\gamma\\gamma$, $b\\bar{b}$, $W^{+}W^{-}$, mixed $\\nu\\bar{\\nu}+\\gamma\\gamma$, and all 14 two-body SM channels simultaneously), we find relic-density suppressions down to $\\Omega h^{2}_{\\mathrm{cBE}}/\\Omega h^{2}_{\\mathrm{nBE}}\\sim 10^{-10}$ and $266$ viable Planck-band benchmarks ($0.10\\le \\Omega h^{2}_{\\mathrm{cBE,tot}}\\le 0.14$) satisfying BBN, direct-detection, total Planck CMB, and unitarity bounds.",
+      "score": 87,
+      "reason": "🧩🌌🔥😎✨ 5次元SO(N)をS¹/(Z₂×Z₂')に巻いてKKパリティでDMを安定化！余剰次元DMの懐かしい景色に、共鳴とゾンマーフェルト増強を同時に自然に仕込む欲張り設計🤩",
+      "summary": "📦🔁 第1KKフェルミオンがディラックDM、ゼロモードのゲージ粒子が軽い媒介子、質量比2:1の共鳴も幾何から出す紫外完全な超共鳴DM模型。"
+    },
+    {
+      "arxiv_id": "2612.31521",
+      "title": "Beyond Kerr-AdS: Exact local vacuum solutions in four-dimensional quadratic teleparallel gravity",
+      "authors": [
+        "Mushtaq Ahmad"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.31521",
+      "abstract": "In four-dimensional teleparallel gravity with a Lagrangian quadratic in the torsion scalar $\\tau$, I construct exact local vacuum solutions near Kerr--anti-de Sitter (Kerr--AdS) and prove a rigidity theorem for a separate class of regular exteriors. At finite spin and sufficiently small quadratic coupling $\\alpha$, analytic equatorial data give stationary axisymmetric solutions of the coupled metric and spin equations with $\\mathrm d\\tau\\ne0$. A change in curvature can escape detection by the Ricci scalar alone. For AdS radius $\\ell$, horizon radius $r_+=\\ell$ and rotation parameter $a=\\ell/4$, one profile preserves $R=4\\Lambda$ exactly at $r=2\\ell$ on the equator, yet $\\ell^4(R_{\\mu\\nu}R^{\\mu\\nu}-4\\Lambda^2)\\simeq116.044\\,[\\epsilon/(1+2\\epsilon)]^2$, where $\\epsilon=\\alpha/\\ell^2$. I also construct a Kerr--AdS coframe and flat connection with $\\tau=0$ near these parameters and for sufficiently small $|a|/\\ell$ at fixed $r_+/\\ell$. This pair extends through the future horizon and both poles and matches the leading AdS torsion uniformly at infinity. At fixed nonzero reference spin, regular stationary axisymmetric vacua sufficiently close in a weighted torsion norm have $\\tau=0$ throughout the exterior if $\\alpha\\ne0$ and $\\tau$ decays uniformly. Whether a smooth matched exterior with varying $\\tau$ exists outside these hypotheses remains open.",
+      "score": 86,
+      "reason": "🌀🕳️🔥🤓✨ 2次のテレパラレル重力でKerr-AdS近傍の厳密な局所真空解！捩率スカラーが動く回転解をちゃんと構成していて、テレパラレル好きにはたまらんやつ😆",
+      "summary": "🌀📐 捩率スカラーの2乗を含む4次元テレパラレル重力で、Kerr-AdS近傍の定常軸対称解を解析的に構成。正則な外部解の剛性定理も証明。"
+    },
+    {
+      "arxiv_id": "2612.33223",
+      "title": "A revisit on the irregular universe in Nieh-Yan modified teleparallel gravity",
+      "authors": [
+        "Yuxuan Kang",
+        "Mingzhe Li"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.33223",
+      "abstract": "The Nieh-Yan modified teleparallel gravity extends the general relativity equivalent model by introducing a coupling between the Nieh-Yan density and an axion-like field within the framework of teleparallel gravity. It predicts parity violations in gravitational waves while avoiding the pathologies inherent in other parity-violating gravity models. The applications of this model to cosmology have been investigated extensively, but most of them are based on a strong assumption about the background solution of the universe: both the metric and the affine connection are homogeneous and isotropic. Little attention has been given to the so-called irregular universe solution which relaxes the high symmetry requirement on the affine connection. One irregular universe was obtained in [M. Li and H. Rao, Phys. Lett. B 841 (2023) 137929], where the affine connection relies explicitly on a fixed spatial vector which breaks the symmetry of translation along itself and breaks the spherical symmetry into the axial symmetry around it. More importantly, the cosmological perturbations in this irregular universe exhibit an interesting feature: a mixing between the scalar and tensor perturbations at the linear level. In this paper we revisit the problem of irregular universe in the Nieh-Yan modified teleparallel gravity. We obtain a branch of irregular universe solutions that generalizes the solution of Li and Rao. We further apply the irregular universe to an inflation model with step-like feature in the potential. We find that both the scalar and tensor perturbations are enhanced, and peaked in the power spectra at small scales. The enhanced tensor power spectra result in a strongly chiral stochastic gravitational wave background that is potentially detectable by the LISA-Taiji network, while the enhanced scalar power spectrum can lead to a significant abundance of primordial black holes.",
+      "score": 86,
+      "reason": "🌀🪞🌌🔥✨ Nieh-Yan結合のテレパラレル重力で、接続が等方でない『不規則宇宙』を再訪！重力波のパリティ破れと病理回避の両立、ベクトルの振る舞いが気になる🤔😆",
+      "summary": "🌀🔭 Nieh-Yan密度とアクシオン的場の結合を持つテレパラレル重力で、アフィン接続が軸対称に破れた背景解の宇宙論的摂動を見直す研究。"
+    },
+    {
+      "arxiv_id": "2612.35521",
+      "title": "Peccei-Quinn Symmetry Restoration During Inflation",
+      "authors": [
+        "Seung J. Lee",
+        "Sarunas Verner",
+        "Bingrong Yu"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.35521",
+      "abstract": "We show that inflationary fluctuations can statistically restore the Peccei--Quinn symmetry even when the late-time axion decay constant $f_a$ is much larger than the inflationary Hubble scale $H_I$. An inflaton-dependent metric factor $K(\\varphi)$ reduces the effective decay constant to $Kf_a$ and the radial potential barrier by a factor of $K^4$. Monte Carlo simulations on the Euclidean four-sphere show that the field can reach the origin even at strong bare coupling. In lattice simulations without thermal corrections, we find that superhorizon winding persists into radiation domination. The QCD axion can lose phase coherence during low-scale inflation. For ultralight axions, delayed string reentry can produce a characteristic gravitational wave spectrum, with a larger decay constant yielding a stronger low frequency signal and a lower turnover frequency.",
+      "score": 85,
+      "reason": "🪐🌀🔥😲✨ インフレーション中にPQ対称性が統計的に回復！インフラトン依存の計量因子で実効崩壊定数が縮むという、非最小結合っぽい仕掛けがアクシオンDMに効く😆",
+      "summary": "🌀🎲 運動項因子K(φ)で実効崩壊定数がKf_aに縮み、ゆらぎでPQ対称性が戻る。超水平の巻き付きが残り、遅い弦の再突入で特徴的な重力波も。"
+    }
+  ]
+}

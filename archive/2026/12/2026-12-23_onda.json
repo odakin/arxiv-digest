@@ -1,0 +1,45 @@
+{
+  "total_fetched": 479,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.31707",
+      "title": "Bayesian inference of multifrequency dust polarisation maps with scattering transform statistics",
+      "authors": [
+        "S'ebastien Pierre",
+        "Erwan Allys",
+        "L'eo Vacher",
+        "Francois Levrier",
+        "Francois Boulanger"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2612.31707",
+      "abstract": "Spatial variations of the polarised dust spectral energy distribution (SED) are a major concern for the search for primordial cosmic microwave background (CMB) $B$-modes, as they could be misinterpreted as a cosmological signal. These variations are however difficult to characterise, since only a few noisy polarised channels trace dust in currently available surveys. We propose a new Bayesian method to characterise these SED variations from noisy Planck data at 217 and 353 GHz. We formulate this task as an inverse problem, where noise and CMB are additive contaminants. We solve it using a recently introduced approach, in which scattering transform (ST) statistics provide a low-dimensional representation of the signal. Cross-ST statistics between frequencies capture inter-frequency information. We perform the inference in the ST space, where we recover a posterior distribution over multifrequency models of the polarised dust emission, from which samples of the polarised maps are drawn. Such samples give access to uncertainties, and allow them to be propagated to any quantity derived from the maps. We validate the method on simulated dust emission at 217 and 353 GHz, with the signal-to-noise ratio of Planck data at full resolution in bright regions at intermediate Galactic latitudes. We show that the posterior samples reproduce the statistics of each map, and the relations between maps. They provide realistic models of the multifrequency dust emission from noisy observations, in both its spatial and its spectral complexity. These results pave the way for mapping the polarised dust SED, and for building multifrequency models of dust, from Planck data and upcoming surveys.",
+      "score": 92,
+      "reason": "🌌🧊🎯 偏光ダストSEDの空間変動を散乱変換統計でベイズ推定！Bモード探索の前景分離に直結する話で、LiteBIRD級の前景モデリングを考えるなら必読っぽい✨",
+      "summary": "📊🛰️ Planck 217・353GHzの雑音入りデータから、散乱変換空間で多周波数ダスト偏光の事後分布を推定し、マップのサンプルで不確かさを伝播させる手法。"
+    },
+    {
+      "arxiv_id": "2612.35438",
+      "title": "Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer",
+      "authors": [
+        "Jorge Terol Calvo",
+        "Mateo Fern'andez Torreiro",
+        "Jorge Mart'in Camalich",
+        "Jos'e Alberto Rubi~no-Mart'in",
+        "Ruben Zatini"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.35438",
+      "abstract": "The Tenerife Microwave Spectrometer (TMS) will measure the cosmic microwave background spectrum at $10$--$20$\\,GHz. We forecast its sensitivity to photon conversion using both the mean temperature across the band and the spectral shape. The latter benefits from an expected relative stability of $3\\,\\mu$K per sub-band, compared with an absolute accuracy of $91.3\\,\\mu$K on the band mean. For axion-like particles converting in a primordial magnetic field, the spectral shape improves on the COBE/FIRAS coupling bound by a factor of $5$--$15$ over $2\\times10^{-9}$--$10^{-4}$\\,eV. For comoving fields above $0.05$\\,nG, photon--axion conversion could therefore leave a measurable spectral signature at couplings still allowed by astrophysical searches that do not assume axion dark matter. In the Milky Way, the observed hot gaseous halo confines the projected reach to a narrow mass window near $10^{-12}$\\,eV. The most favourable halo models give a reach comparable to CAST, well above the existing X-ray limits on the coupling. For dark photons, the spectral shape improves on the COBE/FIRAS kinetic-mixing bound by about an order of magnitude over $2\\times10^{-15}$--$10^{-4}$\\,eV. Forhigh-frequency gravitational waves converting into photons in a primordial magnetic field, the projected strain reach improves on ARCADE\\,2 by a factor of about $44$ at $10.5$\\,GHz. Conversion in the Galactic magnetic field provides a measurement independent of cosmological magnetic field uncertainties, although both channels require energy densities far above closure for a broad background.",
+      "score": 86,
+      "reason": "📡🌌✨ 10–20GHzでCMBスペクトルを測るTMSで、アクシオン様粒子・ダークフォトン・重力波の光子変換を予測！スペクトル形状の安定性を活かすのが装置目線で面白い😊",
+      "summary": "🔭📉 原始磁場中のALP変換でCOBE/FIRAS結合限界を5–15倍改善する見込み。ダークフォトン運動混合や重力波の変換への感度も評価。"
+    }
+  ]
+}
