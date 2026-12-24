@@ -1,0 +1,66 @@
+{
+  "total_fetched": 342,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.37128",
+      "title": "Probing Short-Wavelength Primordial Gravitational Waves through Scalar CMB Anisotropies",
+      "authors": [
+        "Anastasios Avgoustidis",
+        "Edmund J. Copeland",
+        "Adam Moss",
+        "Juhan Raidal"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37128",
+      "abstract": "At first order in metric fluctuations, the CMB is sensitive to primordial gravitational waves with frequencies today of $f\\sim10^{-19}$-$10^{-15}\\,$Hz. We show that scalar anisotropies induced at second order extend this to $f\\sim3\\times10^{-14}\\,$Hz ($k\\sim20\\,{\\rm Mpc}^{-1}$). Pairs of waves with nearly opposite wavevectors act on scales larger than either wavelength as a source of active stress, similar to cosmic defects, modelled with its unequal-time correlator. For a peak of width 0.02 in $\\ln k$ at $20\\,{\\rm Mpc}^{-1}$, Planck gives $\\Omega_{\\rm GW,0}h^2<8.4\\times10^{-8}$ ($95\\%$ C.L.). For a width of 0.5 at $10\\,{\\rm Mpc}^{-1}$ it gives $<1.1\\times10^{-7}$, tighter than existing bounds.",
+      "score": 90,
+      "reason": "🌊🌌🎯 CMBのスカラー揺らぎから短波長の原始重力波を縛る新手法、テンソルモードの探査域を広げる話としてど真ん中！",
+      "summary": "📏 2次の誘起スカラー揺らぎで感度をf~3×10^-14Hzまで拡張。Planckでピーク幅0.5ならΩ_GW h²<1.1×10^-7と既存より強い制限。"
+    },
+    {
+      "arxiv_id": "2612.37393",
+      "title": "Flattened Axion Monodromy Inflation in the Large Volume Scenario",
+      "authors": [
+        "Michele Cicoli",
+        "Francesco Cominelli",
+        "Alexander Westphal"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37393",
+      "abstract": "We embed axion monodromy inflation in the type IIB Large Volume Scenario which provides a mechanism to stabilise all K\\\"ahler moduli. We derive the backreaction of the K\\\"ahler moduli on the inflationary dynamics, showing that it causes a flattening of the linear inflaton potential. We analyse the effect of this flattening on CMB observables, finding a considerable reduction of the tensor-to-scalar ratio from $r\\simeq 0.07$ to $r\\simeq 0.047$ for $n_s\\simeq 0.965$, close to the allowed $2\\sigma$ region. We check our results numerically for different uplifting contributions, and show with a scan over the underlying UV parameters that this prediction is robust. Successful moduli stabilisation and flattening improve the theoretical robustness of axion monodromy inflation and its accordance with current observational bounds.",
+      "score": 88,
+      "reason": "🌀📉🎯 アクシオンモノドロミーをLVSに埋め込み、ケーラーモジュライの反作用でポテンシャルが平らになってrが下がる話、LiteBIRDの標的そのもの！",
+      "summary": "📊 n_s≃0.965でrが0.07から0.047へ低下し2σ許容域に近づく。持ち上げ項や紫外パラメータを走査しても予言は頑健。"
+    },
+    {
+      "arxiv_id": "2612.37125",
+      "title": "Starobinsky Natural$^2$ Inflation",
+      "authors": [
+        "M. Curia",
+        "L. Delle Rose",
+        "M. De Vito",
+        "A. Racioppi"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37125",
+      "abstract": "We study a new realization of natural inflation in which both the inflaton potential and its non-minimal coupling to gravity are built from the same periodic function: the potential is the square of the natural inflation one, while the non-minimal coupling is linear in it. Such a construction belongs to the class of $\\xi$-attractors, which reproduces the predictions of Starobinsky inflation at strong coupling regardless of the value of the periodicity scale. Additionally, the $\\eta$-problem affecting natural inflation with a sub-Planckian periodicity scale is avoided when the non-minimal coupling is large enough. Remarkably, agreement with data is achieved also with a sub-Planckian periodicity scale and non-minimal couplings of a few tens.",
+      "score": 85,
+      "reason": "🎈📈✨ 自然インフレに非最小結合を足してスタロビンスキー予言に吸い込ませるξアトラクター、rの予言を見るのに良い！",
+      "summary": "🧮 ポテンシャルは自然インフレの2乗、非最小結合はその1乗。サブプランクの周期でも数十の結合で観測と整合しη問題も回避。"
+    }
+  ]
+}

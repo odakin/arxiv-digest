@@ -1,0 +1,38 @@
+{
+  "total_fetched": 342,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.36988",
+      "title": "Quantum speed limit in thermal time and the price of resolvable records",
+      "authors": [
+        "Mariano Cadoni",
+        "Andrea P. Sanna",
+        "Matteo Tuveri"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.36988",
+      "abstract": "For a system in equilibrium at temperature $T$, one unit of modular flow lasts the thermal time $\\tau_\\beta=\\hbar/k_BT$. We show that in one thermal time a state can move, in Bures angle, by no more than the uncertainty $\\Delta K$ of the modular Hamiltonian $K$, i.e., the fluctuation of the entropy operator in nats; the quantum Fisher information gives a tighter bound that discards its classical part. The argument runs entirely in real time. Near equilibrium, populations in the eigenbasis of $K$ fix the first-order entropy change, while coherences between its eigenspaces fix the leading Fisher information: the speed limit is set by an entropy fluctuation, not by an entropy change. A record that becomes fully distinguishable within one thermal time must carry at least $(\\pi/2)k_BT$, both in energy uncertainty and in mean energy above the ground state. For an accelerated observer this implies $a\\le4c\\Delta E/\\hbar$ and a layer of proper thickness $\\hbar c/2E$ above the horizon where such records cannot be resolved within a local thermal time.",
+      "score": 92,
+      "reason": "⏱️🎯🔥 熱時間あたりの量子速度限界をモジュラーハミルトニアンの揺らぎで縛る話、時間とエネルギーの不確定性のど真ん中！",
+      "summary": "📐 一熱時間でのビュール角の移動はΔK以下、量子フィッシャー情報でさらに締まる。判別可能な記録にはエネルギーの揺らぎ(π/2)k_BTが要る。"
+    },
+    {
+      "arxiv_id": "2612.35614",
+      "title": "Time-optimal unital dynamics for a single qubit",
+      "authors": [
+        "Alfonso Fern'andez de Bobadilla"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.35614",
+      "abstract": "We derive exact time-optimal state-conversion strategies for a single qubit under unital Lindblad dynamics bounded by a resource norm that separately weights Hamiltonian and dissipative contributions. The minimum conversion time becomes an asymmetric quasi-distance on the Bloch ball -- as expected from the inherent irreversibility of dissipative dynamics -- with an underlying Finsler metric. The time optimal conversion strategies are found to be implementable with suitable time-dependent Hamiltonians and a single jump mode. Depending on the position of the target, a partition of the Bloch ball into purely dissipative-reachable, mixed-reachable, Hamiltonian-reachable and non-reachable regions is observed. We obtain the minimum conversion times in each case, and quantify the optimal Hamiltonian and dissipative resource cost of unit-time conversions.",
+      "score": 86,
+      "reason": "⏳🧭✨ 散逸のあるユニタル動力学での単一量子ビットの最短変換時間、量子速度限界の非対称版として面白い！",
+      "summary": "📐 最短時間はブロッホ球上の非対称な準距離となりフィンスラー計量をもつ。ハミルトニアン到達・散逸到達などの領域に分かれる。"
+    }
+  ]
+}

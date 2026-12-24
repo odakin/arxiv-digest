@@ -1,0 +1,74 @@
+{
+  "total_fetched": 342,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.36382",
+      "title": "Transverse recoil and parity violation in twisted M{\\o}ller scattering",
+      "authors": [
+        "Xue Gong",
+        "Ji-Yuan Liu"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.36382",
+      "abstract": "The parity-violating rate in M{\\o}ller scattering of electron wave packets depends on how spin states at different incident momenta are superposed. We calculate the difference between mirror-related coincidence rates at tree level, summing over the final spins. Mixtures of helicity branches and of canonical spin branches can have identical spin populations at every momentum and the same distribution of axial angular momentum. Their relative spin rotations across the packet give different interference weights to the two chiralities. For a packet with unit winding incident on a zero-winding Gaussian packet, this difference is visible in the total transverse momentum of the outgoing pair. With helicity fixed within each vortex branch and canonical spin fixed within each Gaussian branch, the weak contributions from small and large recoils have opposite signs even for coaxial beams. At $100~\\mathrm{MeV}$ per beam and transverse amplitude widths of $0.8$ and $1.0~\\mathrm{MeV}$, the integrated signal reverses at a recoil cut of $1.209~\\mathrm{MeV}$, close to the paraxial prediction of $1.206~\\mathrm{MeV}$. Interchanging the spin preparations removes the reversal. For like preparations at balanced energies the leading weak difference is proportional to the curl, in beam displacement, of a weighted electromagnetic recoil moment. The coefficient doubles on changing both beams from helicity to canonical spin. A longitudinal momentum imbalance lifts a cancellation between the two canonical spin rotations and can reverse the weak signal at small recoil.",
+      "score": 88,
+      "reason": "🌊🎯✨ 電子を波束で入れた散乱で、運動量ごとのスピンの重ね合わせ方が干渉の重みを変える話！平面波を超えたS行列の干渉として刺さるはず😆",
+      "summary": "🌀 渦波束とガウス波束のメラー散乱で、鏡像対の同時計数率の差を樹木近似で計算。差は終状態対の全横運動量に現れる。"
+    },
+    {
+      "arxiv_id": "2612.37729",
+      "title": "Programming Spatial Entanglement: A Compressed Distance for Fluctuation-Sensitive Discrimination",
+      "authors": [
+        "Michail Katidis",
+        "Santosh Kumar",
+        "Yuping Huang"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37729",
+      "abstract": "Spatial entanglement provides a valuable resource for accessing high dimensional quantum correlations, with potential applications in quantum information processing and computing. Here, we experimentally demonstrate a measurement scheme for estimating the distance between different patterns, using the spatial correlations of spontaneous parametric down-conversion (SPDC) biphotons. We define a heuristic distance between randomly rotated Hermite--Gaussian mode bases, which is calculated by experimentally measuring the coincidence to accidental ratio and is consistent with the theoretical distance calculation. The protocol is sensitive to small fluctuations of the projected modes, and compresses the measured information into a compact distance metric without any filtering or correction. We further show that the distortion of the compressed distance follows the Johnson--Lindenstrauss scaling and reaches the experimental noise floor at $K_{\\min} \\approx 20$ projections. The distance information can act as a building block of a kernel function with the projection matrix playing the role of the learned feature map, which opens a pathway to quantum enhanced machine learning algorithms.",
+      "score": 87,
+      "reason": "📸🔗✨ SPDC双光子の空間相関で模様どうしの距離を測る実験、横方向の運動量もつれをそのまま資源に使う発想が近い！",
+      "summary": "📐 回転したエルミート・ガウス基底の間の距離を同時計数と偶発計数の比で実測し、理論値と一致。小さなモードの揺らぎにも敏感。"
+    },
+    {
+      "arxiv_id": "2612.37405",
+      "title": "Robust Spatially Entangled Photons from Sub-wavelength Cooperative Emission",
+      "authors": [
+        "Priyankar Banerjee",
+        "Moritz Cygorek",
+        "Julian Wiercinski",
+        "Adam Burgess",
+        "Erik M. Gauger"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37405",
+      "abstract": "Cooperative emission can serve as an elegant way to generate path-entangled photon pairs. The finely structured interference pattern for widely separated emitters gives rise to a trade-off between state fidelity and counts, whereas we find that, surprisingly, closely spaced emitters in the fully superradiant regime do not necessarily emit entangled photons. By contrast, measurement-induced cooperativity for emitters at sub-wavelength separations offers significant opportunities. Exploring this interference landscape based on emitter and detector geometry, we here demonstrate how to generate robust two-photon states entangled in both path and photon arrival times. Our work establishes the modality and parameters necessary to realise a bright solid-state entangled photon source that maximises both state fidelity and coincidence counts.",
+      "score": 86,
+      "reason": "💡👯✨ 協同放出で経路と到着時刻の両方でもつれた光子対を作る話、エミッタと検出器の配置が作る干渉の地形の読み解きが二光子干渉に効く！",
+      "summary": "🔬 離れたエミッタは忠実度と計数がトレードオフ、超放射領域でももつれるとは限らない。波長以下の間隔で測定誘起の協同性を使うと頑健。"
+    },
+    {
+      "arxiv_id": "2612.37750",
+      "title": "Testing the classicality of spin at particle colliders",
+      "authors": [
+        "Ida Asljung",
+        "Radoslaw Grabarczyk"
+      ],
+      "categories": [
+        "hep-ph",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37750",
+      "abstract": "We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncontextuality, we argue that requiring an LHVT of well-studied spin-$J$ particles to be classical restricts every response function to be a combination of spherical harmonics of degree at most $2J$. We further show that using accessible momentum measurements without external settings, one can exclude all such classical LHVTs. First, we argue that from existing measurements of $t\\bar t$ spin entanglement one may already exclude classical LHVTs of spin-1/2 particle decays. Next, we derive a new witness for excluding classical LHVTs of spin-1 particle decays using nonresonant $ZZ$ production at the LHC as well as $H\\rightarrow Z Z^{*}$ decays.",
+      "score": 86,
+      "reason": "⚛️🔔✨ 粒子崩壊のスピン相関で古典的な局所隠れた変数を排除する話、コライダーでのベル型検証として直球！",
+      "summary": "📊 測定の非文脈性を課すと応答関数は2J次以下の球面調和関数に制限。ttbarのもつれの既存測定でスピン1/2を排除、ZZ用の証人も導出。"
+    }
+  ]
+}

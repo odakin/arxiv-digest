@@ -1,0 +1,115 @@
+{
+  "total_fetched": 342,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.36357",
+      "title": "Asymptotic freedom in quantum pregeometry",
+      "authors": [
+        "Christof Wetterich",
+        "Masatoshi Yamada"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.36357",
+      "abstract": "Yang-Mills pregeometry formulates a fundamental diffeomorphism invariant model as a Yang-Mills gauge theory coupled to vector matter fields. In a euclidean setting the ``Lorentz\" gauge group is $SO(4)$. The metric and the Einstein-Hilbert action of general relativity emerge as an effective low energy theory. Within a simple truncation of the functional renormalization flow, corresponding to a simple classical action for pregeometry, we find an ultraviolet fixed point with asymptotic freedom for the gauge coupling. If this feature can be confirmed, Yang-Mills pregeometry would be a valid model of a quantum field theory for quantum gravity.",
+      "score": 92,
+      "reason": "🎯🌌🔥🧩✨ 共同研究者の論文！計量とアインシュタイン・ヒルベルト作用を低エネルギーで創発させるヤン・ミルズ前幾何、創発重力や局所ローレンツ対称性の流儀にもろ刺さる😆",
+      "summary": "🔬📉 SO(4)ゲージ場とベクトル物質の前幾何を汎関数くりこみ群の単純な切断で解析し、ゲージ結合が漸近自由になる紫外固定点を発見。量子重力の候補に。"
+    },
+    {
+      "arxiv_id": "2612.36382",
+      "title": "Transverse recoil and parity violation in twisted M{\\o}ller scattering",
+      "authors": [
+        "Xue Gong",
+        "Ji-Yuan Liu"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.36382",
+      "abstract": "The parity-violating rate in M{\\o}ller scattering of electron wave packets depends on how spin states at different incident momenta are superposed. We calculate the difference between mirror-related coincidence rates at tree level, summing over the final spins. Mixtures of helicity branches and of canonical spin branches can have identical spin populations at every momentum and the same distribution of axial angular momentum. Their relative spin rotations across the packet give different interference weights to the two chiralities. For a packet with unit winding incident on a zero-winding Gaussian packet, this difference is visible in the total transverse momentum of the outgoing pair. With helicity fixed within each vortex branch and canonical spin fixed within each Gaussian branch, the weak contributions from small and large recoils have opposite signs even for coaxial beams. At $100~\\mathrm{MeV}$ per beam and transverse amplitude widths of $0.8$ and $1.0~\\mathrm{MeV}$, the integrated signal reverses at a recoil cut of $1.209~\\mathrm{MeV}$, close to the paraxial prediction of $1.206~\\mathrm{MeV}$. Interchanging the spin preparations removes the reversal. For like preparations at balanced energies the leading weak difference is proportional to the curl, in beam displacement, of a weighted electromagnetic recoil moment. The coefficient doubles on changing both beams from helicity to canonical spin. A longitudinal momentum imbalance lifts a cancellation between the two canonical spin rotations and can reverse the weak signal at small recoil.",
+      "score": 90,
+      "reason": "🌊🎯🌀✨🔥 電子を波束で入れたメラー散乱、波束の重ね合わせ方でパリティ非保存率が変わるという波束形式ど真ん中の話！渦波束×ガウス波束の干渉が効いてて面白い😆",
+      "summary": "🌀📐 樹木近似で鏡像対の同時計数率の差を計算。スピン分布が同じでも運動量ごとのスピン回転の違いで干渉の重みが変わり、終状態の全横運動量に差が出る。"
+    },
+    {
+      "arxiv_id": "2612.36083",
+      "title": "Paleo-detector sensitivities to electromagnetic form factors of dark matter",
+      "authors": [
+        "Kento Asai",
+        "Shohei Okawa",
+        "Riasat Sheikh"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-ex"
+      ],
+      "url": "https://arxiv.org/abs/2612.36083",
+      "abstract": "Paleo-detectors, ancient minerals that record nuclear recoils as damage tracks over geological timescales, offer an alternative approach to searching for dark matter (DM), particularly in the light mass regime, where conventional direct detection experiments lose sensitivity. We study their reach for the electromagnetic form factors of DM, namely the charge radius, the magnetic and electric dipole moments, and the anapole moment, each of which produces a distinct nuclear-recoil spectrum. We compute the track-length spectra in olivine with track responses simulated for each recoiling nucleus and derive projected limits in the presence of neutrino and radiogenic backgrounds. A $100~{\\rm g}$, billion-year-old sample read out with $10~{\\rm nm}$ resolution, or a $10~{\\rm mg}$ sample with $1~{\\rm nm}$ resolution, improves on current direct-detection limits on all four form factors for DM masses below $6$--$9~{\\rm GeV}$, by up to an order of magnitude in the coupling at a few GeV. Reading out $100~{\\rm g}$ with $1~{\\rm nm}$ resolution would extend this to $9$--$15~{\\rm GeV}$ with an improvement of about two orders of magnitude. In a muon-portal model with a light neutral scalar, where the charge radius, magnetic dipole and anapole arise at one loop, paleo-detectors can test thermal Dirac DM at a few GeV in a region allowed by direct-detection and cosmic microwave background constraints.",
+      "score": 87,
+      "reason": "🤝🪨🔍✨💡 共同研究者の論文！何十億年も反跳の傷跡を溜めた古代鉱物で暗黒物質の電磁形状因子を探る発想、軽いDM領域の新しい窓として面白い😆",
+      "summary": "📏🧲 かんらん石の飛跡長スペクトルを原子核ごとに計算し、電荷半径・磁気/電気双極子・アナポールの4形状因子で現行の直接探索を超える感度を示す。"
+    },
+    {
+      "arxiv_id": "2612.37125",
+      "title": "Starobinsky Natural$^2$ Inflation",
+      "authors": [
+        "M. Curia",
+        "L. Delle Rose",
+        "M. De Vito",
+        "A. Racioppi"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37125",
+      "abstract": "We study a new realization of natural inflation in which both the inflaton potential and its non-minimal coupling to gravity are built from the same periodic function: the potential is the square of the natural inflation one, while the non-minimal coupling is linear in it. Such a construction belongs to the class of $\\xi$-attractors, which reproduces the predictions of Starobinsky inflation at strong coupling regardless of the value of the periodicity scale. Additionally, the $\\eta$-problem affecting natural inflation with a sub-Planckian periodicity scale is avoided when the non-minimal coupling is large enough. Remarkably, agreement with data is achieved also with a sub-Planckian periodicity scale and non-minimal couplings of a few tens.",
+      "score": 86,
+      "reason": "🎈🌌📈🔥✨ 非最小結合でスタロビンスキー予言に吸い込まれるξアトラクター、ヒッグスインフレの親戚としてど真ん中寄り！自然インフレのη問題も回避できるのが嬉しい😆",
+      "summary": "📐🧮 ポテンシャルは自然インフレの2乗、非最小結合はその1乗という同じ周期関数で構成。強結合でスタロビンスキーと一致、サブプランク周期でも観測と整合。"
+    },
+    {
+      "arxiv_id": "2612.36326",
+      "title": "Relativistic p-Poisson Gravity from Pure Torsion: Implications for Galactic Dynamics",
+      "authors": [
+        "Sergio Mendoza",
+        "Sarah'i Silva"
+      ],
+      "categories": [
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.36326",
+      "abstract": "We demonstrate the existence of a relativistic theory of gravity within the teleparallel framework (based on pure torsion), whose weak-field limit recovers the non-relativistic $p$-Poisson action and field equation. In particular, the case $p=2$ recovers Newtonian gravity, whereas $p=3$ reproduces the dynamics associated with the deep-field regime of Modified Newtonian Dynamics (MOND). The Lagrangian density, expressed in terms of the torsion scalar $T$, is given by $f(T) \\propto - |T|^{p/2}$. Depending on the parameter $p$, this formulation provides a natural extension of general relativity within the teleparallel framework and establishes a connection between Newtonian gravity and MOND-like modified gravity theories.",
+      "score": 85,
+      "reason": "🌀📐🌌✨🔥 純粋な捩率のテレパラレル重力から相対論的p-ポアソン重力を構成、テレパラレル好きには見逃せない！p=3で深いMOND領域が出るのも面白い😆",
+      "summary": "🧮🌠 f(T)∝−|T|^{p/2}の弱場極限で非相対論的p-ポアソン方程式を回収。p=2でニュートン重力、p=3でMOND的力学となり両者を一つの枠組みでつなぐ。"
+    },
+    {
+      "arxiv_id": "2612.36249",
+      "title": "Arithmetic Structure of Type IIB Flux Vacua: Complex Multiplication, Hecke Correspondences and Farey Structures",
+      "authors": [
+        "Tatsuo Kobayashi",
+        "Tomoyasu Kori",
+        "Shuhei Miyamoto",
+        "Ryusei Nishida",
+        "Hajime Otsuka"
+      ],
+      "categories": [
+        "hep-th",
+        "hep-ph",
+        "math.NT"
+      ],
+      "url": "https://arxiv.org/abs/2612.36249",
+      "abstract": "We study moduli stabilization by flux compactification in type IIB string theory. We consider the $T^6/(\\mathbb{Z}_2\\times \\mathbb{Z}'_2)$ orientifold model as well as a simple Calabi-Yau model. For $W=0$, the stabilized values of the complex structure modulus and axio-dilaton are related by a M\\\"obius transformation and they belong to the imaginary quadratic field $\\mathbb{Q}(\\sqrt{D})$. The imaginary part of moduli corresponds to the Farey sequence and its modifications. The vacua with the same discriminant $D$ are related by the Hecke correspondence. Such a correspondence includes the cyclic symmetry induced by the Gauss composition, and it includes the CP transformation.",
+      "score": 85,
+      "reason": "🤝🧵🔢✨🎲 共同研究者の論文！IIB型フラックス真空のモジュライ値が虚二次体やファレイ数列に並ぶという数論構造、弦の真空の見方として面白い😆",
+      "summary": "🧮🔁 T^6/(Z2×Z2')オリエンティフォールドとCY模型でW=0の真空を調べ、複素構造とアクシオディラトンがメビウス変換で関係しヘッケ対応でつながることを示す。"
+    }
+  ]
+}
