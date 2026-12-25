@@ -1,0 +1,73 @@
+{
+  "total_fetched": 277,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.38962",
+      "title": "Spacetime from a conformal spinor",
+      "authors": [
+        "Tomi S. Koivisto",
+        "Joosep Lember",
+        "Manuel Hohmann"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.38962",
+      "abstract": "We show that spacetime geometry can arise as the broken phase of a conformal gauge theory with two null vectors, which in the Euclidean real form are bilinears of a single spinor. The theory is topological when the spinor vanishes. Generic values of the spinor break the conformal symmetry, and the covariant derivatives of the null vectors become the coframes of spacetime. A metric and its Einstein dynamics emerge on the branch where the two coframes are proportional. For an open set of couplings de Sitter space solves the complete field equations, and in a family of polynomial models the only additional degree of freedom is the spinor condensate, a scalar whose mass is set by the cosmological constant. Fermions acquire mass through Yukawa couplings to the null vectors, which also suppress the fifth force of the condensate, so that it may evolve as dark energy. Its equation of state is then related to the variation of particle mass ratios and to violations of the equivalence principle. The wider theory space contains Palatini $f(R)$ and Weyl-squared-type gravity, a dynamical Barbero--Immirzi parameter and a dark photon with dilaton and axion couplings to the condensate.",
+      "score": 93,
+      "reason": "スピノル双線形から時空が生まれる創発重力🌌✨ 共形ゲージ理論の破れた相でコフレームが出現、Palatini f(R) や Barbero-Immirzi まで射程に入るど真ん中の一本🔥🌀",
+      "summary": "単一スピノルの双線形＝2本のnullベクトルを持つ共形ゲージ理論。凝縮でコフレームが生じEinstein動力学が出現、dS解あり。凝縮スカラーは暗黒エネルギー候補で等価原理の破れと結びつく。"
+    },
+    {
+      "arxiv_id": "2612.37786",
+      "title": "(Multi-)Field Inflation and Reheating in Unimodular Quadratic Gravity",
+      "authors": [
+        "Alberto Salvio"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.37786",
+      "abstract": "A non-perturbative, background-independent and unitary formulation of unimodular quadratic gravity with a general matter sector is investigated and applied to inflation and reheating. This theory offers an understanding of scale hierarchies, including the observed value of the cosmological constant, through a combination of the multiverse and unimodular ideas, and provides at low energy a complete definition of unimodular gravity within the effective field theory of quantum gravity. It is explained, at the level of the path integral, how to go from the defining (Jordan) frame to the Einstein frame, where the effective scalar associated with the square of the Ricci scalar in the action - the scalaron - is explicit and non-minimal couplings are absent. The implications of unimodularity on the inflationary quantum perturbations are worked out in the Einstein frame. In particular, it is shown that the extra isocurvature mode due to the Weyl-squared term and the scalaron perturbation are suppressed and there are no divergences in the superhorizon limit in the conformal Newtonian gauge. Nevertheless, the scalaron can assist an inflaton and ensure successful reheating. This is illustrated explicitly taking the inflaton mostly along a pseudo-Nambu-Goldstone boson, but with a small non-vanishing component along the scalaron.",
+      "score": 87,
+      "reason": "ユニモジュラー二次重力でインフレーション＆再加熱🚀🌠 Jordan→Einstein frame の移行を経路積分レベルで整理、scalaron が主役で Starobinsky 系の好みにハマる😆🔥",
+      "summary": "非摂動的・背景独立なユニモジュラー二次重力に一般の物質場を結合。scalaronを明示したEinstein frameでインフレ摂動を解析し、Weyl²由来の等曲率モードとscalaron揺らぎの抑制を示す。"
+    },
+    {
+      "arxiv_id": "2612.39021",
+      "title": "Pseudo-Goldstone Dark Matter from an O(N) multiplet",
+      "authors": [
+        "Sarah Farzand",
+        "Matti Heikinheimo",
+        "Kimmo Tuominen"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.39021",
+      "abstract": "Pseudo-Goldstone dark matter is a well-motivated way to reconcile thermal freeze-out with the null results of direct detection experiments, since the derivative couplings of Goldstone bosons suppress dark matter--nucleon scattering at low momentum transfer. We generalize the commonly studied U(1)-symmetric setup to a hidden sector with a global O($N$) symmetry, coupled to the Standard Model via the Higgs portal and spontaneously broken to O($N-1$). Small explicit breaking of the symmetry lifts the degeneracy of the resulting multiplet of pseudo-Goldstone bosons, the lightest of which is the dark matter candidate. Using O(3), with two pseudo-Goldstone states, as a benchmark, we carry out the standard analysis highlighting the essential features differing from the U(1) case: first, in the computation of the relic density coannihilations need to be taken into account and second, for very small mass splittings within the Goldstone multiplet inelastic scattering into the heavier state can contribute to the nuclear recoil rate in direct detection. We confront the benchmark model with constraints from relic density, colliders and direct and indirect detection results.",
+      "score": 86,
+      "reason": "Higgs portal の擬南部ゴールドストーンDMをO(N)に拡張👻✨ 直接探索の制限をすり抜ける定番メカニズムの一般化で、Higgs portal DM 好きには見逃せない🎯🔥",
+      "summary": "O(N)→O(N-1)に破れるhidden sectorをHiggs portalでSMに結合。明示的破れで縮退が解けた擬NGB多重項の最軽量がDM。O(3)例で共消滅と非弾性散乱の寄与を解析し制限と比較。"
+    },
+    {
+      "arxiv_id": "2612.37779",
+      "title": "Rise of the Lepto-axion: Dark Matter and Baryogenesis with Lepton Flavor Instantons, Monopoles and Sphalerons",
+      "authors": [
+        "Maximilian Berbig",
+        "Seth Koren"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.37779",
+      "abstract": "With three right-handed neutrinos, the leptons of the Standard Model can enjoy their own $SU(N_c=3)$ gauge interactions with $N_f=2$. It seems only fair that they should have an axion too. The lepto-axion controls the relative phase between two contributions to the Dirac neutrino mass, from a Type II Seesaw built into the DFSZ structure and from lepton flavor instantons. Their interference generates a potential for the lepto-axion, which can constitute the dark matter via misalignment. We find examples both in the ultralight regime and, thanks to dilution following a transient epoch of lepton flavor monopole domination, around 100 keV. For even heavier lepto-axions, we explore spontaneous Dirac leptogenesis through lepton flavor sphalerons or through the same four-fermion interaction that enters the instanton potential. Entropy release from confined monopole annihilation or lepto-axion decay can reconcile three thermalized right-handed neutrinos with bounds on dark radiation. In the former case, the Universe can undergo an isothermal transition from matter to radiation domination. We also give a pedagogical construction of the field space of a multi-axion effective theory directly from the geometry of the ultraviolet theory.",
+      "score": 85,
+      "reason": "レプトン専用のSU(3)ゲージ＋アクシオン⁉️🤯 アクシオンDM・Diracニュートリノ質量・レプトジェネシスを一挙に繋ぐ欲張りBSM、ニュートリノ模型とアクシオンDMの両方に刺さる🎆💫",
+      "summary": "右巻きν込みのレプトンにSU(3)ゲージ相互作用を課し、Type IIシーソーとフレーバーインスタントンの干渉でアクシオンのポテンシャルを生成。ミスアラインメントDM、モノポール支配期、Diracレプトジェネシスを議論。"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "total_fetched": 277,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.37855",
+      "title": "Zernike-mode correction of SPDC waves in atmospheric turbulence",
+      "authors": [
+        "Hakob Avetisyan"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.37855",
+      "abstract": "We incorporate Zernike-mode adaptive-optics correction into the extended Huygens-Fresnel description of spontaneous parametric down-conversion (SPDC) waves degraded by atmospheric turbulence. Using the closed-form correlation between the turbulence-induced phase at a point and the Zernike coefficients over the aperture, known from classical adaptive optics, we write the residual phase structure function of the two-photon wave for arbitrary modes. For tilt correction, we derive a closed-form two-photon detection probability valid in the Fresnel regime. It shows how much the correction reduces the turbulent broadening of the coincidence profile, and it reproduces the numerically exact ratio of corrected to uncorrected peak coincidence probabilities to within 3%.",
+      "score": 90,
+      "reason": "SPDC二光子波を拡張Huygens-Fresnelで扱い、補償光学のZernike補正まで入れた解析💡 同時計数分布の広がりを閉形式で追えるので、伝播核×二光子の関心にど真ん中🎯",
+      "summary": "大気乱流で劣化したSPDC二光子波の残留位相構造関数を任意のZernikeモード補正について導出。tilt補正ではFresnel領域の二光子検出確率を閉形式で与え、数値厳密解のピーク同時計数比を3%以内で再現。"
+    },
+    {
+      "arxiv_id": "2612.38624",
+      "title": "Testing quantum mechanics with single photons in integrated photonic circuits",
+      "authors": [
+        "Josef Hlousek",
+        "Yigit Erarslan",
+        "Julian Gasteiger",
+        "Tommaso Faleo",
+        "Sebastian Gstir",
+        "Gregor Weihs",
+        "Robert Keil"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.38624",
+      "abstract": "The fundamental postulates and mathematical formalism of quantum mechanics determine which phenomena the theory can describe and predict, yet their validity must ultimately be assessed experimentally. Here, we directly test two foundational assumptions, the complex-number structure of quantum theory and Born's rule, through the three-path Peres and Sorkin tests, respectively. The ability of such tests to place stringent constraints on possible violations depends critically on suppressing systematic imperfections that can mimic genuine deviations, which remains a central challenge in current experiments. To meet this requirement, we designed and characterized a fully integrated, reconfigurable three-path waveguide interferometer for joint single-photon Peres and Sorkin tests. Using heralded single photons, we report the first interferometric realization of the three-path Peres test in the quantum regime and achieve the highest accuracy reported to date. We quantify dominant error sources affecting both tests and establish a route toward integrated multipath interferometers capable of pushing both tests to higher levels of precision within a single experiment.",
+      "score": 85,
+      "reason": "三経路干渉でBorn則と複素数構造をまとめて検証🔬 Sorkin・Peresテストを集積光回路で実現、多スリット干渉の基礎に関心があるなら面白い一本✨",
+      "summary": "再構成可能な集積三経路導波路干渉計を設計し、伝令付き単一光子でPeresテスト（複素数構造）とSorkinテスト（Born則＝三次干渉の不在）を実施。偽の破れを生む系統誤差の抑制が鍵。"
+    }
+  ]
+}
