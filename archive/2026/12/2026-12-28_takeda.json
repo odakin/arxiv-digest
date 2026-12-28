@@ -1,0 +1,58 @@
+{
+  "total_fetched": 221,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.40357",
+      "title": "Quantum squeezing skyrmions",
+      "abstract": "Skyrmions encode the spatial winding of a vector field into an integer topological charge. Optical skyrmions have been realized predominantly in classical field observables and, more recently, in discrete-variable quantum photonic states. Embedding topology in quantum states offers a route to global quantum observables resilient to local perturbations. Extending this concept to continuous-variable quantum fields would bring topological encoding to bright multimode quantum light, a versatile resource for quantum sensing, imaging and communication. Here we introduce and experimentally realize quantum squeezing skyrmions, a new class of skyrmionic textures whose topology resides in the spatially varying quadrature fluctuations of a two-mode squeezed vacuum state. We generate the state by orbital-angular-momentum-pumped spontaneous parametric down-conversion. We then spatially resolve their covariance using phase-sensitive optical parametric amplification, which maps the local anomalous pair correlation onto the intensity oscillations. This measurement retrieves the local squeezing strength and angle of such quantum topological state. Spatially resolved Wigner-function reconstruction reveals N{é}el-type, Bloch-type and anti-skyrmion squeezing textures whose topological charge remains stable under propagation and external perturbations. Our results establish entangled quantum fluctuations as carriers of optical topology and provide a route towards topologically structured continuous-variable quantum states.",
+      "authors": [
+        "Zijian Lyu",
+        "Jingze Li",
+        "Yunquan Liu"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.40357",
+      "score": 86,
+      "reason": "🌀📸 OAM ポンプの SPDC で作る二モードスクイーズド真空の揺らぎにスカイミオンの位相構造を埋め込んだ実験！横方向の空間構造をもつ光子対状態として面白い 🎯✨",
+      "summary": "🔬 直交位相の揺らぎの空間分布に整数のトポロジカル電荷を持たせた連続変数の量子スカイミオンを提案・実証し、空間分解測定で確認 💡"
+    },
+    {
+      "arxiv_id": "2612.39941",
+      "title": "Reconfigurable Time-Bin Fusion: From Swapping to Four-Photon GHZ States",
+      "abstract": "Photonic quantum architectures require the ability to distribute entanglement and extend it to larger quantum states. Here, we demonstrate an all-fiber telecom fusion node that enables both entanglement swapping and multipartite entanglement generation through electrical control of a single electro-optic switch. By simply enabling or disabling its radio-frequency drive, the same optical circuit can either establish entanglement between photons that never interacted or fuse two entangled photon pairs into a four-photon Greenberger--Horne--Zeilinger (GHZ) state. We experimentally demonstrate both operations, achieving a Bell-state fidelity of $0.90 \\pm 0.02$ and a four-photon GHZ-state fidelity of $0.82 \\pm 0.02$. Complete quantum state tomography certifies genuine four-partite entanglement. To our knowledge, this work presents the first generation and complete characterization of a four-photon time-bin GHZ state, while demonstrating its realization in a telecom-compatible all-fiber architecture. Beyond this demonstration, our results establish a versatile approach to manipulating and extending entanglement within a shared photonic architecture, opening new perspectives for modular fiber-based quantum networks and scalable photonic quantum information processing.",
+      "authors": [
+        "Romain Dalidet",
+        "Anthony Martin",
+        "Olivier Alibart",
+        "Laurent Labonté",
+        "Sébastien Tanzilli"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.39941",
+      "score": 85,
+      "reason": "🔗✨ 一度も相互作用していない光子同士をつなぐエンタングルメント・スワッピングと四光子 GHZ 生成を同じ回路で切り替え！二光子干渉の実験の参考に 🎯",
+      "summary": "📡 全ファイバー通信波長の融合ノードで、電気光学スイッチの RF の有無だけで切替。Bell 状態忠実度 0.90、四光子 GHZ 忠実度 0.82 をトモグラフィーで確認 🔬"
+    },
+    {
+      "arxiv_id": "2612.41202",
+      "title": "An ancilla-assisted framework for frequency-encoded quantum information processing",
+      "abstract": "Frequency-encoded photonic systems offer a natural route to high-dimensional quantum information processing, but measurements of coherence between frequency bins often require fast modulation or time-resolved detection, together with a stable timing reference to avoid effective dephasing in the frequency-bin basis. In this work, we develop an ancilla-assisted framework for dephasing-free frequency measurements, in which the measurement is programmed by a reference optical field that shares the signal's phase evolution and is implemented using linear optics and time- and frequency-non-resolving detectors. We derive the effective measurements induced by single-photon and coherent-state ancillas and apply the resulting protocols to quantum state tomography, state-overlap estimation, and entanglement and Schmidt-number certification. Finally, we discuss free-space implementations using co-transmitted ancillas, which can reduce sensitivity to spatial-mode distortions by exploiting the correlated spatial transformations experienced by the signal and reference.",
+      "authors": [
+        "Stéphane Vinet",
+        "Yujie Zhang",
+        "Thomas Jennewein"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.41202",
+      "score": 85,
+      "reason": "🎛️💡 周波数ビンのコヒーレンスを、時間分解も周波数分解もしない検出器で、参照光との干渉により測る枠組み！時間相関と二光子干渉の見方として参考に 🎯",
+      "summary": "🔬 信号と位相発展を共有する補助光 (単一光子・コヒーレント状態) で測定を設計し、線形光学だけで状態トモグラフィーや Schmidt 数の認証に応用 📐"
+    }
+  ]
+}

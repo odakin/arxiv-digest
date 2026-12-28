@@ -1,0 +1,22 @@
+{
+  "total_fetched": 221,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.39783",
+      "title": "Quantum speed limits based on Bures fidelity for arbitrary mixed initial states",
+      "abstract": "Quantum speed limits (QSLs) based on the Bures (Uhlmann-Jozsa) fidelity provide a natural framework for open-system dynamics, since this fidelity is well defined for arbitrary density operators. However, fidelity-rate derivations are more manageable for pure initial states, whereas for mixed states the time derivative involves the nontrivial evolution of a matrix square root. Here, we derive the exact time derivative of the Bures fidelity for an arbitrary mixed initial state along its physical trajectory. This yields a positive semidefinite, state-dependent fidelity-sensitivity operator, which reduces to the initial-state projector in the pure-state limit and provides a trajectory-resolved reference before applying operator inequalities.\nUsing von Neumann's trace inequality, we obtain a singular-value-resolved von Neumann spectral parent QSL, from which operator-, Hilbert-Schmidt-, and trace-norm bounds follow through Schatten-norm relaxations. We analyze the distinct sources of looseness in these bounds: fidelity backtracking, spectral coarse graining, and norm compression. For qubits, the von Neumann spectral parent coincides with the operator-norm branch, and the three Bures Schatten bounds are totally ordered. In higher dimensions, the Schatten branches are only partially ordered, while the von Neumann spectral parent can be strictly stronger than all three, as illustrated by a qutrit cascade. We compare the qubit results with published superfidelity bounds: the operator-norm QSLs coincide exactly, whereas the Bures Hilbert-Schmidt and trace-norm branches can yield tighter bounds. Damped Jaynes-Cummings dynamics illustrates these comparisons and the dependence of the bounds on initial mixedness and reservoir coupling. Finally, a noncommuting dephasing trajectory further illustrates the generality of the qubit Bures relations.",
+      "authors": [
+        "Nicolás M. Isa",
+        "Ana P. Majtey",
+        "Tristán M. Osán"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.39783",
+      "score": 92,
+      "reason": "⏱️✨ Bures 忠実度に基づく量子速度限界を任意の混合初期状態へ拡張！時間・エネルギー不確定性の系譜として直球のテーマで、開放系にも使える 🎯🔥",
+      "summary": "🧮 混合状態の Bures 忠実度の厳密な時間微分を導き、状態依存の感度演算子を得る。トレース不等式から特異値ごとの速度限界と各種ノルムの限界を導出 📐"
+    }
+  ]
+}

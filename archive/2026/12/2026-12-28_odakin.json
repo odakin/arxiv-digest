@@ -1,0 +1,92 @@
+{
+  "total_fetched": 221,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.40851",
+      "title": "Planck-Scale Higgs Criticality Points to a TeV-Scale $B-L$ Sector and Resonant Leptogenesis",
+      "abstract": "If the Higgs quartic nearly vanishes at the Planck scale, as asymptotic safety suggests, the Higgs mass is predicted. In the minimal $B-L$ model, the new gauge coupling lowers it by 1.5 GeV. This brings it within $2\\sigma$ of the measured value only for $g_{B-L}\\approx 0.36$, near its upper limit, and a top Yukawa coupling $3\\sigma$ below its central value. The new particles lie at the 10 TeV scale, so thermal leptogenesis has to be resonant. The $B-L$ gauge coupling keeps the heavy neutrinos near equilibrium, yet in the unflavored approximation, some spectra yield a baryon asymmetry of the observed magnitude.",
+      "authors": [
+        "Jan H. Kwapisz",
+        "Paweł Przybyła",
+        "Bartłomiej Zglinicki"
+      ],
+      "categories": [
+        "hep-ph",
+        "gr-qc",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.40851",
+      "score": 92,
+      "reason": "🔥🎯 Planck スケールで Higgs 四次結合がほぼ消える臨界性から B−L を TeV に呼び込む話！✨ 多重臨界点の発想ど真ん中で、Higgs 質量予言と共鳴レプトジェネシスまで繋がる 🚀💥",
+      "summary": "🧮 最小 B−L 模型でゲージ結合が Higgs 質量を 1.5 GeV 下げ、g≈0.36 で 2σ 内。新粒子は 10 TeV 帯で、熱的レプトジェネシスは共鳴型が必要 🌌"
+    },
+    {
+      "arxiv_id": "2612.41327",
+      "title": "Nonlocal Scalar Coherence as a Common Source of Inflation and Late-Time Acceleration",
+      "abstract": "The physical origin of primordial inflation and its possible connection to late-time cosmic acceleration remain fundamental open questions. We propose that the nonlocal coherence energy of a single ultralight scalar field can drive both epochs of accelerated expansion. The coherence energy density is proportional to the product of the scalar-field variance and the coherence volume. As the Hubble rate decreases, the growth of the coherence volume can trigger inflation. However, if the variance follows a single power law compatible with late-time acceleration, the coherence fraction must grow during decelerated expansion, obstructing the transition to a sustained radiation-dominated era. We use DESI DR2 baryon acoustic oscillation measurements and supernova distances to constrain the required departure from this power law. If deceleration persists from the end of inflation until the Universe cools to 1 MeV, the variance at exit must exceed its late-time extrapolation by more than 57 orders of magnitude within the parameter ranges considered. In our phenomenological model, thermal dissipation grows more efficient relative to cosmic expansion and ends inflation by transferring coherence energy to radiation. Dissipation then weakens as the Universe cools further. In a calibrated solution, the negative pressure of the coherence component sustains inflation for 1.19 e-folds after radiation overtakes coherence in energy density. Inflation ends when the radiation fraction reaches 69.2%. The surviving coherence energy subsequently drives late-time acceleration.",
+      "authors": [
+        "Zhicheng He",
+        "Bo Wang",
+        "Youhua Xu"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.41327",
+      "score": 88,
+      "reason": "🌀🌌 インフレーションと現在の加速膨張を 1 本の超軽量スカラーの非局所コヒーレンスで説明する試み！✨ 二つの加速宇宙の共通起源という好みのテーマ直撃 🎯🔥",
+      "summary": "📈 コヒーレンス体積の成長がインフレを起こす一方、放射優勢への移行に障害が出ることを示し、DESI DR2 BAO と超新星で必要な冪則からのずれを制限 🔭"
+    },
+    {
+      "arxiv_id": "2612.40034",
+      "title": "Exothermic inelastic scattering in two-fermion Higgs-portal dark matter",
+      "abstract": "We investigate exothermic inelastic scattering off xenon nuclei in a model of two-component fermionic dark matter. The two nearly degenerate Majorana fermions, $\\chi_1$ and $\\chi_2$, couple through an off-diagonal Yukawa interaction to a real scalar singlet that mixes with the Standard Model Higgs boson. We find that this mechanism offers a viable interpretation of the excess associated with the $248\\,\\mathrm{keV}$ recoil candidate reported by LUX-ZEPLIN (LZ). For the parameters in our scan that reproduce the observed relic abundance, $\\chi_2$ accounts for nearly half of the dark matter today. Despite this sizable population, the predicted photon flux from $\\chi_2\\to\\chi_1\\gamma\\gamma$ remains below $5\\%$ of the INTEGRAL/SPI limit. We analyze the LZ search and high-energy sideband data jointly using an approximate likelihood. The solutions that pass our test at 90\\% confidence span $\\chi_1$ masses from $66$ to $926\\,\\mathrm{GeV}$. For these solutions, $p$-wave suppression keeps the dark matter annihilation rate in the Sun well below IceCube's limits for representative final states. The best fit in our scan, at $m_\\text{DM}\\simeq68\\,\\mathrm{GeV}$ and $\\delta\\simeq780\\,\\mathrm{keV}$, has a higher likelihood than the background-only hypothesis.",
+      "authors": [
+        "Parsa Ghorbani"
+      ],
+      "categories": [
+        "hep-ph",
+        "astro-ph.HE",
+        "hep-ex",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.40034",
+      "score": 86,
+      "reason": "🧲💫 Higgs portal の二成分フェルミオン DM で LZ の 248 keV 事象を発熱的非弾性散乱で説明！🎯 portal DM の現象論として手触りが良い一本 🔥✨",
+      "summary": "⚛️ ほぼ縮退した二つの Majorana 粒子が Higgs と混合する一重項スカラーに非対角結合。残存量を満たしつつ χ2→χ1γγ の光子は INTEGRAL 限界の 5% 未満 📊"
+    },
+    {
+      "arxiv_id": "2612.40078",
+      "title": "Flavour mixing anomalies and the Born rule",
+      "abstract": "We argue that reports of flavour mixing anomalies may signal a violation of the Born rule. For two-state systems, we extend Bell's hidden-variables model to nonequilibrium distributions, yielding a series of corrections to quantum theory. Applying the model to neutrinos, in a two-flavour approximation, we derive one- and two-parameter corrections to oscillation probabilities, including anomalous frequencies given by integer multiples of the quantum frequency. Depending on the underlying mechanism, the corrections can be contingencies that vary from one experiment to another, which may explain some of the reported inconsistencies in the data. Some preliminary data fits are discussed. We also consider quark flavour mixing, and show that a variation of Born violations across different experiments can generate an apparent non-unitarity of the CKM matrix, as well as other CKM anomalies. We briefly consider three theoretical mechanisms that may render the Born rule unstable at relevant energy scales.",
+      "authors": [
+        "Antony Valentini"
+      ],
+      "categories": [
+        "hep-ph",
+        "hep-th",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.40078",
+      "score": 86,
+      "reason": "🌊❓ ニュートリノ振動などのフレーバー混合の異常を Born 則の破れのサインと読む大胆な提案！🎲 振動の量子干渉と量子基礎論が交わる所で刺激的 🔥✨🧠",
+      "summary": "📐 隠れた変数模型を非平衡分布に拡張し、振動確率に量子周波数の整数倍の異常成分を導出。実験ごとの違いや CKM の見かけの非ユニタリ性も説明しうる 🔬"
+    },
+    {
+      "arxiv_id": "2612.41363",
+      "title": "Naturalness and the hierarchy problems",
+      "abstract": "Nature contains several seemingly independent mass scales that are fixed via different types of experiments and interactions. The smallest of them is associated with the accelerated expansion of the Universe, which can be explained by the vacuum energy $(\\epsilon_V)^{1/4}\\sim 2.26\\times 10^{-3}$ eV. The next one is the QCD confinement scale, which establishes the typical size of hadrons, $\\Lambda_{QCD} \\sim 100$ MeV. The Fermi scale is related to the mass of the weak intermediate vector bosons, $M_W \\sim 100$ GeV. The largest scale is associated with the strength of the gravitational interactions given by the Planck mass $M_P\\sim 10^{19}$ GeV. Is it \"natural\" to have so many hierarchical mass scales? This review is written by two researchers with drastically different views on naturalness. The review presents both of their views and discusses their implications for fundamental physics and observations while stressing the importance of gravity for the hierarchy problems. The review discusses whether the multitude of these scales, scattered by many orders of magnitude, implies the existence of new particles and forces yet to be discovered. Also described are the attempts to find a connection between the Fermi and Planck mass scales.",
+      "authors": [
+        "Gia Dvali",
+        "Mikhail Shaposhnikov"
+      ],
+      "categories": [
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.41363",
+      "score": 85,
+      "reason": "⚖️🤔 宇宙項・QCD・電弱・Planck の階層は自然か？を真逆の立場の二人が並べて論じるレビュー！🔥 Higgs 臨界性やスケール不変性を考える上で読み応え大 📚✨🎯",
+      "summary": "📏 真空エネルギー 2×10⁻³ eV から Planck 質量までの質量スケールの階層を整理し、自然さに関する二つの見方とその基礎物理への含意を議論するレビュー 🌌"
+    }
+  ]
+}
