@@ -1,0 +1,72 @@
+{
+  "total_fetched": 451,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.43491",
+      "title": "Precision of Clocks That Tick by Emitting Quanta",
+      "authors": [
+        "Rohit Narula"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech"
+      ],
+      "url": "https://arxiv.org/abs/2612.43491",
+      "abstract": "Quantum clocks can tick more regularly than any classical clock, and the advantage is usually traced to coherence created by a Hamiltonian. Classical clocks that record every jump obey the clock uncertainty relation $S\\bar\\tau_{\\mathrm{res}}\\le1$, where $S$ is the precision of the best linear estimate of the elapsed time from the counted ticks and $\\bar\\tau_{\\mathrm{res}}$ the mean wait for the next tick seen from a random instant. We show that a clock whose state only decays between ticks can beat this bound without a Hamiltonian because interference between decay paths that end at one detector suppresses early ticks. Two levels already reach $S\\bar\\tau_{\\mathrm{res}}=4/3$ and we prove that no such clock with a finite number of levels reaches two when every jump is recorded. The reason is that a fixed part of the wait is hidden from every estimate that the ticks allow. For the best clock with $d$ levels the gap to two closes like $(\\ln d)^2/d^2$. If every jump is recorded, $S\\bar\\tau_{\\mathrm{res}}>2$ therefore certifies that a Hamiltonian acts between the recorded jumps. A driven emitter can exceed two or fall below the classical bound with the same dynamics depending only on which jumps are recorded.",
+      "score": 90,
+      "reason": "⏱️🎯✨ Hamiltonian なしで、崩壊経路の干渉だけで古典の時計の不確定性限界を破る量子時計！量子時計の精度の根っこに迫る話でど真ん中 🔥",
+      "summary": "🔬 跳躍を全記録する古典時計は Sτ≤1。崩壊のみの時計が干渉で早い tick を抑え、2準位で4/3、有限準位では2に届かないことを証明 📐"
+    },
+    {
+      "arxiv_id": "2612.43559",
+      "title": "Covariant quantum clocks beyond semiclassical states: probing quantum time dilation for coherent superpositions of boosts and accelerations",
+      "authors": [
+        "Eduardo A. B. Oliveira",
+        "Andr'e G. S. Landulfo"
+      ],
+      "categories": [
+        "gr-qc",
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.43559",
+      "abstract": "Quantum Clocks have been widely studied in the field of quantum foundations and its interplay with gravity. They serve as a promising tool for probing potential low-energy effects in quantum gravity and solving some of its conceptual puzzles. In a recent work, we have proposed a spacetime covariant approach for inertial and accelerated relativistic quantum clocks in first quantization. Our proposal relies on the decomposition of the (quadratic) Hamiltonian constraint in positive- and negative-mass sectors, which allows one to compute the relational evolution of the system directly in terms of the clock's proper-time and obtain a notion of ``quantum time dilation'' between pairs of quantum clocks. In the present work, we further explore some of the consequences of this covariant approach. First, we do a detailed analysis of the physical inner product in the presence of foliation constraints and their implications for unitarity of the global conditional time evolution. Then, we consider some novel applications of quantum time dilation for coherent superpositions of boosts and of accelerations. This allows us to go beyond the purely quasiclassical states analyzed previously and consider clocks whose center-of-mass states are genuinely quantum. By computing the conditional density operator $\\rho_{\\tau_2|\\tau_1}$ encoding the quantum probability distribution between proper-time observables of two clocks we are able to show that: (i) such states present nontrivial quantum coherences between the quasiclassical peak values for time dilation in $\\rho_{\\tau_2|\\tau_1}$ and (ii) there is a transient interference in the conditional probabilities for proper time measurements when the quasiclassical states in the superposition have nontrivial overlaps.",
+      "score": 87,
+      "reason": "⏳🌀 加速・ブーストの重ね合わせ状態で量子時間の遅れを調べる共変な量子時計！固有時と相対論的な量子時計の基礎として面白い 🎯✨",
+      "summary": "🧮 二次の Hamiltonian 拘束を正負の質量セクターに分け、固有時に対する関係的発展を計算。物理的内積と葉層化の拘束を詳しく解析 📐"
+    },
+    {
+      "arxiv_id": "2612.41816",
+      "title": "Emergent Universality of First-Detection Statistics in Quantum-Chaotic Systems",
+      "authors": [
+        "Ranyang Yi",
+        "Ruoyu Yin",
+        "Hongzheng Zhao"
+      ],
+      "categories": [
+        "quant-ph",
+        "cond-mat.stat-mech"
+      ],
+      "url": "https://arxiv.org/abs/2612.41816",
+      "abstract": "Repeated measurements provide access to individual quantum trajectories while fundamentally reshaping the underlying dynamics through measurement backaction. Whether universal dynamical behavior can emerge in the resulting measurement records remains a central question in monitored quantum systems. Here we address this question by investigating the statistics of the first detection time of a prescribed target state in quantum-chaotic systems. Using random-matrix theory, we uncover a competition between spectral crowding and symmetry-dependent level repulsion that governs the emergence of long-lived quasi-dark modes. We show that, in the large-system limit, their spectral distribution gives rise to universal algebraic decay of the survival and first-detection probabilities, with exponents $-\\beta/2$ and $-1-\\beta/2$, respectively, where $\\beta$ is the Dyson index determined solely by the symmetry class of the underlying system. Extensive numerical simulations of random matrices and the generalized quarter-Sinai billiard confirm our predictions. Our results establish a direct connection between the spectral universality of quantum chaos and the emergence of dynamical universality in monitored quantum systems.",
+      "score": 86,
+      "reason": "🎯⏱️ 量子カオス系で「最初に検出される時刻」の統計に普遍性が現れる！到着時間問題・繰り返し測定の時間の話として刺さる 🔥✨",
+      "summary": "🔬 ランダム行列理論で長寿命の準暗モードを解析。大系極限で生存確率と初検出確率が Dyson 指数 β で決まる冪 −β/2, −1−β/2 で減衰 📉"
+    },
+    {
+      "arxiv_id": "2612.43831",
+      "title": "Entropic uncertainty relations incorporating position-momentum correlations",
+      "authors": [
+        "Stephen P. Walborn",
+        "Nicolas J. Cerf"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.43831",
+      "abstract": "The Bia{\\l}ynicki-Birula and Mycielski (BBM) uncertainty relation is the entropic counterpart to the variance-based Heisenberg relation. Like the latter, it is saturated only by pure Gaussian states with no position-momentum correlations, in contrast to the Schr\\\"odinger--Robertson relation, which admits all pure Gaussian states as minimum-uncertainty states. To recover such a desirable feature within an entropic formulation, Hertz, Jabbour, and Cerf (HJC) proposed incorporating position-momentum correlations in the BBM relation by adding a correction term that depends on the covariance matrix of the state. Here, we derive an upper bound on this correction term, expressed as a function of the smallest variance over all quadratures of the form $(a\\hat x\\pm\\hat p/a)/\\sqrt2$. This bound follows from the position-momentum mutual information of pure Gaussian states whose covariance ellipse fits within that of the state under consideration. Using the BBM relation for rotated quadratures, we also prove a lower bound on the largest admissible correction term, which falls short of the upper bound by less than $\\ln(5/4)$. Assuming the admissible correction term may reach its upper bound, the resulting entropic uncertainty relation is saturated by all pure Gaussian states, implies the Schr\\\"odinger--Robertson relation, and features a concave uncertainty functional. It therefore holds for arbitrary mixtures of Gaussian states and corrects the earlier conjectured HJC relation, with which it coincides for pure Gaussian states. Based on numerical tests, we conjecture that this revised entropic uncertainty relation incorporating $x$-$p$ correlations holds for all states, in which case it is optimal: no stronger relation of this form exists.",
+      "score": 85,
+      "reason": "📏🌊 位置-運動量相関を取り込んだエントロピー的不確定性関係！相関のある Gauss 状態・スクイーズド状態と不確定性関係の関係として面白い 🎯✨",
+      "summary": "🧮 共分散行列に依る相関補正項に、(a x±p/a)/√2 型直交位相の最小分散で書ける上界を導出。純粋 Gauss 状態の相互情報から従う 📐"
+    }
+  ]
+}

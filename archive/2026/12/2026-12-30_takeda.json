@@ -1,0 +1,39 @@
+{
+  "total_fetched": 451,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.44154",
+      "title": "Densely frequency-multiplexed nonclassical two-photon interference with independent sources",
+      "authors": [
+        "Kurama Hirano",
+        "Takashi Yamamoto",
+        "Rikizo Ikuta"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.44154",
+      "abstract": "Interference between independently generated photons in many closely spaced frequency channels is essential for densely frequency-multiplexed quantum networks. Cavity-enhanced photon-pair sources naturally provide many narrowline modes, but the resonance frequencies of independent cavities must match across these modes. Nonclassical interference between such sources has so far been demonstrated only in a single mode. Here, we demonstrate nonclassical two-photon interference between telecom photons from independent cavity-enhanced sources spectrally matched over approximately 80 modes spaced by 6.1 GHz, about one-eighth of the spacing in previous multichannel experiments with independent sources. Hong--Ou--Mandel measurements in adjacent and widely separated channels yield an average visibility of 0.85, above the classical bound. We further show that temporal postselection tailored to the exponential wavepackets of heralded photons can increase the coincidence rate while preserving temporal indistinguishability. These results provide a basis for densely multiplexed entanglement swapping.",
+      "score": 88,
+      "reason": "📸🔀 独立な共振器増強光源どうしで約80モードにわたる非古典的二光子干渉！独立光源間の HOM 干渉の実験として刺さる 🎯✨",
+      "summary": "🔬 6.1 GHz 間隔で揃えた約80周波数モードの通信波長光子で、隣接・離れたチャネルの HOM 測定により非古典的な可視度を確認 💡"
+    },
+    {
+      "arxiv_id": "2612.44834",
+      "title": "Finite wave-packet effects on neutrino Leggett-Garg-type violations in matter",
+      "authors": [
+        "Konstantin Stankevich",
+        "Alexander Studenikin",
+        "Degang Wang"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.44834",
+      "abstract": "We study finite wave-packet effects on neutrino Leggett--Garg-type violations in matter, with and without non-standard interactions. Energy and distance scans are compared in a two-flavour model. A larger energy width smooths the energy spectrum and suppresses oscillatory violations over long distances. This effect is clearer at 1 GeV than at 2.5 GeV. The local correction can have either sign because it also depends on the oscillation phase.",
+      "score": 88,
+      "reason": "🌊🎯 ニュートリノ振動を波束で扱い、時間相関の破れ (LG型) への有限波束効果を見る！波束×量子干渉としてど真ん中 🔥✨",
+      "summary": "🧮 物質中2フレーバー模型で、エネルギー幅が大きいほど長距離の振動的な破れが抑えられる。効果は 1 GeV で顕著、補正の符号は位相次第 📉"
+    }
+  ]
+}

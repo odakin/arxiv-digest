@@ -1,0 +1,70 @@
+{
+  "total_fetched": 451,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.44834",
+      "title": "Finite wave-packet effects on neutrino Leggett-Garg-type violations in matter",
+      "authors": [
+        "Konstantin Stankevich",
+        "Alexander Studenikin",
+        "Degang Wang"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.44834",
+      "abstract": "We study finite wave-packet effects on neutrino Leggett--Garg-type violations in matter, with and without non-standard interactions. Energy and distance scans are compared in a two-flavour model. A larger energy width smooths the energy spectrum and suppresses oscillatory violations over long distances. This effect is clearer at 1 GeV than at 2.5 GeV. The local correction can have either sign because it also depends on the oscillation phase.",
+      "score": 92,
+      "reason": "🔥🌊🎯 波束でニュートリノの時間相関の破れ (LG型) を見る話！✨ 波束形式×ニュートリノ振動のど真ん中で、エネルギー幅が長距離の振動的な破れを均してしまうのが見どころ 🚀💥🧠",
+      "summary": "🔬 物質中の2フレーバー模型で、非標準相互作用の有無を含めLG型の破れへの有限波束補正を計算。1 GeVで効果が顕著、局所補正の符号は振動位相次第 📉🌌"
+    },
+    {
+      "arxiv_id": "2612.43447",
+      "title": "Connection Green's functions are never needed in first-order quantum gravity",
+      "authors": [
+        "Carlo Marzo",
+        "Leonardo Torcellini"
+      ],
+      "categories": [
+        "hep-th",
+        "gr-qc"
+      ],
+      "url": "https://arxiv.org/abs/2612.43447",
+      "abstract": "We clarify, with a diagrammatic argument, that in the Palatini, or cubic, formulation of gravity, Green's functions with external connection legs are never needed, nor do they require renormalization, for any physical use. We thereby prove the equivalence with the metric approach by a route alternative to those in the previous literature. We embrace the simple cubic formalism as the optimal setting for radiative computations in gravity, and extend the state of the art of cubic computations to the case of a non-minimally coupled scalar field.",
+      "score": 88,
+      "reason": "🔥🧩🌀 Palatini (一次形式) 重力では接続を外線に持つ Green 関数は物理的にいらない、と図形的に示した！✨ 非最小結合スカラーまで拡張していて、一次形式重力と Higgs インフレの両方に刺さる 🚀🎯💡",
+      "summary": "🧮 三次形式の重力で接続外線の Green 関数は物理的に不要で繰り込みも要らないと証明し、計量形式との等価性を別ルートで示す。非最小結合スカラーへ拡張 📐✨"
+    },
+    {
+      "arxiv_id": "2612.43831",
+      "title": "Entropic uncertainty relations incorporating position-momentum correlations",
+      "authors": [
+        "Stephen P. Walborn",
+        "Nicolas J. Cerf"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.43831",
+      "abstract": "The Bia{\\l}ynicki-Birula and Mycielski (BBM) uncertainty relation is the entropic counterpart to the variance-based Heisenberg relation. Like the latter, it is saturated only by pure Gaussian states with no position-momentum correlations, in contrast to the Schr\\\"odinger--Robertson relation, which admits all pure Gaussian states as minimum-uncertainty states. To recover such a desirable feature within an entropic formulation, Hertz, Jabbour, and Cerf (HJC) proposed incorporating position-momentum correlations in the BBM relation by adding a correction term that depends on the covariance matrix of the state. Here, we derive an upper bound on this correction term, expressed as a function of the smallest variance over all quadratures of the form $(a\\hat x\\pm\\hat p/a)/\\sqrt2$. This bound follows from the position-momentum mutual information of pure Gaussian states whose covariance ellipse fits within that of the state under consideration. Using the BBM relation for rotated quadratures, we also prove a lower bound on the largest admissible correction term, which falls short of the upper bound by less than $\\ln(5/4)$. Assuming the admissible correction term may reach its upper bound, the resulting entropic uncertainty relation is saturated by all pure Gaussian states, implies the Schr\\\"odinger--Robertson relation, and features a concave uncertainty functional. It therefore holds for arbitrary mixtures of Gaussian states and corrects the earlier conjectured HJC relation, with which it coincides for pure Gaussian states. Based on numerical tests, we conjecture that this revised entropic uncertainty relation incorporating $x$-$p$ correlations holds for all states, in which case it is optimal: no stronger relation of this form exists.",
+      "score": 86,
+      "reason": "🎯📏🌊 位置-運動量相関を取り込んだエントロピー的不確定性関係！✨ 相関のある純粋 Gauss 状態すべてを最小不確定状態にしたい、という話で、スクイーズド状態と不確定性関係が好きなら刺さる 🔥🧠💫",
+      "summary": "🧮 共分散行列に依る相関補正項に、(a x±p/a)/√2 型直交位相の最小分散で書ける上界を導出。純粋 Gauss 状態の位置-運動量相互情報から従う 📐✨"
+    },
+    {
+      "arxiv_id": "2612.43829",
+      "title": "The CP Phase of a Radiative Higgs Portal for SU(2) Vector Dark Matter",
+      "authors": [
+        "Kimiko Yamashita"
+      ],
+      "categories": [
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.43829",
+      "abstract": "We study vector dark matter consisting of the three degenerate gauge bosons $V=(V^\\pm,V^0)$ of a spontaneously broken SU(2)$_D$ gauge symmetry. Loops of dark leptons with complex Yukawa couplings connect $V$ to the Higgs boson, and a single CP phase $\\theta$ controls the relative size of the operators $|H|^2V^a_{\\mu\\nu}V^{a\\mu\\nu}$ and $|H|^2V^a_{\\mu\\nu}\\tilde V^{a\\mu\\nu}$. We focus on the region near the Higgs resonance, where a small coupling is sufficient for the observed relic abundance, so that the limits from direct detection for small $\\theta$ and from the electron electric dipole moment (EDM) for large $\\theta$ can be satisfied. There the relic abundance almost fixes the branching ratio of $h\\to VV$, and the LHC limit requires $m_V\\gtrsim 58.2$ GeV. The CP phase also gives the lightest dark lepton an EDM, and its scattering on nuclei through photon exchange would exclude large CP phases if it were stable, even though it makes up less than 0.1% of the dark matter in our benchmarks. A tiny Yukawa coupling to the Standard Model leptons lets it decay, while $V$ remains stable on cosmological time scales. For our benchmark couplings, future direct detection experiments, an electron EDM measurement at the level of $10^{-31}\\,e$ cm, and searches for $h\\to VV$ at the High-Luminosity LHC and a Higgs factory together cover more than 80% of the allowed plane of $m_V$ and $\\theta$. For these couplings the electroweak vacuum becomes unstable, which calls for new physics at or below several tens of TeV.",
+      "score": 85,
+      "reason": "🌑🔗🎯 輻射的 Higgs ポータルでつながる SU(2) ベクトル暗黒物質、しかも CP 位相つき！✨ Higgs ポータル DM の新しい形で、直接探索と電子 EDM が CP 位相の両端を縛る構図が面白い 🔥⚖️🚀",
+      "summary": "🔬 暗黒レプトンのループで V と Higgs が結合、CP 位相が二つの演算子の比を決める。Higgs 共鳴近傍で残存量を満たし、LHC から m_V≳58 GeV 🌌📊"
+    }
+  ]
+}

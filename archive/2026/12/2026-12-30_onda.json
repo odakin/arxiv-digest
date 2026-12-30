@@ -1,0 +1,24 @@
+{
+  "total_fetched": 451,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.42475",
+      "title": "Constraints on Scale-Dependent $A_{\\rm{L}}(\\ell)$ from Planck and ACT DR6: Phenomenological Exploration and Insights from Combined CMB and Lensing Probes",
+      "authors": [
+        "Lu Chen",
+        "Pei-Yuan Xu",
+        "Yu-Jun Dong",
+        "Yang Han",
+        "Guo-Hao Li"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.42475",
+      "abstract": "The CMB lensing amplitude $A_{\\rm L}$ is a key consistency test of the standard $\\Lambda$CDM model, and recent high-resolution data give weak hints of a scale-dependent lensing amplitude. We explore this possibility with a set of phenomenological parametrizations. Using the joint Planck and ACT DR6 data, we define a primary-only dataset P-ACT (TT, TE and EE) and an extended dataset P-ACT+Lensing that adds the joint lensing-potential reconstruction $C_\\ell^{\\phi\\phi}$. Three forms are considered: the constant $A_{\\rm L}$, a logarithmic form $A_{\\rm L}(\\ell)=A_0+B_0\\log(\\ell/\\ell_0)$, and a power-law form $A_{\\rm L}(\\ell)=A_0+B_0(\\ell/\\ell_0)^{\\alpha_{\\rm L}}$, each tested at five pivots $\\ell_0=30,\\ 100,\\ 600,\\ 800$ and $3000$. Sampling is performed with Cobaya and CAMB, and models are compared through $\\Delta{\\rm DIC}$. For the constant-$A_{\\rm L}$ model we obtain $A_{\\rm L}=1.077\\pm0.041$ from P-ACT and $A_{\\rm L}=1.049\\pm0.034$ from P-ACT+Lensing, with $\\Delta{\\rm DIC}$ changing from $-1.170$ to $+2.486$. The logarithmic model shows no significant departure of $B_0$ from zero at any pivot, with $|\\Delta{\\rm DIC}|<2$ and conclusions independent of $\\ell_0$. %, which limits the running to a fractional change of $A_{\\rm L}$ of at most about ten percent across $30\\le\\ell\\le3000$. The fitted running restricts the allowed variation of $A_{\\rm L}$ to at most about ten percent across $30\\le\\ell\\le3000$ at 68$\\%$ C.L.. The power-law model gives marginal preferences only in some primary-only fits, which vanish once the lensing reconstruction is included, and it suffers from strong parameter degeneracy. The data are therefore consistent with $A_{\\rm L}(\\ell)\\equiv1$, only very mild scale dependence survives, and the primary-only hints are more likely due to parameter degeneracies or residual systematics than to a genuine modification of CMB lensing.",
+      "score": 87,
+      "reason": "🔭📡 CMB レンズ振幅 A_L のスケール依存性を Planck+ACT DR6 で検証！ΛCDM の整合性テストとして A_L 好きには刺さる 🎯✨",
+      "summary": "📊 一定・対数・冪の3形を5つのピボットで試し、一次 CMB のみと C_ℓ^φφ 込みのデータで Cobaya+CAMB により比較 🧮"
+    }
+  ]
+}
