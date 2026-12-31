@@ -1,0 +1,116 @@
+{
+  "total_fetched": 261,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.46293",
+      "title": "Nonlinear Holst Gravity with Quadratic Torsion Invariants: Scalar-Tensor Equivalence, Physical Branches, and Fermionic Interactions",
+      "authors": [
+        "Jimin Wang",
+        "Taishi Katsuragawa",
+        "Shinya Matsuzaki",
+        "Shin'ichi Nojiri"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.46293",
+      "abstract": "We investigate Einstein-Cartan gravity with a functional of Holst curvature and three independent parity-even quadratic torsion invariants. Eliminating torsion on regular branches in the defined model parameter space yields an effective pseudo-scalar whose kinetic structure, field domain, and induced Dirac-fermion interactions are controlled by the quadratic torsion parameters. We classify the physical scalar branches and derive the effective fermionic interactions and coupled field equations. For a quadratic Holst model, we obtain three distinct cosmological potentials. The globally ghost-free branch gives a hyperbolic potential that supports slow-roll evolution but is insufficient to provide a viable inflationary scenario. A second branch yields a trigonometric-type potential restricted only to a finite field domain without periodicity, which can realize conventional natural inflation. We also observe that toward the domain boundaries, fermionic couplings to the pseudo- scalar can be drastically enhanced. A third branch produces a quintessential-exponential potential admitting accelerating scalar-dominated solutions. Thus, the quadratic torsion parameters connect the pseudo-scalar dynamics and its interactions with matter to various cosmological scenarios.",
+      "score": 95,
+      "reason": "🔥🌀🎯 Einstein-Cartan 重力に Holst 曲率の関数と二次の捩率不変量を入れ、捩率を消して擬スカラーを導く！共同研究者の論文で、捩率×インフレ×フェルミオン結合とど真ん中 🚀✨💥",
+      "summary": "🧮 枝ごとに擬スカラーの運動項と場の領域を分類。ゴーストなしの枝は双曲型でインフレ不足、別の枝は自然インフレ、第三の枝はクインテッセンス型ポテンシャル 📐🌌"
+    },
+    {
+      "arxiv_id": "2612.46740",
+      "title": "Black hole energy extraction through massive fermions in Poincar\\'e gauge theory",
+      "authors": [
+        "Sebastian Bahamonde",
+        "Jorge Gigante Valcarcel"
+      ],
+      "categories": [
+        "gr-qc",
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.46740",
+      "abstract": "We investigate the black hole energy extraction mediated by torsion through massive Dirac fermions in the framework of Poincar\\'e gauge theory. Performing a multipolar expansion of the Dirac field, we show that the nonstationary axial mode of torsion can extract energy from rotating black holes through the scattered fermions within a certain range of frequencies, with no wave amplification. Furthermore, by means of the hydrogen-like approximation, we find that torsion modifies the frequencies and lifetimes of the excited quasibound states of the confined fermions, whose superposition enables the energy extraction via the interference of their ingoing modes.",
+      "score": 88,
+      "reason": "🌀🕳️⚡ 捩率の軸性モードが重いフェルミオンを介して回転ブラックホールからエネルギーを抜く！Poincaré ゲージ理論×回転BHで、捩率好きに刺さる 🔥🎯✨",
+      "summary": "🔬 Dirac 場を多重極展開し、ある周波数域で波の増幅なしにエネルギー抽出。水素様近似で捩率が準束縛状態の周波数と寿命を変え、その干渉が抽出を担う 📐💡"
+    },
+    {
+      "arxiv_id": "2612.46085",
+      "title": "Extrahilltop Inflation",
+      "authors": [
+        "Kentaro Kojima",
+        "Yuri Okubo",
+        "Yuki Yamamoto"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.46085",
+      "abstract": "We propose extrahilltop inflation, a class of hilltop-like inflation models based on the effective potential for the Wilson-line phase of a five-dimensional $U(1)$ gauge theory. By imposing algebraic relations among the charges and degrees of freedom of bulk matter fields with degenerate masses, we systematically cancel lower-order terms in the one-loop effective potential to realize flat maxima of arbitrary even order. We compare the minimal quartic, sextic, and octic models with current cosmic microwave background (CMB) and baryon acoustic oscillation constraints. For a vanishing field-independent contribution to the potential and our benchmark e-folding numbers, higher-order models are consistent with the CMB constraints over a broader range of the tensor-to-scalar ratio than the quartic model. The scalar perturbation amplitude constrains the bulk masses to be a few times larger than the compactification scale, which is typically of order $10^{-2} M_P$ for the parameters considered. Our estimates suggest that two-loop corrections are sufficiently suppressed in the relevant parameter regions and that higher-winding corrections are small for the minimal quartic model with sufficiently large bulk masses, whereas bulk mass splittings can restore the canceled lower-order terms. We also discuss the conditions under which the compactification radius can be treated as constant. When the field-independent contribution is fixed to reproduce the observed cosmological constant at the potential minimum, our potential slow-roll treatment with matter-like reheating gives $N_{\\max} \\simeq 57.4$ within the scanned parameter range. Within this approximation, the predictions of all three minimal models remain outside the current 95% observational contours even in the limit of instantaneous reheating.",
+      "score": 88,
+      "reason": "🏔️🌀🔥 5次元 U(1) ゲージ理論の Wilson 線位相でヒルトップ型インフレ！余剰次元×インフレの合わせ技で、好みのテーマにかなり近い 🚀🎯✨",
+      "summary": "🧮 バルク物質の電荷と自由度に代数関係を課し、一ループ有効ポテンシャルの低次項を消して任意の偶数次の平坦な極大を実現。高次模型ほど広い r で CMB と整合 📊🌌"
+    },
+    {
+      "arxiv_id": "2612.45415",
+      "title": "Quantum gravity despite ghosts?",
+      "authors": [
+        "Alessandro Strumia"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45415",
+      "abstract": "Four-derivative gravity is a renormalizable theory of quantum gravity, but contains a massive spin-2 ghost. We show that ghosts (classical or quantum) become problematic when degenerate with normal particles, and that this degeneracy is unavoidable in relativistic quantum field theories. We find that the problem at degeneracy is not solved by known attempts to make sense of ghosts: negative energy, indefinite norm, positivized PT norm, norm operator, Lee--Wick, fakeons. For fakeons, the open question was what happens if a collider produces one on-shell. We find that a fakeon then behaves as a Lee--Wick resonance, dynamically acquiring an arrow of time opposite to that of normal particles, while ghost pairs remain virtual, as demanded by unitarity. We expected to show that all attempts fail, but this fakeon/Lee--Wick hybrid survived: each half provides what the other was missing. We compute its cosmological collider signals, finding sensible corrections to the bispectrum and trispectrum of Einstein gravity.",
+      "score": 86,
+      "reason": "👻⚖️🔥 四階微分重力のゴーストは通常粒子と縮退すると破綻する、と既知の処方を総点検！fakeon と Lee–Wick の混成だけが生き残る展開が熱い 🚀💥🧠",
+      "summary": "🔬 縮退は相対論的 QFT で不可避と示し、負エネルギー・不定計量・PT ノルム等を検討。on-shell の fakeon は逆向きの時間の矢を持つ共鳴になり、宇宙論的コライダー信号も計算 📐🌌"
+    },
+    {
+      "arxiv_id": "2612.46588",
+      "title": "Improving the success probability of Haag-Ruelle wave-packet preparation on quantum computers",
+      "authors": [
+        "Saurabh Rai"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.46588",
+      "abstract": "Preparing wave packets of composite particles on an interacting vacuum is the first step of a real-time quantum simulation of hadron scattering. Haag-Ruelle creation operators for lattice gauge theories, QCD included, have been formulated for quantum computation as a linear combination of unitaries (LCU), whose success probability is suppressed by the squared one-norms of the spatial smearing and of the unitary decomposition of the interpolator and decreases with the packet volume in the regime studied here. Because the vacuum is an energy eigenstate, a separable Haag-Ruelle source acting on it is a spectral filter applied to a smeared local excitation; in a finite box we take such filtered sources as targets. We create the excitation with a unitary kick, select its odd part with one ancilla, and apply the filter with generalized quantum signal processing. Since the filter removes much of the distortion caused by a finite kick, the kick angle need not be small. For static sources we prove a lower bound on the success probability at fixed fidelity in terms of the spectral weight of the excitation inside the energy window and the sixth moment of the source, and we estimate the optimum with a Poisson model. In sparse-matrix simulations of the lattice Schwinger model, the success probability for stationary packets stays approximately constant as they widen, at fidelities above $0.997$, whereas that of the LCU decreases steadily. For two counter-propagating packets on $20$ sites, a sequential kick-and-filter preparation reaches the fidelity of a termwise spatial LCU with the same filters with more than ten times its success probability. The phase convention of the smearing functions leaves the target unchanged but strongly affects the finite kicks. A gate-level circuit reproduces the single-packet result, and we discuss when the gains would carry over to mesonic sources in QCD.",
+      "score": 86,
+      "reason": "🌊🎯✨ 相互作用する真空の上で複合粒子の波束を量子計算機で作る！散乱の漸近状態を波束で組む話で、波束形式好きには見逃せない 🔥🖥️💡",
+      "summary": "🧮 真空はエネルギー固有状態なので波束源をスペクトルフィルタとみなし、ユニタリな蹴りと一般化 QSP でフィルタ。固定忠実度での成功確率の下限を証明 📐🚀"
+    },
+    {
+      "arxiv_id": "2612.45733",
+      "title": "Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?",
+      "authors": [
+        "Donghui Jeong",
+        "Juhan Kim",
+        "Jinn-Ouk Gong",
+        "Jeong-Gyu Kim",
+        "Ho Seong Hwang",
+        "Hyun Min Lee",
+        "Seong Chan Park"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.45733",
+      "abstract": "A hard supermassive black hole binary stalls after emptying its stellar loss cone, but can shrink further by ejecting particles from a self-interacting dark matter spike. Each e-fold of hardening by three-body slingshots demands ejecting dark matter comparable to the binary mass. The spike must supply this mass per hardening time, but self-interactions replace only one spike mass per relaxation time. For example, in the hardening time predicted by Alonso-\\'Alvarez et al. [Phys. Rev. Lett. 133, 021401 (2024)], they supply under 1% of the binary mass, too little to solve the final parsec problem.",
+      "score": 86,
+      "reason": "🕳️🌀🔥 自己相互作用 DM のスパイクで超大質量BH連星の「最後のパーセク問題」は解けるか？共同研究者の論文で、DM×BH の量的チェックが面白い 🎯✨💡",
+      "summary": "📊 三体スリングショットで 1 e-fold 硬くなるには連星質量並みの DM 放出が要るが、自己相互作用の補充は緩和時間あたりスパイク質量分だけ。既存予測の時間では 1% 未満 📉🌌"
+    }
+  ]
+}

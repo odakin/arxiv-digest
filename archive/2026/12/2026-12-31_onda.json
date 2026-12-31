@@ -1,0 +1,58 @@
+{
+  "total_fetched": 261,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.46597",
+      "title": "Blind full-sky reconstruction of Galactic synchrotron polarization from Planck PR4 data with GNILC",
+      "authors": [
+        "Md Ishaque Khan",
+        "Mathieu Remazeilles",
+        "R. B. Barreiro"
+      ],
+      "categories": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "url": "https://arxiv.org/abs/2612.46597",
+      "abstract": "We apply the Generalized Needlet Internal Linear Combination (GNILC) method, a blind needlet-based technique that suppresses noise and the CMB, to the seven polarized Planck PR4 channels (30-353 GHz) to reconstruct diffuse Galactic polarized synchrotron emission at 30 and 44 GHz. This is the first application of GNILC to polarized synchrotron, and it yields blind, non-parametric templates that assume no foreground spectral model. Before applying GNILC, we mask and inpaint 26 bright polarized compact sources in the LFI maps. The resulting full-sky $Q$ and $U$ maps have a uniform resolution of $34'$ and come with pixel-wise uncertainty maps. They reduce the noise power by one to two orders of magnitude at $\\ell>100$ relative to the PR4 maps while preserving the large-scale synchrotron signal. Residual CMB contamination is consistent with zero in $B$ modes and suppressed by $\\sim 48\\%$ in $E$ modes. From the 30 and 44 GHz GNILC maps we derive a full-sky map of the synchrotron spectral index in 48 regions (with coarse $\\sim 29^\\circ$ resolution), in which every region is constrained by Planck data alone, without priors on the spectral index or ancillary data. The recovered values range from $-3.56$ to $-2.73$, with a sky-averaged value of $\\bar\\beta = -3.20 \\pm 0.01\\,(\\mathrm{stat}) \\pm 0.05\\,(\\mathrm{sys})$ and a region-to-region scatter of $0.20$, indicating genuine spatial variations. The spectrum is flatter along the Galactic plane and steeper at high latitudes, in the Spur and towards the Galactic centre. The synchrotron $B$-to-$E$ ratio is $\\simeq 0.21$ and remains stable across different sky regions. We also find a synchrotron $EB$ correlation that departs from zero over nearly the full sky but is concentrated in the Galactic centre. The GNILC maps, their uncertainties and 600 realizations of the projected residuals will be made public.",
+      "score": 92,
+      "reason": "🔭🌌🎯 Planck PR4 の偏光7チャンネルに GNILC を初適用し、前景モデルを仮定せずシンクロトロン偏光を全天再構成！前景分離×B モードの基盤として刺さる ✨",
+      "summary": "📊 30/44 GHz の Q/U 全天マップ (34′) を誤差マップ付きで作成。ℓ>100 でノイズを1〜2桁削減、B モードの CMB 残差はゼロと整合。48領域でスペクトル指数も 🗺️"
+    },
+    {
+      "arxiv_id": "2612.46103",
+      "title": "Joint constraints on the epoch of reionization from the cosmic microwave background and 21-cm global signal",
+      "authors": [
+        "Shuo Zhang",
+        "Chang Feng",
+        "Filipe B. Abdalla",
+        "Luis Hector Gonzalez Villegas"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.46103",
+      "abstract": "The epoch of reionization (EoR) is a unique cosmological stage but remains largely unexplored due to the extremely faint signatures that are hard to measure at radio and optical wavelengths. The EoR bridges the gap between the early and late universe and can provide crucial information for understanding fundamental questions including formation of the first luminous objects. In this work, we simulate the evolution of neutral hydrogen brightness temperature and ionization process with astrophysical effects incorporated, and investigate the impact of different ionization history on both the 21-cm global signal and the cosmic microwave background (CMB) anisotropies. We adopt the Bayesian formalism and run Markov chain Monte Carlo analysis to constrain the EoR timing and duration using the 21-cm global signal as a probe of the ionization history in conjunction with the CMB observations. We find that the joint dataset combining the future high sensitivity CMB and global signal can place tight constraints on the ionization history under idealized conditions. Also, we investigate the impact of foreground residuals, systematic and astrophysical effects on the inference of the EoR ionization history. The work demonstrates that the 21-cm global signal is a promising probe of ionization history and can offer insights into the tensions among cosmological parameters.",
+      "score": 86,
+      "reason": "📡🌅 再電離の時期と継続時間を CMB と 21cm 全天平均信号の合わせ技で制限！τ や再電離バンプに関わる話として面白い 🎯✨",
+      "summary": "🧮 天体物理効果込みで中性水素の輝度温度と電離史をシミュレーションし、MCMC で将来の高感度 CMB+全天平均信号による電離史への強い制限を見積もる 📊"
+    },
+    {
+      "arxiv_id": "2612.46085",
+      "title": "Extrahilltop Inflation",
+      "authors": [
+        "Kentaro Kojima",
+        "Yuri Okubo",
+        "Yuki Yamamoto"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.46085",
+      "abstract": "We propose extrahilltop inflation, a class of hilltop-like inflation models based on the effective potential for the Wilson-line phase of a five-dimensional $U(1)$ gauge theory. By imposing algebraic relations among the charges and degrees of freedom of bulk matter fields with degenerate masses, we systematically cancel lower-order terms in the one-loop effective potential to realize flat maxima of arbitrary even order. We compare the minimal quartic, sextic, and octic models with current cosmic microwave background (CMB) and baryon acoustic oscillation constraints. For a vanishing field-independent contribution to the potential and our benchmark e-folding numbers, higher-order models are consistent with the CMB constraints over a broader range of the tensor-to-scalar ratio than the quartic model. The scalar perturbation amplitude constrains the bulk masses to be a few times larger than the compactification scale, which is typically of order $10^{-2} M_P$ for the parameters considered. Our estimates suggest that two-loop corrections are sufficiently suppressed in the relevant parameter regions and that higher-winding corrections are small for the minimal quartic model with sufficiently large bulk masses, whereas bulk mass splittings can restore the canceled lower-order terms. We also discuss the conditions under which the compactification radius can be treated as constant. When the field-independent contribution is fixed to reproduce the observed cosmological constant at the potential minimum, our potential slow-roll treatment with matter-like reheating gives $N_{\\max} \\simeq 57.4$ within the scanned parameter range. Within this approximation, the predictions of all three minimal models remain outside the current 95% observational contours even in the limit of instantaneous reheating.",
+      "score": 85,
+      "reason": "🏔️🌀 5次元ゲージ理論の Wilson 線位相から作るヒルトップ型インフレ！テンソル・スカラー比 r の広い範囲で CMB と整合する点がインフレ検証的に面白い 🎯✨",
+      "summary": "🧮 一ループ有効ポテンシャルの低次項を消し、4・6・8次の平坦な極大を作る模型を CMB と BAO の制限と比較。高次模型ほど広い r で整合 📊"
+    }
+  ]
+}

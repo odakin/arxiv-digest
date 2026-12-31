@@ -1,0 +1,23 @@
+{
+  "total_fetched": 261,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.46588",
+      "title": "Improving the success probability of Haag-Ruelle wave-packet preparation on quantum computers",
+      "authors": [
+        "Saurabh Rai"
+      ],
+      "categories": [
+        "quant-ph",
+        "hep-lat",
+        "hep-ph",
+        "hep-th"
+      ],
+      "url": "https://arxiv.org/abs/2612.46588",
+      "abstract": "Preparing wave packets of composite particles on an interacting vacuum is the first step of a real-time quantum simulation of hadron scattering. Haag-Ruelle creation operators for lattice gauge theories, QCD included, have been formulated for quantum computation as a linear combination of unitaries (LCU), whose success probability is suppressed by the squared one-norms of the spatial smearing and of the unitary decomposition of the interpolator and decreases with the packet volume in the regime studied here. Because the vacuum is an energy eigenstate, a separable Haag-Ruelle source acting on it is a spectral filter applied to a smeared local excitation; in a finite box we take such filtered sources as targets. We create the excitation with a unitary kick, select its odd part with one ancilla, and apply the filter with generalized quantum signal processing. Since the filter removes much of the distortion caused by a finite kick, the kick angle need not be small. For static sources we prove a lower bound on the success probability at fixed fidelity in terms of the spectral weight of the excitation inside the energy window and the sixth moment of the source, and we estimate the optimum with a Poisson model. In sparse-matrix simulations of the lattice Schwinger model, the success probability for stationary packets stays approximately constant as they widen, at fidelities above $0.997$, whereas that of the LCU decreases steadily. For two counter-propagating packets on $20$ sites, a sequential kick-and-filter preparation reaches the fidelity of a termwise spatial LCU with the same filters with more than ten times its success probability. The phase convention of the smearing functions leaves the target unchanged but strongly affects the finite kicks. A gate-level circuit reproduces the single-packet result, and we discuss when the gains would carry over to mesonic sources in QCD.",
+      "score": 88,
+      "reason": "🌊🎯 相互作用する真空の上で複合粒子の波束を量子計算機で準備！散乱の漸近状態を波束で組む話で、波束形式×S 行列に刺さる ✨",
+      "summary": "🧮 波束源をスペクトルフィルタとみなし、ユニタリな蹴り・補助量子ビット1つ・一般化 QSP で実装。静的な源で固定忠実度での成功確率の下限を証明 📐"
+    }
+  ]
+}
