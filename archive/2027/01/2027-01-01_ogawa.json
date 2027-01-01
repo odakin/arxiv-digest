@@ -1,0 +1,58 @@
+{
+  "total_fetched": 285,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.47638",
+      "title": "Experimental observation of the operational quantum speed limit",
+      "authors": [
+        "Ben Wang",
+        "Qianyi Wang",
+        "Huai-Ming Yu",
+        "Jun Wang",
+        "Liang Xu",
+        "Jing Liu",
+        "Lijian Zhang"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.47638",
+      "abstract": "Influenced by the success of the Mandelstam-Tamm bound, most existing tools for describing the quantum speed limit (QSL) are lower-bound-type tools. In experimental studies, lower-bound-type QSLs are typically evaluated using measured dynamical observables, such as state overlaps or expectation values. These measurements allow the bounds to be assessed from the observed dynamics, but do not necessarily establish whether a bound is attainable as the minimum time required to reach a prescribed target. Here, using a photonic platform with a calibrated effective evolution time, we experimentally investigate the operational definition of quantum speed limit (OQSL) and identify the earliest evolution time at which the target condition is met. In the multilevel system, experimental results confirm the theoretical prediction that mixed states are faster at reaching a given Bloch angle compared to pure states. Regarding spontaneous emission processes, our experiment reveals a counterintuitive phenomenon predicted by OQSL that increasing impurity can accelerate evolution. Our work not only exhibits the true physics behind the QSL, but also provides a new prospect for the application of mixed states.",
+      "score": 93,
+      "reason": "⏱️🎯 量子速度限界を下限の不等式ではなく「目標に届く最短時間」として光子系で実測！混合状態の方が速い、不純度で発展が加速するという逆説が見えて、ど真ん中 ✨",
+      "summary": "🔬 実効時間を較正した光子系で操作的 QSL を検証。多準位系では混合状態が所定の Bloch 角に純粋状態より早く届き、自然放出過程では不純度が増すほど発展が速まる 📊"
+    },
+    {
+      "arxiv_id": "2612.49108",
+      "title": "Quantum limit on fringe narrowing in interferometry with photon-number-resolving detection",
+      "authors": [
+        "Christoph F. Wildfeuer"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.49108",
+      "abstract": "Photon-number-resolving, parity and on-off detection can make interference fringes much narrower than the classical fringe. This is called super-resolution. We ask how narrow a fringe can be and what the narrowing is good for. The width of any detection fringe is limited by the quantum Fisher information $F_Q$ of the probe. A fringe with full contrast has a full width at half maximum of at least $\\pi/\\sqrt{F_Q}$, which is a form of the Mandelstam-Tamm bound. We show that the narrowest full-contrast fringe of a pure probe is its fidelity fringe. N00N states reach $\\pi/\\sqrt{F_Q}$. Coherent light cannot reach it. Its optimum is $3.33/\\sqrt{F_Q}$, and simple on-off detection attains this optimum for large photon numbers, so that no detector gives a narrower full-contrast fringe, however many photons it resolves. Number-resolved fringes of coherent light are 30% narrower, at a reduced height. Rare, post-selected peaks can be narrower still, but only by a logarithmic factor for coherent light, and never narrower than the Heisenberg scale $\\pi/N$ for $N$ photons. Photon loss caps the narrowing of any probe at a constant factor. For coherent light with squeezed vacuum, the parity of the photon number yields a full-contrast fringe that is narrower by the squeezing factor, which on-off detection cannot produce. Published experiments respect these limits, and coherent-state experiments with full-contrast outcomes operate at the optimum. Finally, the curvature of a perfect interference null equals the Fisher information for resolving two close phases, so the fringe limit is also the resolution limit. Photon-number resolution therefore improves resolution only where it raises the accessible Fisher information.",
+      "score": 86,
+      "reason": "🌊🎯 干渉縞の細さの量子限界が Mandelstam-Tamm 型の不等式で決まる！時間–エネルギー不確定性と同じ骨格が位相推定に現れ、スクイーズド光まで絡むのが面白い ✨",
+      "summary": "🧮 全コントラスト縞の半値幅は π/√F_Q 以上。純粋状態で最も細いのは fidelity 縞で N00N 状態が到達、コヒーレント光の最適は 3.33/√F_Q。スクイーズド真空とパリティ測定で更に細く 📐"
+    },
+    {
+      "arxiv_id": "2612.49137",
+      "title": "Against PVM-fundamentalism: On the philosophy of generalized measurements",
+      "authors": [
+        "Matthew B. Weiss",
+        "Gino Elia",
+        "Jacques Pienaar"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.49137",
+      "abstract": "This article examines the claim that POVMs are reducible to projective measurements (PVMs). The classic textbook presentation of quantum mechanics poses two forms of state update: continuous unitary evolution and discontinuous projection conditional on a measurement outcome. The tension between these two famously generates the measurement problem. More modern texts, however, emphasize the role of generalized quantum measurements (POVMs) and quantum instruments, which provide a more flexible state update rule. Two disparate philosophical pictures emerge: whereas PVMs encourage the imagery of wave collapse, POVMs encourage a more information-theoretic point of view. Nevertheless, the Naimark dilation theorem establishes that any POVM can be implemented by a PVM on an extended Hilbert space. For this reason, it is often claimed that POVMs can be reduced to PVMs, which are thought to be more fundamental. Drawing on a wide literature, we deconstruct the folklore surrounding POVMs, e.g., debunking the misconceptions that POVMs require an ancilla for implementation and that they are merely ``blurry'' PVMs. We highlight recent work showing that multiple POVMs cannot be jointly dilated in such a way that preserves their relations of joint measurability. We challenge the claim that PVMs hew closer to classical intuitions about what a measurement should be. If we understand classicality in terms of a phase-space representation, then POVMs are a much more natural choice than PVMs. In total, we invite physicists to examine their assumptions about the nature of quantum measurements, and philosophers of physics to confront POVMs as a legitimate site of conceptual exploration, as they provide a way of bypassing the tension of the measurement problem altogether, suggesting the mysteries of quantum theory are best appreciated elsewhere.",
+      "score": 85,
+      "reason": "🧭💡 POVM は PVM に還元できるという通説を正面から解体！時間演算子を POVM で扱う立場の足場を固める議論として、測定理論の基礎好きに刺さる 📚✨",
+      "summary": "🔬 拡張定理で POVM は PVM に書けるが、複数の POVM の同時測定可能性の関係は保てないと指摘。補助系が必須・ぼやけた PVM に過ぎない等の誤解を整理し、位相空間では POVM が自然 📐"
+    }
+  ]
+}

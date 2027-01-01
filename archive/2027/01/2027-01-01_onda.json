@@ -1,0 +1,93 @@
+{
+  "total_fetched": 285,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.49112",
+      "title": "Soft X-ray Spectra of the Supernova Remnant Cassiopeia A with the Micro-X Sounding Rocket",
+      "authors": [
+        "X Collaboration",
+        "Joshua Fuhrman",
+        "Joseph S. Adams",
+        "Robert Baker",
+        "Simon R. Bandler",
+        "No\"emie Bastidon",
+        "Daniel Castro",
+        "Meredith E. Danowski",
+        "William B. Doriese",
+        "Megan E. Eckart",
+        "Enectal'i Figueroa-Feliciano",
+        "David C. Goldfinger",
+        "Sophia E. Haight",
+        "Sarah N. T. Heine",
+        "Gene Hilton",
+        "Antonia J. F. Hubbard",
+        "Daniel M. Jardin",
+        "Richard L. Kelley",
+        "Caroline A. Kilbourne",
+        "Steven W. Leman",
+        "Ren'ee E. Manzagol-Harwood",
+        "Dan McCammon",
+        "Philip H. H. Oakley",
+        "Takashi Okajima",
+        "Frederick Scott Porter",
+        "Carl D. Reintsema",
+        "John Rutherford",
+        "Tarek Saab",
+        "Kosuke Sato",
+        "Peter Serlemitsos",
+        "Stephen J. Smith",
+        "Yang Soong",
+        "Joel Ullom",
+        "Patrick Wikus"
+      ],
+      "categories": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "url": "https://arxiv.org/abs/2612.49112",
+      "abstract": "On August 21, 2022, the Micro-X sounding rocket made the first astrophysical observation with transition-edge sensor (TES) microcalorimeters in space, measuring a remnant-integrated 0.7--2.5 keV spectrum of the supernova remnant Cassiopeia A (Cas A). Micro-X carries a 128-pixel TES microcalorimeter array read out by time-division multiplexed superconducting quantum interference device (SQUID) amplifiers, with a Wolter Type I X-ray mirror providing a 12~arcmin~$\\times$~12~arcmin field of view. The flight demonstrates the TES detector and readout technology planned for future missions such as the European Space Agency's New Advanced Telescope for High-ENergy Astrophysics (NewAthena) and its X-ray Integral Field Unit (X-IFU) instrument. The telescope performed as designed and the flight met its comprehensive success criteria. The co-added energy resolution is 8.4 eV FWHM at the calibration lines and at most 11.9 eV across the science band. The band covers the Ne, Mg, Si, and Fe-L emission below 2 keV, complementing recent XRISM/Resolve observations of Cas A. The spectrum is well described by a 1.92~keV plane-parallel shock, a separate Fe-rich ejecta component, and a non-thermal power law, giving full-remnant ejecta mass ratios of Mg/Si~$=0.158$, Ne/Si~$=0.215$, and S/Si~$=0.760$. Because the spectrum requires continuum beyond a single thermal plasma, we tested several continuum models; across those that include a non-thermal component, Mg/Si changes by $\\lesssim$6\\% and Ne/Si by $\\lesssim$20\\%. We also detected 23 events with coincident pulses across the array, consistent with cosmic-ray interactions in the detector chip.",
+      "score": 90,
+      "reason": "🛰️🔬🎯 TES マイクロカロリメータが宇宙で初めて天体を観測した Micro-X の成果！TES の読み出しと検出器チップへの宇宙線イベントまで載っていて、装置系の関心に直撃 ✨",
+      "summary": "📊 128 画素 TES を SQUID の時分割多重で読み出し、Cas A の 0.7–2.5 keV スペクトルを分解能 8.4 eV で取得。XRISM Resolve を補完し、宇宙線由来の同時パルス 23 事象も検出 🌌"
+    },
+    {
+      "arxiv_id": "2612.48375",
+      "title": "Bootstrapping tensor non-Gaussianities from massive spinning fields during inflation",
+      "authors": [
+        "Carlos Duaso-Pueyo",
+        "Kaiyuan Fan",
+        "Xin-Chen He",
+        "Dong-Gang Wang"
+      ],
+      "categories": [
+        "hep-th",
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.48375",
+      "abstract": "Cosmological correlators carry informative fingerprints of new physics in the high energy environment of the primordial Universe. In this paper, we present a systematic study of non-Gaussianities with primordial gravitational waves arising from the exchange of massive spinning particles during inflation, namely the scalar-scalar-tensor, scalar-tensor-tensor, and tensor-tensor-tensor bispectra. Using the bootstrap approach, we classify the characteristic cosmological collider signals in these primordial bispectra and derive their full analytic shape functions for any kinematics. Concretely, we consider boost-breaking interactions among the inflaton, graviton and a massive field with arbitrary spin in de Sitter, and allow the three fields to have their own sound speeds. To account for this, we derive a generalized three-point scalar seed function and examine its analytic structure. Then, starting from this scalar seed, we use spin-raising and weight-shifting operators to compute the aforementioned tensor bispectra from spinning exchanges. We find that the scalar-scalar-tensor and scalar-tensor-tensor bispectra can reach potentially observable sizes, with rich structures in the squeezed-limit oscillations and angular dependence that encode the mass and spin of the exchanged particle, whereas the tensor-tensor-tensor bispectrum remains suppressed. Our results provide a classification of tensor non-Gaussianities in cosmological collider physics and identify their detectability in CMB B-mode experiments.",
+      "score": 88,
+      "reason": "🌀🌌🎯 インフレ中の重い高スピン粒子の交換がテンソル非ガウス性に残す宇宙コライダー信号を分類！CMB B モード実験での検出可能性まで論じていて、原始重力波好きに刺さる ✨",
+      "summary": "🧮 ブートストラップで sst・stt・ttt バイスペクトルの解析的形状を導出。sst と stt は観測可能な大きさに届き、スクイーズド極限の振動と角度依存が質量とスピンを刻む。ttt は抑制 📐"
+    },
+    {
+      "arxiv_id": "2612.48000",
+      "title": "Can residual extinction explain the SH0ES--Planck discrepancy?",
+      "authors": [
+        "Yuhao Mu",
+        "Zhuang Miao",
+        "Zhihuan Zhou",
+        "Hongchao Zhang"
+      ],
+      "categories": [
+        "astro-ph.CO"
+      ],
+      "url": "https://arxiv.org/abs/2612.48000",
+      "abstract": "We test whether residual extinction can explain the historical discrepancy between the Planck and SH0ES estimates of the Hubble constant $H_0$, 67.4 and 73.0 km s$^{-1}$ Mpc$^{-1}$, respectively. Dust can bias $H_0$ high if calibrating Type Ia supernovae suffer more residual extinction than Hubble-flow supernovae. Using simulations of the Pantheon+ and SH0ES distance ladder, we investigate whether differences in host environment can produce the required bias. Compact clouds of large dust grains can dim individual supernovae with little reddening and no detectable light echo. However, most Hubble-flow supernovae occupy environments similar to those of the calibrators, so their dimming largely cancels the calibration bias. Hubble-flow supernovae in these environments are, on average, only slightly fainter than those elsewhere. With our reference model for ordinary dust, a bias of 0.080 mag remains for clouds to explain. Cloud models that produce this shift overpredict either the brightness contrast or the scatter in standardized calibrator magnitudes. Models satisfying both constraints and the light-echo limits contribute at most 0.015 mag on average. Including ordinary dust gives an equivalent $H_0$ of 70.8 km s$^{-1}$ Mpc$^{-1}$. Approaching the SH0ES value requires a higher extinction-to-reddening ratio for calibrators alone. None of the host properties we examined can account for this difference.",
+      "score": 86,
+      "reason": "🔭📏🎯 H₀ テンションは較正用の超新星の残留減光で説明できるのかを正面から検証！距離はしご側の系統誤差をきっちり詰める話で、テンション問題の整理に役立つ ✨",
+      "summary": "📊 Pantheon+ と SH0ES の距離はしごを模擬。大粒子ダストの雲は赤化なしに減光するが、Hubble 流の超新星も似た環境にいて大半が相殺。通常のダスト込みで H₀ 相当 70.8 🧮"
+    }
+  ]
+}

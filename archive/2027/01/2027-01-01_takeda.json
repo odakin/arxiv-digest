@@ -1,0 +1,38 @@
+{
+  "total_fetched": 285,
+  "scored_papers": [
+    {
+      "arxiv_id": "2612.48520",
+      "title": "From Hong--Ou--Mandel Interference to Entanglement Swapping",
+      "authors": [
+        "Baghdasar Baghdasaryan",
+        "Ishaan Chaturvedi",
+        "Fabian Steinlechner"
+      ],
+      "categories": [
+        "quant-ph"
+      ],
+      "url": "https://arxiv.org/abs/2612.48520",
+      "abstract": "Hong--Ou--Mandel (HOM) visibility is a standard diagnostic of two-photon interference in photonic entanglement swapping. We determine when HOM visibility suffices to predict the quality of a swapped qubit-entangled state and show how higher-order interference terms affect ancilla-assisted qudit entanglement swapping. For this, we express the established relations for qubit entanglement swapping in terms of the off-diagonal coherence $\\Lambda$. In the qubit case, we show that the heralded-state fidelity, polarization-correlation visibility, and concurrence are given by $(1+\\operatorname{Re}\\,\\Lambda)/2$, $|\\operatorname{Re}\\,\\Lambda|$, and $|\\Lambda|$, respectively. Applied to data from a continuous-wave entanglement-swapping experiment, we show that the decrease in polarization-correlation visibility with increasing coincidence window is consistent with the calculated time-resolved HOM visibility, when imperfect initial states and accidental coincidences are included. In ancilla-assisted high-dimensional qudit entanglement swapping, multi-photon interference can make the heralded fidelity depend on quantities beyond pairwise HOM visibilities. We show how higher-order moments $P_m=\\operatorname{Tr}(\\rho^m)$, familiar from the partial-indistinguishability formalism, enter the heralded-state fidelity.",
+      "score": 92,
+      "reason": "👯🌈🎯 HOM 可視度だけでエンタングルメント・スワッピング後の状態の質を予言できるのはいつかを整理！時間分解 HOM とコインシデンス窓の扱いまであって、二光子干渉のど真ん中 ✨",
+      "summary": "🧮 非対角コヒーレンス Λ で忠実度 (1+ReΛ)/2、偏光相関可視度 |ReΛ|、コンカレンス |Λ| を表す。CW 実験データの窓幅依存を再現し、qudit では多光子干渉の高次モーメントが効く 📐"
+    },
+    {
+      "arxiv_id": "2612.47829",
+      "title": "Spatial modes and the effect of angular filtering on noise in nondegenerate parametric down-conversion",
+      "authors": [
+        "Yifan Yang"
+      ],
+      "categories": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "url": "https://arxiv.org/abs/2612.47829",
+      "abstract": "Bright twin beams can exhibit strong photon bunching in each beam and sub-shot-noise fluctuations in their photon-number difference. The correlations between beams enable precision measurements and quantum imaging, while the fluctuations within a beam can enhance nonlinear light--matter interactions. How does collecting only part of the emission affect these two properties of a quantum light source? We calculate the spatial coherence and photon statistics of two nondegenerate frequency bands produced by pulsed type-I parametric down-conversion. In a high-gain model with one transverse dimension, angular filtering reduces the effective number of signal spatial modes from 5.51 to 1.47. The signal autocorrelation $g_s^{(2)}$ increases from 1.18 to 1.67, even as the noise reduction factor of the photon-number difference falls from 0.883 to 0.796. A first-order Magnus approximation matched to the same signal brightness before filtering also predicts stronger bunching, yet predicts an increase in the noise reduction factor from 0.675 to 0.771. Comparing the noise with and without the filters thus tests whether a source model captures the spatial correlations available to a measurement.",
+      "score": 90,
+      "reason": "🔦🌀🎯 非縮退 PDC の双子ビームで、角度フィルタが空間モード数と光子統計をどう変えるかを計算！SPDC の空間相関と空間フィルタリングという好みのテーマに直結 ✨",
+      "summary": "🧮 パルス型 type-I の高利得模型（横1次元）で、フィルタにより信号の実効空間モード数が 5.51→1.47、g⁽²⁾ は 1.18→1.67、光子数差の雑音低減因子は 0.883→0.796 に 📊"
+    }
+  ]
+}
